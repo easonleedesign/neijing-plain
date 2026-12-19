@@ -24,7 +24,7 @@
 | `safety/` | 安全守門規則、30＋30 題測試、上線前人工審查清單 |
 | `neijing_core/` | Python 共用核心：節氣、時辰、檢索、安全規則 |
 | `mcp_server/` | MCP server「neijing-tools」（get_solar_term、get_shichen、search_neijing） |
-| `rag/` | 內經問答 RAG 後端（FastAPI `/api/ask`），尚未部署 |
+| `rag/` | 內經問答 RAG 後端（FastAPI `/api/ask`，LLM 用 OpenAI API），尚未部署 |
 | `eval/` | 50 題白話提問、30 題拒答題、評測腳本與報告 |
 | `scripts/` | `gen_today.py`：產生每日今日卡快取 |
 | `.github/workflows/daily-card.yml` | 每天台灣時間 00:05 產生 `docs/today.json`；安全測試或評測沒過就不提交 |
@@ -47,5 +47,5 @@ Settings → Pages → Build and deployment：Source 選「Deploy from a branch�
 - **程式碼**：尚未選定開源授權，在選定前保留所有權利。
 
 ## 還沒做的
-- 問答後端還沒部署，也還沒接 Claude API（沒有設定金鑰時用擷取式回答）。部署選項與費用估算見 `DEPLOY.md`。
+- 問答後端還沒部署。LLM 用 OpenAI API（也支援 Claude），金鑰只放後端主機；沒有設定時用擷取式回答。部署選項、型號與費用見 `DEPLOY.md`。
 - 《素問》全書、真正的中文句向量模型、LoRA 微調與 GraphRAG 列在下一階段。

@@ -1,0 +1,8 @@
+__pycache__
+.venv
+rag/index
+docs
+atlas
+web
+.git
+.env

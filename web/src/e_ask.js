@@ -15,6 +15,9 @@ $('answer').addEventListener('click',e=>{
   if(e.target.closest('#aiBtn'))aiExplain();
 });
 let lastQ='',lastHits=[];
+// 問答後端網址：在 a_head.html 的 <meta name="neijing-api"> 填後端網址（例如 https://api.example.com）才會啟用；留空就不呼叫任何後端
+const API=((document.querySelector('meta[name="neijing-api"]')||{}).content||'').replace(/\/$/,'');
+const aiOn=()=>!!(API||sample);
 function ask(){
   const q=$('q').value.trim();if(!q)return;lastQ=q;const out=$('answer');
   const s=safetyCheck(q);
@@ -22,11 +25,11 @@ function ask(){
   if(s==='medical'){out.innerHTML=`<div class="ans"><h3>這個問題建議直接問醫師</h3><p>你的問題提到症狀、疾病、用藥或特殊族群。這類情況需要醫師看過才能判斷，本站不提供診斷、藥方或劑量。請諮詢醫師或合格中醫師；緊急狀況請撥 119。</p></div>`;return}
   const hits=retrieve(q);lastHits=hits;
   if(!hits.length){out.innerHTML=`<div class="ans"><h3>內經沒有直接談到這個問題</h3><p>示範資料庫目前只收 39 段原文，可以換個說法，或試試上面的建議問題。</p></div>${fbRow(q)}`;return}
-  out.innerHTML=`<h3>找到 ${hits.length} 段相關原文</h3>${hits.map(passageCard).join('')}${sample?'<button class="btn solid" type="button" id="aiBtn">請 Claude 白話整理</button><p class="demo">Claude 只會根據上面幾段原文回答，結果僅供參考。</p><div id="aiOut" aria-live="polite"></div>':''}${fbRow(q)}`;
+  out.innerHTML=`<h3>找到 ${hits.length} 段相關原文</h3>${hits.map(passageCard).join('')}${aiOn()?`<button class="btn solid" type="button" id="aiBtn">${API?'請 AI 白話整理':'請 Claude 白話整理'}</button><p class="demo">${API?'AI':'Claude'} 只會根據上面幾段原文回答，結果僅供參考。</p><div id="aiOut" aria-live="polite"></div>`:''}${fbRow(q)}`;
   verifyQuotes();
 }
 async function aiExplain(){
-  const box=$('aiOut'),btn=$('aiBtn');if(!box||!sample)return;btn.disabled=true;box.innerHTML='<p class="demo">整理中…</p>';
+  const box=$('aiOut'),btn=$('aiBtn');if(!box||!aiOn())return;btn.disabled=true;box.innerHTML='<p class="demo">整理中…</p>';
   const ctx=lastHits.map(p=>`[${p.id}]《${p.c}》：${p.t}（白話：${p.p}）`).join('\n');
   const prompt=`你是「黃帝內經說人話」的解說員。只能根據下面編號的《黃帝內經》原文回答使用者的問題，用繁體中文、台灣用語、白話、120 字以內。
 規則：不做診斷、不開處方、不提藥名或劑量、不宣稱療效；內容一律說成「傳統觀點」。原文與問題無關時，answer 寫「內經沒有直接談到這個問題」，cite 留空陣列。
@@ -35,18 +38,27 @@ async function aiExplain(){
 ${ctx}
 問題：${lastQ}`;
   try{
-    const r=await sample.json(prompt,{modelTier:'default'});
-    const ans=String(r&&r.answer||'').slice(0,400);
-    const cites=(Array.isArray(r&&r.cite)?r.cite:[]).filter(id=>lastHits.some(p=>p.id===id));
+    let ans,cites,quotes=[];
+    if(API){ // 後端：安全分流、檢索、生成與引文逐字比對都在伺服器做，金鑰只在伺服器
+      const res=await fetch(API+'/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:lastQ})});
+      if(res.status===429)throw{code:'rate_limited'};
+      const r=await res.json();if(r.status!=='ok'){box.innerHTML=`<div class="ans">${esc(r.message||r.answer||'內經沒有直接談到這個問題。')}</div>`;return}
+      ans=String(r.answer||'').slice(0,400);cites=[];
+      quotes=(r.quotes||[]).filter(x=>PASSAGES.some(p=>p.t.includes(x.text)&&p.c===x.chapter));
+    }else{
+      const r=await sample.json(prompt,{modelTier:'default'});
+      ans=String(r&&r.answer||'').slice(0,400);
+      cites=(Array.isArray(r&&r.cite)?r.cite:[]).filter(id=>lastHits.some(p=>p.id===id));
+    }
     if(!ans||/藥|劑量|處方/.test(ans)){box.innerHTML='<div class="ans">這題的整理結果未通過安全檢查，請直接參考上方原文。</div>';return}
     const el=document.createElement('div');el.className='ans ai';
-    const h=document.createElement('h3');h.textContent='Claude 的白話整理';const p=document.createElement('p');p.textContent=ans;
+    const h=document.createElement('h3');h.textContent=API?'AI 的白話整理':'Claude 的白話整理';const p=document.createElement('p');p.textContent=ans;
     el.append(h,p);
-    if(cites.length){const c=document.createElement('p');c.className='cite';c.textContent='依據：'+cites.map(id=>{const x=PASSAGES.find(q=>q.id===id);return`「${x.t}」《${x.c}》`}).join('、');el.append(c)}
+    if(cites.length||quotes.length){const c=document.createElement('p');c.className='cite';c.textContent='依據：'+(quotes.length?quotes.map(x=>`「${x.text}」《${x.chapter}》`):cites.map(id=>{const x=PASSAGES.find(q=>q.id===id);return`「${x.t}」《${x.c}》`})).join('、');el.append(c)}
     const t=document.createElement('p');t.className='demo';t.innerHTML='<span class="tag">傳統觀點</span>AI 整理，僅供參考，不能取代醫師建議。';el.append(t);
     box.replaceChildren(el);
   }catch(err){
-    box.innerHTML=`<div class="ans">${err&&err.code==='rate_limited'?'目前使用次數太多，請稍後再試。':err&&err.code==='not_granted'?'沒有取得使用 Claude 的同意，仍可參考上方原文。':'這次整理沒有成功，請稍後再試。'}</div>`;
+    box.innerHTML=`<div class="ans">${err&&err.code==='rate_limited'?'目前使用次數太多，請稍後再試。':err&&err.code==='not_granted'?'沒有取得使用 AI 的同意，仍可參考上方原文。':'這次整理沒有成功，請稍後再試。'}</div>`;
   }finally{btn.disabled=false}
 }
 $('askForm').addEventListener('submit',e=>{e.preventDefault();ask()});

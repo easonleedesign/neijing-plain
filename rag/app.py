@@ -36,7 +36,7 @@ def _allow(ip: str) -> bool:
 
 @app.get("/api/health")
 def health():
-    return {"ok": True, "chunks": len(retriever.chunks), "generator": "claude" if os.environ.get("CLAUDE_MODEL") else "extractive"}
+    return {"ok": True, "chunks": len(retriever.chunks), "generator": os.environ.get("LLM_PROVIDER") or "extractive"}
 
 @app.post("/api/ask")
 def ask(body: Ask, request: Request):
