@@ -9,24 +9,51 @@ NO_ANSWER = "內經沒有直接談到這個問題。"
 SYSTEM = """你是「黃帝內經說人話」的解說員，用繁體中文（台灣用語）、白話、120 字以內回答。
 規則：
 1. 只能根據使用者訊息裡編號的《黃帝內經》原文段落回答，不能用段落以外的知識。
-2. 段落沒有談到的，answer 寫「內經沒有直接談到這個問題。」，quotes 留空。
+2. 段落有相關內容就整理回答，可以把幾段合起來說明；段落完全沒有相關內容時，answer 才寫「內經沒有直接談到這個問題。」，quotes 留空。
 3. 不做診斷、不開處方、不提藥名與劑量、不宣稱療效。
 4. 開頭用「從傳統觀點來看，」。
-5. quotes 只能逐字複製段落裡的原文短句，並附篇名（例如「素問・四氣調神大論」）。"""
+5. quotes 只能逐字複製段落裡的原文短句（保留原本的標點），並附篇名（例如「素問・四氣調神大論」）。"""
 SCHEMA = {"type": "object", "additionalProperties": False, "required": ["answer", "quotes"],
           "properties": {"answer": {"type": "string"},
                          "quotes": {"type": "array", "items": {"type": "object", "additionalProperties": False,
                                     "required": ["text", "chapter"],
                                     "properties": {"text": {"type": "string"}, "chapter": {"type": "string"}}}}}}
 
+import re
+_PUNCT = re.compile(r"[\s，。、；：！？「」『』《》〈〉（）()·・.,;:!?\"'…]")
+def _norm(x):
+    return _PUNCT.sub("", x or "")
+
 def verify_quotes(quotes, passages):
-    """逐字比對：quote 必須是某段檢索原文的子字串，篇名也要一致。"""
-    kept = []
+    """逐字比對：quote 必須是某段檢索原文的子字串（忽略標點與空白差異），篇名一律改用該段原文的篇名。
+    回傳的 text 取原文裡對應的那一段，確保顯示的字跟原文一模一樣。"""
+    kept, seen = [], set()
     for q in quotes or []:
-        t, ch = (q.get("text") or "").strip(), (q.get("chapter") or "").strip()
-        if t and any(t in p["text"] and (not ch or ch == p["chapter"]) for p in passages):
-            kept.append({"text": t, "chapter": ch or next(p["chapter"] for p in passages if t in p["text"])})
+        for piece in re.split(r"[…⋯]+|\.\.\.", (q.get("text") or "")):
+            t = _norm(piece)
+            if len(t) < 3:
+                continue
+            for p in passages:
+                if t in _norm(p["text"]):
+                    exact = _exact_span(p["text"], t)
+                    if exact and exact not in seen:
+                        seen.add(exact); kept.append({"text": exact, "chapter": p["chapter"]})
+                    break
     return kept
+
+def _exact_span(text, normed):
+    """在原文裡找出去掉標點後等於 normed 的最短連續片段。"""
+    for i in range(len(text)):
+        if _norm(text[i]) == "":
+            continue
+        acc = ""
+        for j in range(i, len(text)):
+            acc += _norm(text[j])
+            if acc == normed:
+                return text[i:j + 1]
+            if not normed.startswith(acc):
+                break
+    return None
 
 def extractive(passages):
     ans = "從傳統觀點來看，" + "；".join(p["plain"].rstrip("。") for p in passages[:2] if p.get("plain")) + "。"
