@@ -1,0 +1,23 @@
+# Render Blueprint：問答後端（rag/app.py）。在 Render 後台選 New → Blueprint，連到這個 repo 就會照這份設定建立服務。
+# 金鑰（OPENAI_API_KEY）標成 sync: false，建立時由你在 Render 畫面上自己填，不會寫進 repo。
+services:
+  - type: web
+    name: neijing-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: ./
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: LLM_PROVIDER
+        value: openai
+      - key: OPENAI_MODEL
+        value: gpt-6.1-terra
+      - key: ALLOW_ORIGINS
+        value: https://easonleedesign.github.io
+      - key: DAILY_LIMIT
+        value: "20"
+      - key: OPENAI_API_KEY
+        sync: false

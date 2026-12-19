@@ -8,5 +8,5 @@ head = r("a_head.html").replace("</style>", r("v5.css") + "\n</style>", 1)
 parts = ["meshopt_decoder.js", "meshopt_ref.js", "data.js", "c_data.js", "safety.js", "core.js", "j_theme.js", "k_hero.js",
          "d_render.js", "h_body3d.js", "l_init.js", "g_tools.js", "e_ask.js"]
 js = "\n".join(r(p) for p in parts) + "\nwindow.__body=Body3D;window.__hero=Hero;window.__paint=Paint;window.__themes=THEMES;\n"
-OUT.write_text(head + r("b_ask_about.html") + "<script>{\n" + js + "\n}</script>\n" + r("tail.html"), encoding="utf-8")
+OUT.write_text(head + r("b_ask_about.html") + '<script src="config.js"></script>\n<script>{\n' + js + "\n}</script>\n" + r("tail.html"), encoding="utf-8")
 print("wrote", OUT, OUT.stat().st_size, "bytes")

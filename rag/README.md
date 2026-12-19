@@ -30,7 +30,10 @@ curl -s localhost:8000/api/ask -H 'Content-Type: application/json' -d '{"questio
 | `RERANK_MODEL` | 否 | cross-encoder 重排序模型名稱 |
 
 ## 接到網站
-後端上線後，把網址填進 `web/src/a_head.html` 的 `<meta name="neijing-api" content="https://你的後端網址">`，再跑 `python web/build.py`。網站的內經問答就會出現「請 AI 白話整理」按鈕，改呼叫後端；留空就不呼叫任何後端。
+後端上線後，把網址填進 `docs/config.js` 的 `window.NEIJING_API`，推上 GitHub 即可，不用重新組網站。網站的內經問答就會出現「請 AI 白話整理」按鈕，改呼叫後端；留空就不呼叫任何後端。
+
+## 部署到 Render
+repo 根目錄的 `render.yaml` 是 Render Blueprint，步驟見 `DEPLOY.md`。
 
 ## 用 Docker 部署
 ```bash

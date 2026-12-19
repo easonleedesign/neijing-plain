@@ -17,14 +17,14 @@
 ## 資料夾
 | 資料夾 | 內容 |
 | --- | --- |
-| `docs/` | GitHub Pages 網站（組好的單頁網站、3D 人體穴位圖、語音檔、安全測試頁、每日 `today.json`） |
+| `docs/` | GitHub Pages 網站（組好的單頁網站、3D 人體穴位圖、語音檔、安全測試頁、每日 `today.json`；`config.js` 填問答後端網址） |
 | `web/` | 網站原始碼，`python web/build.py` 組成 `docs/index.html` |
 | `atlas/` | 3D 人體穴位圖原始碼（Vite + React + three.js），`npm ci && npm run build` 後把 `dist/` 複製到 `docs/atlas/` |
 | `data/` | 節氣、時辰、五行、經脈、穴位、39 段原文等 JSON，網站與後端共用 |
 | `safety/` | 安全守門規則、30＋30 題測試、上線前人工審查清單 |
 | `neijing_core/` | Python 共用核心：節氣、時辰、檢索、安全規則 |
 | `mcp_server/` | MCP server「neijing-tools」（get_solar_term、get_shichen、search_neijing） |
-| `rag/` | 內經問答 RAG 後端（FastAPI `/api/ask`，LLM 用 OpenAI API），尚未部署 |
+| `rag/` | 內經問答 RAG 後端（FastAPI `/api/ask`，LLM 用 OpenAI API），部署設定在 `render.yaml`、`Dockerfile` |
 | `eval/` | 50 題白話提問、30 題拒答題、評測腳本與報告 |
 | `scripts/` | `gen_today.py`：產生每日今日卡快取 |
 | `.github/workflows/daily-card.yml` | 每天台灣時間 00:05 產生 `docs/today.json`；安全測試或評測沒過就不提交 |

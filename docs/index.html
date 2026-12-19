@@ -621,6 +621,7 @@ body.cardstage .herocard>*{position:relative;z-index:1}
 <footer><div class="wrap">
   <b>醫療免責聲明</b>　本站內容為傳統養生知識整理，僅供參考，不能取代醫師診斷與治療。身體不適或正在用藥，請諮詢合格醫師或中醫師。若有立即危險請撥 119；情緒低落需要有人聊聊，可撥衛福部安心專線 1925。
 </div></footer>
+<script src="config.js"></script>
 <script>{
 // This file is part of meshoptimizer library and is distributed under the terms of MIT License.
 // Copyright (C) 2016-2024, by Arseny Kapoulkine (arseny.kapoulkine@gmail.com)
@@ -2326,8 +2327,8 @@ $('answer').addEventListener('click',e=>{
   if(e.target.closest('#aiBtn'))aiExplain();
 });
 let lastQ='',lastHits=[];
-// 問答後端網址：在 a_head.html 的 <meta name="neijing-api"> 填後端網址（例如 https://api.example.com）才會啟用；留空就不呼叫任何後端
-const API=((document.querySelector('meta[name="neijing-api"]')||{}).content||'').replace(/\/$/,'');
+// 問答後端網址：在 docs/config.js 的 window.NEIJING_API（或 a_head.html 的 <meta name="neijing-api">）填後端網址才會啟用；留空就不呼叫任何後端
+const API=String(window.NEIJING_API||(document.querySelector('meta[name="neijing-api"]')||{}).content||'').replace(/\/$/,'');
 const aiOn=()=>!!(API||sample);
 function ask(){
   const q=$('q').value.trim();if(!q)return;lastQ=q;const out=$('answer');

@@ -25,16 +25,18 @@
 
 每日排程不呼叫模型，所以 GitHub Actions 不需要設金鑰。
 
-## 3. 後端主機（擇一）
-後端是一個 Docker 容器（repo 根目錄的 `Dockerfile`），很輕，最小規格就夠。費用依平台與流量而定，選定後再看該平台當時的價格頁。
+## 3. 後端主機：Render
+後端用 Render 的免費方案部署，設定寫在 repo 根目錄的 `render.yaml`（Docker、新加坡機房、健康檢查 `/api/health`、推新版自動重新部署）。
 
-| 選項 | 好處 | 要注意 |
-| --- | --- | --- |
-| Google Cloud Run | 依實際用量計費，用量小時可能落在免費額度內（以官方價格頁為準） | 要綁 Google Cloud 帳單 |
-| Render | 連 GitHub repo 就能部署，設定最少 | 免費方案閒置後可能休眠，第一題會比較慢 |
-| 先不部署 | 不用付費、不用金鑰 | 網站只有前端關鍵字檢索，沒有 AI 白話整理 |
+部署步驟（帳號、條款與金鑰都由你自己操作）：
+1. 到 render.com 註冊或登入，用 GitHub 帳號登入最省事。
+2. 後台右上角選 **New** → **Blueprint**，授權 Render 讀取 GitHub，選 `easonleedesign/neijing-plain`。
+3. Render 讀到 `render.yaml` 後會列出服務 `neijing-api`，並要你填 `OPENAI_API_KEY`：貼上你在 OpenAI 後台建的專案金鑰。
+4. 按 **Apply** 建立。第一次建置約需幾分鐘，完成後服務頁面上方會出現網址，例如 `https://neijing-api.onrender.com`。
+5. 打開「網址/api/health」，看到 `"ok": true` 就代表後端正常。
+6. 回 GitHub，編輯 `docs/config.js`，把網址填進 `window.NEIJING_API = "…"` 的引號裡，存檔提交。網站的內經問答就會出現「請 AI 白話整理」。
 
-部署好之後把後端網址填進 `web/src/a_head.html` 的 `<meta name="neijing-api">`，重新組網站。
+免費方案閒置一段時間後會休眠，休眠後的第一題要等後端醒來，會比較慢。若 Render 不接受 Blueprint 裡的免費方案，在建立畫面改選免費方案即可。
 
 ## 4. 知識庫與向量模型
 - 《素問》全書：選定底本並確認授權後，放成每篇一個 .txt，再跑 `python -m rag.ingest --corpus 資料夾`。

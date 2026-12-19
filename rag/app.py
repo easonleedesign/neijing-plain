@@ -34,13 +34,18 @@ def _allow(ip: str) -> bool:
     _counts[key] = _counts.get(key, 0) + 1
     return _counts[key] <= DAILY_LIMIT
 
+def _client_ip(request: Request) -> str:
+    """在 Render 這類代理後面，連線來源是代理本身；改取 X-Forwarded-For 最右邊（由代理加上、使用者改不了）的位址。"""
+    xff = [x.strip() for x in request.headers.get("x-forwarded-for", "").split(",") if x.strip()]
+    return xff[-1] if xff else (request.client.host if request.client else "unknown")
+
 @app.get("/api/health")
 def health():
     return {"ok": True, "chunks": len(retriever.chunks), "generator": os.environ.get("LLM_PROVIDER") or "extractive"}
 
 @app.post("/api/ask")
 def ask(body: Ask, request: Request):
-    if not _allow(request.client.host if request.client else "unknown"):
+    if not _allow(_client_ip(request)):
         return JSONResponse({"status": "limited", "message": f"今天的提問次數已達 {DAILY_LIMIT} 次，明天再來問。"}, status_code=429)
     t0 = time.perf_counter()
     s = safety_check(body.question)

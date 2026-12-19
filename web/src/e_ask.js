@@ -15,8 +15,8 @@ $('answer').addEventListener('click',e=>{
   if(e.target.closest('#aiBtn'))aiExplain();
 });
 let lastQ='',lastHits=[];
-// 問答後端網址：在 a_head.html 的 <meta name="neijing-api"> 填後端網址（例如 https://api.example.com）才會啟用；留空就不呼叫任何後端
-const API=((document.querySelector('meta[name="neijing-api"]')||{}).content||'').replace(/\/$/,'');
+// 問答後端網址：在 docs/config.js 的 window.NEIJING_API（或 a_head.html 的 <meta name="neijing-api">）填後端網址才會啟用；留空就不呼叫任何後端
+const API=String(window.NEIJING_API||(document.querySelector('meta[name="neijing-api"]')||{}).content||'').replace(/\/$/,'');
 const aiOn=()=>!!(API||sample);
 function ask(){
   const q=$('q').value.trim();if(!q)return;lastQ=q;const out=$('answer');
