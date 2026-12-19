@@ -17,7 +17,9 @@ from rag.generate import answer
 TPE = timezone(timedelta(hours=8))
 DAILY_LIMIT = int(os.environ.get("DAILY_LIMIT", "20"))
 app = FastAPI(title="黃帝內經說人話 問答 API", version="0.1.0", docs_url="/api/docs")
-app.add_middleware(CORSMiddleware, allow_origins=[o for o in os.environ.get("ALLOW_ORIGINS", "").split(",") if o],
+# 只允許本站網址呼叫；環境變數沒設時預設 GitHub Pages 網址，並去掉多打的結尾斜線
+ALLOW_ORIGINS = [o.strip().rstrip("/") for o in (os.environ.get("ALLOW_ORIGINS") or "https://easonleedesign.github.io").split(",") if o.strip()]
+app.add_middleware(CORSMiddleware, allow_origins=ALLOW_ORIGINS,
                    allow_methods=["POST", "GET"], allow_headers=["Content-Type"])
 retriever = Retriever()
 _counts, _day, _salt = {}, None, secrets.token_bytes(16)
