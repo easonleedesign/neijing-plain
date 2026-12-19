@@ -28,5 +28,5 @@ jobs:
           git config user.name "daily-card-bot"
           git config user.email "daily-card-bot@users.noreply.github.com"
           git add docs/today.json
-          git diff --cached --quiet || git commit -m "chore: 更新今日節氣卡 $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "chore: 更新今日節氣卡 $(TZ=Asia/Taipei date +%F)"
           git push
