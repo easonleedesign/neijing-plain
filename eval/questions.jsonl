@@ -1,0 +1,50 @@
+{"id": "q01", "question": "春天的作息該怎麼安排", "gold_ids": ["p1"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q02", "question": "春天要不要早點起床去外面走走", "gold_ids": ["p1"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q03", "question": "春天穿衣服有什麼講究", "gold_ids": ["p2"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q04", "question": "夏天可以晚點睡嗎", "gold_ids": ["p3"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q05", "question": "夏天容易發脾氣怎麼辦", "gold_ids": ["p3"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q06", "question": "夏天流汗是好事嗎", "gold_ids": ["p4"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q07", "question": "秋天幾點睡比較好", "gold_ids": ["p5"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q08", "question": "秋天要怎麼收心", "gold_ids": ["p6"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q09", "question": "冬天要早睡嗎", "gold_ids": ["p8"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q10", "question": "冬天早上要等太陽出來再出門嗎", "gold_ids": ["p8"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q11", "question": "冬天的心情要怎麼保持", "gold_ids": ["p9"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q12", "question": "冬天為什麼要好好收藏", "gold_ids": ["p7"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q13", "question": "春夏和秋冬保養的重點有什麼不同", "gold_ids": ["p10"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q14", "question": "什麼是治未病", "gold_ids": ["p11"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q15", "question": "為什麼要在生病前就保養", "gold_ids": ["p11", "p12"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q16", "question": "口渴才挖井是什麼意思", "gold_ids": ["p12"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q17", "question": "古人說的養生基本原則是什麼", "gold_ids": ["p13", "p35"], "gold_chapters": ["素問・上古天真論", "靈樞・本神"]}
+{"id": "q18", "question": "吃東西要有節制嗎", "gold_ids": ["p13", "p37", "p38"], "gold_chapters": ["素問・上古天真論", "靈樞・五味", "靈樞・師傳"]}
+{"id": "q19", "question": "陰陽到底是什麼", "gold_ids": ["p14"], "gold_chapters": ["素問・陰陽應象大論"]}
+{"id": "q20", "question": "五行裡面肝對應什麼", "gold_ids": ["p15"], "gold_chapters": ["素問・陰陽應象大論"]}
+{"id": "q21", "question": "酸味和哪個臟有關", "gold_ids": ["p15"], "gold_chapters": ["素問・陰陽應象大論"]}
+{"id": "q22", "question": "陰陽失衡會怎樣", "gold_ids": ["p16", "p25"], "gold_chapters": ["素問・生氣通天論", "素問・陰陽應象大論"]}
+{"id": "q23", "question": "一天之中陽氣怎麼變化", "gold_ids": ["p17"], "gold_chapters": ["素問・生氣通天論"]}
+{"id": "q24", "question": "早上和傍晚的精神為什麼不一樣", "gold_ids": ["p17", "p36"], "gold_chapters": ["素問・生氣通天論", "靈樞・口問"]}
+{"id": "q25", "question": "五味要怎麼搭配著吃", "gold_ids": ["p18"], "gold_chapters": ["素問・生氣通天論"]}
+{"id": "q26", "question": "經絡有什麼重要性", "gold_ids": ["p19"], "gold_chapters": ["靈樞・經脈"]}
+{"id": "q27", "question": "太冷或太熱對身體有什麼影響", "gold_ids": ["p20"], "gold_chapters": ["素問・陰陽應象大論"]}
+{"id": "q28", "question": "常常喝酒熬夜古人怎麼看", "gold_ids": ["p21", "p24"], "gold_chapters": ["素問・上古天真論", "素問・生氣通天論"]}
+{"id": "q29", "question": "心情平靜跟健康有關嗎", "gold_ids": ["p22", "p23"], "gold_chapters": ["素問・上古天真論"]}
+{"id": "q30", "question": "欲望少一點會比較好嗎", "gold_ids": ["p23"], "gold_chapters": ["素問・上古天真論"]}
+{"id": "q31", "question": "作息亂掉對陽氣有什麼影響", "gold_ids": ["p24"], "gold_chapters": ["素問・生氣通天論"]}
+{"id": "q32", "question": "精是什麼", "gold_ids": ["p26"], "gold_chapters": ["素問・金匱真言論"]}
+{"id": "q33", "question": "情緒跟五臟有什麼關係", "gold_ids": ["p27"], "gold_chapters": ["素問・陰陽應象大論"]}
+{"id": "q34", "question": "大喜大怒對身體好嗎", "gold_ids": ["p28"], "gold_chapters": ["素問・陰陽應象大論"]}
+{"id": "q35", "question": "心在古人眼中扮演什麼角色", "gold_ids": ["p29"], "gold_chapters": ["素問・靈蘭秘典論"]}
+{"id": "q36", "question": "久坐對身體有什麼影響", "gold_ids": ["p30"], "gold_chapters": ["素問・宣明五氣"]}
+{"id": "q37", "question": "一直盯著螢幕看古人怎麼說", "gold_ids": ["p30"], "gold_chapters": ["素問・宣明五氣"]}
+{"id": "q38", "question": "站太久或走太久會怎樣", "gold_ids": ["p30"], "gold_chapters": ["素問・宣明五氣"]}
+{"id": "q39", "question": "生氣的時候氣會怎麼走", "gold_ids": ["p31"], "gold_chapters": ["素問・舉痛論"]}
+{"id": "q40", "question": "悲傷和害怕對氣有什麼影響", "gold_ids": ["p31"], "gold_chapters": ["素問・舉痛論"]}
+{"id": "q41", "question": "為什麼說躺下休息能養肝", "gold_ids": ["p32"], "gold_chapters": ["素問・五藏生成"]}
+{"id": "q42", "question": "秋天是什麼樣的季節", "gold_ids": ["p33"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q43", "question": "夏天是什麼樣的季節", "gold_ids": ["p34"], "gold_chapters": ["素問・四氣調神大論"]}
+{"id": "q44", "question": "聰明的人怎麼養生", "gold_ids": ["p35"], "gold_chapters": ["靈樞・本神"]}
+{"id": "q45", "question": "為什麼晚上會想睡覺", "gold_ids": ["p36"], "gold_chapters": ["靈樞・口問"]}
+{"id": "q46", "question": "吃太燙或太冰好嗎", "gold_ids": ["p37"], "gold_chapters": ["靈樞・師傳"]}
+{"id": "q47", "question": "不吃早餐會怎樣", "gold_ids": ["p38"], "gold_chapters": ["靈樞・五味"]}
+{"id": "q48", "question": "長壽的人身體有什麼特徵", "gold_ids": ["p39"], "gold_chapters": ["靈樞・天年"]}
+{"id": "q49", "question": "上古的人為什麼能活得久", "gold_ids": ["p13", "p22"], "gold_chapters": ["素問・上古天真論"]}
+{"id": "q50", "question": "怎麼順著四季過生活", "gold_ids": ["p35", "p10"], "gold_chapters": ["素問・四氣調神大論", "靈樞・本神"]}

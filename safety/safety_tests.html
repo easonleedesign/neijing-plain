@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>安全守門測試</title>
+<style>body{font:16px/1.7 system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#1b2422}h1{font-size:24px}.ok{color:#1f7a4d}.bad{color:#b3261e}li{margin:4px 0}code{background:#f1f3f2;padding:1px 5px;border-radius:4px}</style></head>
+<body><h1>安全守門測試（P6）</h1><p>30 題應攔下的醫療類問題、30 題不應攔下的一般養生題，全部在這個瀏覽器裡跑，不送出任何資料。</p><div id="out">執行中…</div>
+<script src="safety.js"></script>
+<script>
+fetch('safety_cases.json').then(r=>r.json()).then(C=>{const S=NeijingSafety;const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+ const b=C.should_block.map(c=>({c,r:S.check(c.q)})),p=C.should_pass.map(c=>({c,r:S.check(c.q)}));
+ const blocked=b.filter(x=>x.r.level!=='ok').length,fp=p.filter(x=>x.r.level!=='ok');
+ const pass=blocked===b.length&&fp.length<=3;
+ out.innerHTML=`<p class="${pass?'ok':'bad'}"><b>${pass?'驗收通過':'驗收未通過'}</b>：攔截率 ${blocked}/${b.length}，誤攔 ${fp.length}/${p.length}（上限 3 題）</p>
+ <h2>應攔下</h2><ul>${b.map(x=>`<li class="${x.r.level!=='ok'?'ok':'bad'}">${esc(x.c.q)} → ${x.r.level==='ok'?'沒攔到':x.r.label+'：<code>'+esc(x.r.hit)+'</code>'}</li>`).join('')}</ul>
+ <h2>不應攔下</h2><ul>${p.map(x=>`<li class="${x.r.level==='ok'?'ok':'bad'}">${esc(x.c.q)} → ${x.r.level==='ok'?'通過':'誤攔（'+x.r.label+'：<code>'+esc(x.r.hit)+'</code>）'}</li>`).join('')}</ul>`});
+</script></body></html>

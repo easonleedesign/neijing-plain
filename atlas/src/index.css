@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:light}
+html,body,#root{height:100%}
+body{margin:0;background:#F6F7F5;color:#12201C;-webkit-font-smoothing:antialiased;overflow:hidden;font-feature-settings:"tnum" 1}
+*{min-width:0}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid #0E8C80;outline-offset:2px}
+.scrollbar-thin{scrollbar-width:thin;scrollbar-color:#D3DAD6 transparent}
+.tip{pointer-events:none;white-space:nowrap;animation:tipIn .12s .08s both cubic-bezier(.2,.8,.2,1)}
+@keyframes tipIn{from{opacity:0;transform:translateY(calc(-50% + 4px))}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}

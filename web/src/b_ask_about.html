@@ -1,0 +1,49 @@
+<section id="v-ask" aria-label="內經問答">
+  <div class="wrap pagehead"><div class="mist"><p class="kicker">內經問答</p><h1><span>用白話問，</span><span>答案附原文</span></h1></div></div>
+  <div class="wrap band2">
+  <h2>你想問什麼？</h2>
+  <p class="lead">用白話問，回答一定附上《黃帝內經》原文與篇名。找不到依據時會直說「內經沒有直接談到」。</p>
+  <div class="warn">不提供診斷、藥方或劑量。問題提到症狀、疾病或用藥時，會改為建議就醫。</div>
+  <form class="ask" id="askForm">
+    <input id="q" name="q" type="text" placeholder="例如：冬天要早睡嗎？" aria-label="你的問題" autocomplete="off">
+    <button class="btn solid" type="submit">問</button>
+  </form>
+  <div class="chips" style="margin-top:12px" id="sugg"></div>
+  <p class="demo" id="modeNote">示範模式：目前用前端關鍵字比對 39 段原文；有「請 Claude 白話整理」按鈕時，Claude 只會根據檢索到的原文回答。正式版會接 RAG 後端。每段原文附篇章連結，可對照全篇。</p>
+  <div class="answer" id="answer" aria-live="polite"></div>
+  <svg class="cloud" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div id="tool-check">
+    <h2 id="check">轉傳的養生文，查查看</h2>
+    <p class="lead">把群組轉傳的養生文貼上來，看《黃帝內經》原文有沒有這樣說、出處在哪一篇，也會標出常見的誇大用語。</p>
+    <textarea id="claim" rows="5" placeholder="例如：黃帝內經說冬天要早睡晚起，等太陽出來再起床。" aria-label="要查核的養生說法"></textarea>
+    <div class="daynav"><button class="btn solid" type="button" id="ckGo">查核</button></div>
+    <div id="ckOut" aria-live="polite" style="margin-top:18px"></div>
+  </div>
+</div></section>
+
+<section id="v-about" aria-label="關於與來源">
+  <div class="wrap pagehead"><div class="mist"><p class="kicker">關於與來源</p><h1><span>黃帝內經</span><span>說人話</span></h1></div></div>
+  <div class="wrap band2">
+  <h2>關於這個網站</h2>
+  <p class="lead">「黃帝內經說人話」是一個 MVP 原型，以《黃帝內經》原文與官方節氣資料為知識底，用白話整理傳統養生觀念。它是「AI 說人話」系列的一部分。</p>
+  <div class="cols">
+    <div class="card"><h3>三條規則</h3><p>一、不做診斷、不開處方、不給劑量。<br>二、每句建議都標「傳統觀點」並附原文篇名。<br>三、節氣日期只用官方資料表，不讓程式或模型推算。</p></div>
+    <div class="card"><h3>原文怎麼用</h3><p>《黃帝內經》原文為公有領域。本站只引用一到兩句的短句，白話說明全部自撰，不使用現代譯註、書籍或其他網站文字。原文用兩個網站交叉核對；各版本用字略有差異（例如「此謂」與「此為」），本站採繁體版用字。</p></div>
+    <div class="card"><h3>還沒做的</h3><p>RAG 後端與《素問》全書知識庫、節氣 MCP server、評測題庫、每日排程。上線前需請中醫師審稿。</p></div>
+  </div>
+  <h3 style="margin-top:28px">資料來源</h3>
+  <ul class="src">
+    <li><a href="https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf">中央氣象署 115 年（2026）日曆資料表</a>：2026 年二十四節氣日期時刻</li>
+    <li><a href="https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf">中央氣象署 116 年（2027）日曆資料表</a>：2027 年二十四節氣日期時刻</li>
+    <li><a href="https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_sy.cgi?lst=9&amp;year=2027">日本國立天文台 2027 年二十四節氣</a>：與 2027 年資料逐筆交叉核對（日本時間減一小時）</li>
+    <li><a href="https://www.huangdineijing.org/">黃帝內經原文在線</a>：《素問》《靈樞》全文（簡體，CC BY 4.0），用來比對原文與提供篇章連結</li>
+    <li><a href="https://acupun.site/huangdineijing/suwen01.html">再探針灸大成網站・黃帝內經無壓力閱讀版</a>：繁體原文，用來交叉核對用字</li>
+    <li><a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> 與 matcha-icefall-zh-baker 中文語音模型：辦公室按摩教練的語音事先用它錄成音檔。模型的訓練資料（標貝中文語料）限非商業用途，正式上線前需換成可商用的語音。</li>
+  </ul>
+  <p class="demo">節氣資料涵蓋 2026 年 1 月 5 日至 2027 年 12 月 31 日，其他日期顯示「尚未匯入」。節氣插畫與頁首 3D 水墨山水（亭、塔、小舟、雲霧）皆為本站原創，3D 以開源的 three.js r128（MIT 授權）繪製；當令食材依台灣產季概略整理；身體狀態對應、穴位位置與按法為本站自撰白話，上線前需請中醫師審稿。</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <b>醫療免責聲明</b>　本站內容為傳統養生知識整理，僅供參考，不能取代醫師診斷與治療。身體不適或正在用藥，請諮詢合格醫師或中醫師。若有立即危險請撥 119；情緒低落需要有人聊聊，可撥衛福部安心專線 1925。
+</div></footer>

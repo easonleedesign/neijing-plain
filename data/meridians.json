@@ -1,0 +1,86 @@
+[
+ {
+  "name": "手太陰肺經",
+  "limb": "手",
+  "yinyang": "陰",
+  "element": "金",
+  "shichen": "寅"
+ },
+ {
+  "name": "手陽明大腸經",
+  "limb": "手",
+  "yinyang": "陽",
+  "element": "金",
+  "shichen": "卯"
+ },
+ {
+  "name": "足陽明胃經",
+  "limb": "足",
+  "yinyang": "陽",
+  "element": "土",
+  "shichen": "辰"
+ },
+ {
+  "name": "足太陰脾經",
+  "limb": "足",
+  "yinyang": "陰",
+  "element": "土",
+  "shichen": "巳"
+ },
+ {
+  "name": "手少陰心經",
+  "limb": "手",
+  "yinyang": "陰",
+  "element": "火",
+  "shichen": "午"
+ },
+ {
+  "name": "手太陽小腸經",
+  "limb": "手",
+  "yinyang": "陽",
+  "element": "火",
+  "shichen": "未"
+ },
+ {
+  "name": "足太陽膀胱經",
+  "limb": "足",
+  "yinyang": "陽",
+  "element": "水",
+  "shichen": "申"
+ },
+ {
+  "name": "足少陰腎經",
+  "limb": "足",
+  "yinyang": "陰",
+  "element": "水",
+  "shichen": "酉"
+ },
+ {
+  "name": "手厥陰心包經",
+  "limb": "手",
+  "yinyang": "陰",
+  "element": "火",
+  "shichen": "戌"
+ },
+ {
+  "name": "手少陽三焦經",
+  "limb": "手",
+  "yinyang": "陽",
+  "element": "火",
+  "shichen": "亥"
+ },
+ {
+  "name": "足少陽膽經",
+  "limb": "足",
+  "yinyang": "陽",
+  "element": "木",
+  "shichen": "子"
+ },
+ {
+  "name": "足厥陰肝經",
+  "limb": "足",
+  "yinyang": "陰",
+  "element": "木",
+  "shichen": "丑"
+ }
+]

@@ -1,0 +1,32 @@
+# 每天台灣時間 00:05（UTC 16:05）產生 today.json 並提交。
+# 網站從 docs/ 發布，today.json 放在 docs/ 給網站與其他工具讀取。
+name: daily-card
+on:
+  schedule:
+    - cron: "5 16 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 產生今日卡快取
+        run: python scripts/gen_today.py --out docs/today.json
+      - name: 安全守門與評測（沒過就不提交）
+        run: |
+          node safety/run_safety_tests.js
+          pip install numpy
+          python -m rag.ingest
+          python eval/run_eval.py
+      - name: 提交
+        run: |
+          git config user.name "daily-card-bot"
+          git config user.email "daily-card-bot@users.noreply.github.com"
+          git add docs/today.json
+          git diff --cached --quiet || git commit -m "chore: 更新今日節氣卡 $(date -u +%F)"
+          git push

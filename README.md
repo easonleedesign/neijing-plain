@@ -1,0 +1,51 @@
+# 黃帝內經說人話
+
+把《黃帝內經》說成今天用得上的話：以二十四節氣與《內經》原文為底，用白話整理傳統養生觀念。
+
+網站：從 `docs/` 用 GitHub Pages 發布（開啟方式見下方「GitHub Pages」）。
+
+> **醫療免責**：本站內容為傳統養生知識整理，僅供參考，不能取代醫師診斷與治療。身體不適或正在用藥，請諮詢合格醫師或中醫師；緊急狀況請撥 119。有傷害自己的念頭，請撥衛福部安心專線 1925。
+
+## 功能
+- **今日節氣**：依當天節氣換配色與山水插畫，給起居、飲食、心情建議，附天時盤與十二時辰。
+- **不舒服找穴位**：回答三個問題，先檢查需要就醫的情況，再推薦穴位並在 3D 人體上示範怎麼找。
+- **辦公室按摩**：肩頸、眼睛、手腕三組 3 分鐘按摩，有語音與 3D 示範。
+- **內經問答**：用白話問，回答附《內經》原文與篇名；另可查核轉傳的養生文。
+- **陰陽五行**：從身體狀態看五行相生相剋。
+- **3D 人體穴位圖**（`docs/atlas/`）：14 經絡、62 個穴位，點穴位後鏡頭帶你去找。穴位位置為示意，未經醫學驗證。
+
+## 資料夾
+| 資料夾 | 內容 |
+| --- | --- |
+| `docs/` | GitHub Pages 網站（組好的單頁網站、3D 人體穴位圖、語音檔、安全測試頁、每日 `today.json`） |
+| `web/` | 網站原始碼，`python web/build.py` 組成 `docs/index.html` |
+| `atlas/` | 3D 人體穴位圖原始碼（Vite + React + three.js），`npm ci && npm run build` 後把 `dist/` 複製到 `docs/atlas/` |
+| `data/` | 節氣、時辰、五行、經脈、穴位、39 段原文等 JSON，網站與後端共用 |
+| `safety/` | 安全守門規則、30＋30 題測試、上線前人工審查清單 |
+| `neijing_core/` | Python 共用核心：節氣、時辰、檢索、安全規則 |
+| `mcp_server/` | MCP server「neijing-tools」（get_solar_term、get_shichen、search_neijing） |
+| `rag/` | 內經問答 RAG 後端（FastAPI `/api/ask`），尚未部署 |
+| `eval/` | 50 題白話提問、30 題拒答題、評測腳本與報告 |
+| `scripts/` | `gen_today.py`：產生每日今日卡快取 |
+| `.github/workflows/daily-card.yml` | 每天台灣時間 00:05 產生 `docs/today.json`；安全測試或評測沒過就不提交 |
+
+## 本機檢查
+```bash
+node safety/run_safety_tests.js
+pip install -r requirements-mcp.txt && python mcp_server/test_client.py
+pip install -r requirements-rag.txt && python -m rag.ingest && python eval/run_eval.py
+```
+
+## GitHub Pages
+Settings → Pages → Build and deployment：Source 選「Deploy from a branch」，Branch 選 `main`、資料夾選 `/docs`。
+
+## 來源與授權
+- **《黃帝內經》原文**：比對與篇章連結來自 [黃帝內經原文在線（huangdineijing.org）](https://www.huangdineijing.org/)，以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權；本站把原文轉為繁體，並與 [再探針灸大成網站](https://acupun.site/huangdineijing/suwen01.html) 交叉核對用字。白話說明為本站自寫。上線前仍需選定底本逐字校對。
+- **節氣日期時刻**：中央氣象署 115、116 年日曆資料表。
+- **按摩教練語音**（`docs/voice/`）：用 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 與 matcha-icefall-zh-baker 中文語音模型事先錄成。該模型的訓練資料（標貝中文語料）**僅限非商業用途**，商業使用前必須換成可商用的語音。
+- **3D 人體模型與山水插畫**：本專案原創程式生成。
+- **程式碼**：尚未選定開源授權，在選定前保留所有權利。
+
+## 還沒做的
+- 問答後端還沒部署，也還沒接 Claude API（沒有設定金鑰時用擷取式回答）。部署選項與費用估算見 `DEPLOY.md`。
+- 《素問》全書、真正的中文句向量模型、LoRA 微調與 GraphRAG 列在下一階段。

@@ -1,0 +1,3013 @@
+{
+ "meta": {
+  "title": "Interactive 3D Acupuncture Atlas",
+  "cun": 0.025,
+  "units": "meter-like, height 1.72, +Z anterior, +X body-left",
+  "disclaimer": "教育用途；穴位位置與經絡走向為示意，尚未經醫學驗證，不能取代醫師診斷。"
+ },
+ "meridians": [
+  {
+   "id": "LU",
+   "name_zh": "手太陰肺經",
+   "name_en": "Lung Meridian of Hand-Taiyin",
+   "color": "#5D6B7A",
+   "route": [
+    "LU1",
+    [
+     0.21,
+     1.27,
+     0.035
+    ],
+    "LU5",
+    [
+     0.258,
+     0.98,
+     0.03
+    ],
+    "LU7",
+    "LU9",
+    "LU11"
+   ],
+   "element": "金",
+   "yin": 1
+  },
+  {
+   "id": "LI",
+   "name_zh": "手陽明大腸經",
+   "name_en": "Large Intestine Meridian of Hand-Yangming",
+   "color": "#9AA6B4",
+   "route": [
+    "LI4",
+    [
+     0.3,
+     0.9,
+     -0.015
+    ],
+    "LI11",
+    [
+     0.236,
+     1.25,
+     0.02
+    ],
+    "LI15",
+    [
+     0.09,
+     1.47,
+     0.03
+    ],
+    [
+     0.04,
+     1.53,
+     0.075
+    ],
+    "LI20"
+   ],
+   "element": "金",
+   "yin": 0
+  },
+  {
+   "id": "ST",
+   "name_zh": "足陽明胃經",
+   "name_en": "Stomach Meridian of Foot-Yangming",
+   "color": "#E0A020",
+   "route": [
+    "ST6",
+    [
+     0.06,
+     1.47,
+     0.06
+    ],
+    [
+     0.09,
+     1.36,
+     0.09
+    ],
+    [
+     0.1,
+     1.22,
+     0.1
+    ],
+    "ST25",
+    [
+     0.11,
+     0.86,
+     0.08
+    ],
+    [
+     0.11,
+     0.65,
+     0.07
+    ],
+    "ST36",
+    "ST40",
+    [
+     0.115,
+     0.1,
+     0.06
+    ],
+    "ST44"
+   ],
+   "element": "土",
+   "yin": 0
+  },
+  {
+   "id": "SP",
+   "name_zh": "足太陰脾經",
+   "name_en": "Spleen Meridian of Foot-Taiyin",
+   "color": "#A9790A",
+   "route": [
+    "SP4",
+    [
+     0.075,
+     0.08,
+     0.0
+    ],
+    "SP6",
+    [
+     0.07,
+     0.3,
+     -0.005
+    ],
+    "SP9",
+    "SP10",
+    [
+     0.08,
+     0.85,
+     0.06
+    ],
+    [
+     0.12,
+     1.02,
+     0.08
+    ],
+    [
+     0.14,
+     1.2,
+     0.08
+    ]
+   ],
+   "element": "土",
+   "yin": 1
+  },
+  {
+   "id": "HT",
+   "name_zh": "手少陰心經",
+   "name_en": "Heart Meridian of Hand-Shaoyin",
+   "color": "#C0303A",
+   "route": [
+    [
+     0.185,
+     1.33,
+     0.0
+    ],
+    [
+     0.2,
+     1.2,
+     -0.005
+    ],
+    "HT3",
+    [
+     0.25,
+     0.98,
+     0.01
+    ],
+    "HT7",
+    "HT9"
+   ],
+   "element": "火",
+   "yin": 1
+  },
+  {
+   "id": "SI",
+   "name_zh": "手太陽小腸經",
+   "name_en": "Small Intestine Meridian of Hand-Taiyang",
+   "color": "#EE7268",
+   "route": [
+    "SI3",
+    [
+     0.262,
+     0.86,
+     -0.01
+    ],
+    [
+     0.24,
+     0.99,
+     -0.035
+    ],
+    [
+     0.222,
+     1.12,
+     -0.04
+    ],
+    [
+     0.205,
+     1.3,
+     -0.05
+    ],
+    "SI11",
+    [
+     0.1,
+     1.4,
+     -0.07
+    ],
+    [
+     0.07,
+     1.5,
+     0.0
+    ],
+    "SI19"
+   ],
+   "element": "火",
+   "yin": 0
+  },
+  {
+   "id": "BL",
+   "name_zh": "足太陽膀胱經",
+   "name_en": "Bladder Meridian of Foot-Taiyang",
+   "color": "#5C6FD6",
+   "route": [
+    "BL2",
+    [
+     0.025,
+     1.69,
+     0.06
+    ],
+    [
+     0.03,
+     1.72,
+     -0.02
+    ],
+    [
+     0.03,
+     1.6,
+     -0.095
+    ],
+    [
+     0.035,
+     1.48,
+     -0.07
+    ],
+    "BL13",
+    "BL23",
+    [
+     0.05,
+     0.88,
+     -0.1
+    ],
+    [
+     0.08,
+     0.7,
+     -0.08
+    ],
+    "BL40",
+    "BL57",
+    [
+     0.115,
+     0.15,
+     -0.045
+    ],
+    "BL60"
+   ],
+   "element": "水",
+   "yin": 0
+  },
+  {
+   "id": "KI",
+   "name_zh": "足少陰腎經",
+   "name_en": "Kidney Meridian of Foot-Shaoyin",
+   "color": "#2B3A8C",
+   "route": [
+    "KI1",
+    [
+     0.085,
+     0.02,
+     0.02
+    ],
+    "KI6",
+    "KI3",
+    [
+     0.075,
+     0.25,
+     -0.03
+    ],
+    [
+     0.072,
+     0.48,
+     -0.025
+    ],
+    [
+     0.06,
+     0.75,
+     -0.02
+    ],
+    [
+     0.015,
+     0.95,
+     0.1
+    ],
+    [
+     0.02,
+     1.15,
+     0.105
+    ],
+    [
+     0.025,
+     1.3,
+     0.1
+    ],
+    "KI27"
+   ],
+   "element": "水",
+   "yin": 1
+  },
+  {
+   "id": "PC",
+   "name_zh": "手厥陰心包經",
+   "name_en": "Pericardium Meridian of Hand-Jueyin",
+   "color": "#A8326E",
+   "route": [
+    [
+     0.13,
+     1.3,
+     0.08
+    ],
+    [
+     0.215,
+     1.25,
+     0.035
+    ],
+    "PC3",
+    [
+     0.255,
+     0.98,
+     0.025
+    ],
+    "PC6",
+    "PC7",
+    "PC8"
+   ],
+   "element": "火",
+   "yin": 1
+  },
+  {
+   "id": "TE",
+   "name_zh": "手少陽三焦經",
+   "name_en": "Triple Energizer Meridian of Hand-Shaoyang",
+   "color": "#E27BAA",
+   "route": [
+    [
+     0.283,
+     0.76,
+     -0.0
+    ],
+    "TE5",
+    [
+     0.25,
+     1.0,
+     -0.03
+    ],
+    [
+     0.225,
+     1.25,
+     -0.035
+    ],
+    "TE14",
+    [
+     0.08,
+     1.48,
+     -0.03
+    ],
+    "TE17",
+    [
+     0.072,
+     1.63,
+     0.03
+    ],
+    "TE23"
+   ],
+   "element": "火",
+   "yin": 0
+  },
+  {
+   "id": "GB",
+   "name_zh": "足少陽膽經",
+   "name_en": "Gallbladder Meridian of Foot-Shaoyang",
+   "color": "#5DB882",
+   "route": [
+    [
+     0.07,
+     1.65,
+     0.02
+    ],
+    "GB20",
+    "GB21",
+    [
+     0.14,
+     1.2,
+     0.02
+    ],
+    [
+     0.15,
+     1.0,
+     0.0
+    ],
+    "GB30",
+    [
+     0.14,
+     0.7,
+     0.0
+    ],
+    "GB34",
+    [
+     0.13,
+     0.3,
+     0.005
+    ],
+    "GB39"
+   ],
+   "element": "木",
+   "yin": 0
+  },
+  {
+   "id": "LR",
+   "name_zh": "足厥陰肝經",
+   "name_en": "Liver Meridian of Foot-Jueyin",
+   "color": "#2E7D4F",
+   "route": [
+    "LR3",
+    [
+     0.08,
+     0.1,
+     0.03
+    ],
+    [
+     0.072,
+     0.3,
+     0.0
+    ],
+    "LR8",
+    [
+     0.055,
+     0.75,
+     0.02
+    ],
+    [
+     0.1,
+     0.98,
+     0.08
+    ],
+    "LR13",
+    "LR14"
+   ],
+   "element": "木",
+   "yin": 1
+  },
+  {
+   "id": "CV",
+   "name_zh": "任脈",
+   "name_en": "Conception Vessel",
+   "color": "#8B5E3C",
+   "route": [
+    "CV4",
+    "CV6",
+    "CV8",
+    "CV12",
+    "CV17",
+    "CV22",
+    [
+     0,
+     1.5,
+     0.07
+    ]
+   ],
+   "element": "奇經",
+   "yin": 1
+  },
+  {
+   "id": "GV",
+   "name_zh": "督脈",
+   "name_en": "Governor Vessel",
+   "color": "#7B5CC4",
+   "route": [
+    "GV4",
+    [
+     0,
+     1.25,
+     -0.11
+    ],
+    "GV14",
+    [
+     0,
+     1.55,
+     -0.09
+    ],
+    [
+     0,
+     1.66,
+     -0.08
+    ],
+    "GV20",
+    [
+     0,
+     1.68,
+     0.065
+    ],
+    "GV26"
+   ],
+   "element": "奇經",
+   "yin": 0
+  },
+  {
+   "id": "EX",
+   "name_zh": "經外奇穴",
+   "name_en": "Extra Points",
+   "color": "#6B7F78",
+   "route": [
+    "EX-HN5"
+   ],
+   "element": "奇穴",
+   "yin": 0
+  }
+ ],
+ "acupoints": [
+  {
+   "code": "LU1",
+   "meridian": "LU",
+   "name_zh": "中府",
+   "pinyin": "Zhōngfǔ",
+   "name_en": "Central Treasury",
+   "region": "trunk",
+   "bilateral": true,
+   "anchor": [
+    0.15,
+    1.36,
+    0.075
+   ],
+   "normal": [
+    0.35,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "鎖骨外端下方凹陷",
+    "anchor": [
+     0.16,
+     1.41,
+     0.07
+    ],
+    "normal": [
+     0.3,
+     0.4,
+     1
+    ]
+   },
+   "location": "胸前外上方，鎖骨外端下方凹陷再往下約 1 寸，距前正中線約 6 寸。",
+   "steps": [
+    "手叉腰，鎖骨外端下方會出現一個凹陷（雲門）",
+    "從凹陷往下量約一橫指",
+    "按下有痠脹感處就是中府"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LU5",
+   "meridian": "LU",
+   "name_zh": "尺澤",
+   "pinyin": "Chǐzé",
+   "name_en": "Cubit Marsh",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.252,
+    1.1,
+    0.032
+   ],
+   "normal": [
+    0.1,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "肘橫紋",
+    "anchor": [
+     0.238,
+     1.1,
+     0.035
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "肘橫紋上，肱二頭肌腱的橈側（拇指側）凹陷。",
+   "steps": [
+    "手肘微彎，摸到肘窩中間那條粗筋",
+    "沿肘橫紋移到這條筋的拇指側",
+    "筋旁的凹陷就是尺澤"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LU7",
+   "meridian": "LU",
+   "name_zh": "列缺",
+   "pinyin": "Lièquē",
+   "name_en": "Broken Sequence",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.278,
+    0.9,
+    0.012
+   ],
+   "normal": [
+    1,
+    0,
+    0.35
+   ],
+   "landmark": {
+    "name": "腕橫紋",
+    "anchor": [
+     0.278,
+     0.862,
+     0.02
+    ],
+    "normal": [
+     1,
+     0,
+     0.4
+    ]
+   },
+   "location": "前臂橈側，腕橫紋上 1.5 寸，橈骨莖突上方。",
+   "steps": [
+    "兩手虎口交叉，一手食指壓在另一手腕背上",
+    "食指尖落下的位置在橈骨邊緣",
+    "指尖下的小凹陷就是列缺"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LU9",
+   "meridian": "LU",
+   "name_zh": "太淵",
+   "pinyin": "Tàiyuān",
+   "name_en": "Great Abyss",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.282,
+    0.862,
+    0.03
+   ],
+   "normal": [
+    0.25,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "腕橫紋",
+    "anchor": [
+     0.27,
+     0.862,
+     0.03
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "腕掌側橫紋上，橈動脈搏動處的橈側凹陷。",
+   "steps": [
+    "手掌朝上，找到手腕橫紋",
+    "在拇指那側摸到脈搏跳動",
+    "脈搏旁的凹陷就是太淵"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LU11",
+   "meridian": "LU",
+   "name_zh": "少商",
+   "pinyin": "Shàoshāng",
+   "name_en": "Lesser Shang",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.342,
+    0.768,
+    0.03
+   ],
+   "normal": [
+    1,
+    0,
+    0.2
+   ],
+   "landmark": {
+    "name": "拇指指甲",
+    "anchor": [
+     0.338,
+     0.775,
+     0.04
+    ],
+    "normal": [
+     0.4,
+     0,
+     1
+    ]
+   },
+   "location": "拇指末節橈側，指甲角旁約 0.1 寸。",
+   "steps": [
+    "看拇指指甲",
+    "靠外側（遠離食指那側）的指甲角",
+    "指甲角旁一點點就是少商"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LI4",
+   "meridian": "LI",
+   "name_zh": "合谷",
+   "pinyin": "Hégǔ",
+   "name_en": "Union Valley",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.305,
+    0.805,
+    -0.004
+   ],
+   "normal": [
+    0.25,
+    0,
+    -1
+   ],
+   "landmark": {
+    "name": "虎口",
+    "anchor": [
+     0.318,
+     0.79,
+     0.0
+    ],
+    "normal": [
+     0.6,
+     0,
+     -1
+    ]
+   },
+   "location": "手背，第 1、2 掌骨之間，約第 2 掌骨橈側中點。",
+   "steps": [
+    "手背朝上，拇指和食指張開",
+    "找到兩指之間的虎口",
+    "靠食指骨頭的中點，按下微痠處就是合谷"
+   ],
+   "caution": "孕婦不宜按壓。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LI11",
+   "meridian": "LI",
+   "name_zh": "曲池",
+   "pinyin": "Qūchí",
+   "name_en": "Pool at the Bend",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.266,
+    1.105,
+    0.008
+   ],
+   "normal": [
+    1,
+    0,
+    0.25
+   ],
+   "landmark": {
+    "name": "肘橫紋外端",
+    "anchor": [
+     0.255,
+     1.1,
+     0.03
+    ],
+    "normal": [
+     0.3,
+     0,
+     1
+    ]
+   },
+   "location": "屈肘時，肘橫紋外側端與肱骨外上髁連線的中點。",
+   "steps": [
+    "手肘彎成直角",
+    "肘橫紋最外側的尾端",
+    "尾端與外側骨頭突起之間的中點就是曲池"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LI15",
+   "meridian": "LI",
+   "name_zh": "肩髃",
+   "pinyin": "Jiānyú",
+   "name_en": "Shoulder Bone",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.205,
+    1.405,
+    0.03
+   ],
+   "normal": [
+    0.6,
+    0.35,
+    0.6
+   ],
+   "landmark": {
+    "name": "肩峰",
+    "anchor": [
+     0.2,
+     1.43,
+     0
+    ],
+    "normal": [
+     0.4,
+     1,
+     0
+    ]
+   },
+   "location": "肩峰前下方，手臂外展時肩前出現的凹陷。",
+   "steps": [
+    "手臂向側邊平舉",
+    "肩膀上會出現前後兩個凹陷",
+    "前面那個凹陷就是肩髃"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LI20",
+   "meridian": "LI",
+   "name_zh": "迎香",
+   "pinyin": "Yíngxiāng",
+   "name_en": "Welcome Fragrance",
+   "region": "head",
+   "bilateral": true,
+   "anchor": [
+    0.024,
+    1.57,
+    0.095
+   ],
+   "normal": [
+    0.4,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "鼻翼",
+    "anchor": [
+     0.012,
+     1.572,
+     0.105
+    ],
+    "normal": [
+     0.2,
+     0,
+     1
+    ]
+   },
+   "location": "鼻翼外緣中點旁，鼻唇溝中。",
+   "steps": [
+    "摸到鼻翼最寬處",
+    "往外到鼻翼旁的溝（鼻唇溝）",
+    "溝中就是迎香"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "ST6",
+   "meridian": "ST",
+   "name_zh": "頰車",
+   "pinyin": "Jiáchē",
+   "name_en": "Jawbone",
+   "region": "head",
+   "bilateral": true,
+   "anchor": [
+    0.062,
+    1.525,
+    0.04
+   ],
+   "normal": [
+    1,
+    0,
+    0.35
+   ],
+   "landmark": {
+    "name": "下頜角",
+    "anchor": [
+     0.06,
+     1.5,
+     0.0
+    ],
+    "normal": [
+     1,
+     -0.2,
+     0
+    ]
+   },
+   "location": "下頜角前上方約一橫指，咬牙時肌肉隆起處。",
+   "steps": [
+    "摸到耳垂下方、下巴的轉角（下頜角）",
+    "往前上方量約一橫指",
+    "咬緊牙齒時鼓起的肌肉，放鬆後的凹陷就是頰車"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "ST25",
+   "meridian": "ST",
+   "name_zh": "天樞",
+   "pinyin": "Tiānshū",
+   "name_en": "Celestial Pivot",
+   "region": "trunk",
+   "bilateral": true,
+   "anchor": [
+    0.05,
+    1.02,
+    0.1
+   ],
+   "normal": [
+    0.05,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "肚臍",
+    "anchor": [
+     0,
+     1.02,
+     0.1
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "臍中旁開 2 寸。",
+   "steps": [
+    "先找到肚臍",
+    "往外側量約三指寬",
+    "與肚臍同高的位置就是天樞"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "ST36",
+   "meridian": "ST",
+   "name_zh": "足三里",
+   "pinyin": "Zúsānlǐ",
+   "name_en": "Leg Three Miles",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.116,
+    0.4,
+    0.042
+   ],
+   "normal": [
+    0.3,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "膝外側凹陷（犢鼻）",
+    "anchor": [
+     0.112,
+     0.475,
+     0.05
+    ],
+    "normal": [
+     0.3,
+     0,
+     1
+    ]
+   },
+   "location": "小腿前外側，犢鼻下 3 寸，脛骨前緣外一橫指。",
+   "steps": [
+    "坐著屈膝，找到膝蓋下方外側的凹陷",
+    "往下量四指寬",
+    "再往外一橫指、脛骨外側就是足三里"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "ST40",
+   "meridian": "ST",
+   "name_zh": "豐隆",
+   "pinyin": "Fēnglóng",
+   "name_en": "Bountiful Bulge",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.132,
+    0.27,
+    0.025
+   ],
+   "normal": [
+    0.6,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "外踝尖",
+    "anchor": [
+     0.124,
+     0.07,
+     -0.008
+    ],
+    "normal": [
+     1,
+     0,
+     0
+    ]
+   },
+   "location": "小腿前外側，外踝尖上 8 寸，脛骨前緣外二橫指。",
+   "steps": [
+    "找到膝蓋外側凹陷與外踝尖",
+    "兩點連線的中點",
+    "再往脛骨外側約兩指寬就是豐隆"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "ST44",
+   "meridian": "ST",
+   "name_zh": "內庭",
+   "pinyin": "Nèitíng",
+   "name_en": "Inner Court",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.113,
+    0.022,
+    0.148
+   ],
+   "normal": [
+    0,
+    1,
+    0.35
+   ],
+   "landmark": {
+    "name": "第 2、3 趾縫",
+    "anchor": [
+     0.112,
+     0.015,
+     0.17
+    ],
+    "normal": [
+     0,
+     1,
+     0.6
+    ]
+   },
+   "location": "足背，第 2、3 趾間，趾蹼緣後方赤白肉際。",
+   "steps": [
+    "找到第二和第三腳趾之間的趾縫",
+    "從趾縫往腳背方向一點點",
+    "趾蹼後方的凹陷就是內庭"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "SP4",
+   "meridian": "SP",
+   "name_zh": "公孫",
+   "pinyin": "Gōngsūn",
+   "name_en": "Yellow Emperor",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.068,
+    0.025,
+    0.06
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "landmark": {
+    "name": "大拇趾根部",
+    "anchor": [
+     0.074,
+     0.022,
+     0.12
+    ],
+    "normal": [
+     -1,
+     0,
+     0.3
+    ]
+   },
+   "location": "足內側，第 1 蹠骨底前下方，赤白肉際。",
+   "steps": [
+    "從大拇趾根部沿腳內側往腳跟方向摸",
+    "摸到一塊骨頭隆起（第一蹠骨底）",
+    "骨頭前下方的凹陷就是公孫"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "SP6",
+   "meridian": "SP",
+   "name_zh": "三陰交",
+   "pinyin": "Sānyīnjiāo",
+   "name_en": "Three Yin Intersection",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.077,
+    0.155,
+    -0.006
+   ],
+   "normal": [
+    -1,
+    0,
+    0.15
+   ],
+   "landmark": {
+    "name": "內踝尖",
+    "anchor": [
+     0.083,
+     0.075,
+     -0.004
+    ],
+    "normal": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "location": "小腿內側，內踝尖上 3 寸，脛骨內側緣後方。",
+   "steps": [
+    "找到腳內側踝骨最高點",
+    "往上量四指寬",
+    "脛骨內側後緣就是三陰交"
+   ],
+   "caution": "孕婦不宜按壓。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "SP9",
+   "meridian": "SP",
+   "name_zh": "陰陵泉",
+   "pinyin": "Yīnlíngquán",
+   "name_en": "Yin Mound Spring",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.072,
+    0.43,
+    0.005
+   ],
+   "normal": [
+    -1,
+    0,
+    0.2
+   ],
+   "landmark": {
+    "name": "脛骨內側髁",
+    "anchor": [
+     0.075,
+     0.47,
+     0.01
+    ],
+    "normal": [
+     -1,
+     0,
+     0.2
+    ]
+   },
+   "location": "小腿內側，脛骨內側髁下緣與脛骨內側緣之間的凹陷。",
+   "steps": [
+    "沿小腿內側的脛骨邊緣往上推",
+    "推到膝下被骨頭擋住的地方",
+    "骨頭下方的凹陷就是陰陵泉"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "SP10",
+   "meridian": "SP",
+   "name_zh": "血海",
+   "pinyin": "Xuèhǎi",
+   "name_en": "Sea of Blood",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.068,
+    0.575,
+    0.035
+   ],
+   "normal": [
+    -0.8,
+    0,
+    0.6
+   ],
+   "landmark": {
+    "name": "髕骨內上緣",
+    "anchor": [
+     0.085,
+     0.535,
+     0.05
+    ],
+    "normal": [
+     -0.6,
+     0,
+     0.8
+    ]
+   },
+   "location": "大腿內側，髕底內側端上 2 寸，股內側肌隆起處。",
+   "steps": [
+    "坐著，膝蓋微彎",
+    "從膝蓋骨內上角往上量三指寬",
+    "大腿內側肌肉隆起處就是血海"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "HT3",
+   "meridian": "HT",
+   "name_zh": "少海",
+   "pinyin": "Shàohǎi",
+   "name_en": "Lesser Sea",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.206,
+    1.1,
+    0.01
+   ],
+   "normal": [
+    -1,
+    0,
+    0.3
+   ],
+   "landmark": {
+    "name": "肘橫紋內端",
+    "anchor": [
+     0.22,
+     1.1,
+     0.03
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "屈肘時，肘橫紋內側端與肱骨內上髁連線的中點。",
+   "steps": [
+    "手肘彎成直角",
+    "找到肘橫紋最內側的尾端",
+    "尾端與內側骨頭突起之間就是少海"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "HT7",
+   "meridian": "HT",
+   "name_zh": "神門",
+   "pinyin": "Shénmén",
+   "name_en": "Spirit Gate",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.257,
+    0.863,
+    0.026
+   ],
+   "normal": [
+    -0.35,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "腕橫紋",
+    "anchor": [
+     0.27,
+     0.862,
+     0.03
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "腕掌側橫紋尺側端，尺側腕屈肌腱的橈側凹陷。",
+   "steps": [
+    "手掌朝上，找到手腕橫紋",
+    "沿橫紋移到小指那一側",
+    "靠近筋的小凹陷就是神門"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "HT9",
+   "meridian": "HT",
+   "name_zh": "少衝",
+   "pinyin": "Shàochōng",
+   "name_en": "Lesser Surge",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.262,
+    0.705,
+    0.02
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "小指指甲",
+    "anchor": [
+     0.258,
+     0.69,
+     0.02
+    ],
+    "normal": [
+     0,
+     -0.3,
+     1
+    ]
+   },
+   "location": "小指末節橈側，指甲角旁約 0.1 寸。",
+   "steps": [
+    "看小指指甲",
+    "靠無名指那側的指甲角",
+    "指甲角旁一點點就是少衝"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "SI3",
+   "meridian": "SI",
+   "name_zh": "後谿",
+   "pinyin": "Hòuxī",
+   "name_en": "Back Ravine",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.242,
+    0.775,
+    0.012
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "landmark": {
+    "name": "小指根部",
+    "anchor": [
+     0.25,
+     0.755,
+     0.012
+    ],
+    "normal": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "location": "手掌尺側，第 5 掌指關節後方，握拳時掌橫紋頭赤白肉際。",
+   "steps": [
+    "輕輕握拳",
+    "看小指那側，掌橫紋末端會鼓起一小塊肉",
+    "鼓起處的尖端就是後谿"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "SI11",
+   "meridian": "SI",
+   "name_zh": "天宗",
+   "pinyin": "Tiānzōng",
+   "name_en": "Celestial Gathering",
+   "region": "trunk",
+   "bilateral": true,
+   "anchor": [
+    0.095,
+    1.3,
+    -0.1
+   ],
+   "normal": [
+    0.1,
+    0,
+    -1
+   ],
+   "landmark": {
+    "name": "肩胛骨",
+    "anchor": [
+     0.1,
+     1.38,
+     -0.1
+    ],
+    "normal": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "location": "肩胛骨岡下窩中央凹陷處，約與第 4 胸椎同高。",
+   "steps": [
+    "請別人幫忙，摸到肩胛骨",
+    "找到肩胛骨上那條橫向的骨脊（肩胛岡）",
+    "骨脊下方、肩胛骨中央的凹陷就是天宗"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "SI19",
+   "meridian": "SI",
+   "name_zh": "聽宮",
+   "pinyin": "Tīnggōng",
+   "name_en": "Palace of Hearing",
+   "region": "head",
+   "bilateral": true,
+   "anchor": [
+    0.074,
+    1.592,
+    0.03
+   ],
+   "normal": [
+    1,
+    0,
+    0.45
+   ],
+   "landmark": {
+    "name": "耳屏",
+    "anchor": [
+     0.08,
+     1.595,
+     0.015
+    ],
+    "normal": [
+     1,
+     0,
+     0.2
+    ]
+   },
+   "location": "耳屏正中前方，張口時出現的凹陷。",
+   "steps": [
+    "手指放在耳朵前面那塊小軟骨（耳屏）",
+    "微微張開嘴巴",
+    "耳屏前出現的凹陷就是聽宮"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "BL2",
+   "meridian": "BL",
+   "name_zh": "攢竹",
+   "pinyin": "Cuánzhú",
+   "name_en": "Bamboo Gathering",
+   "region": "head",
+   "bilateral": true,
+   "anchor": [
+    0.02,
+    1.623,
+    0.088
+   ],
+   "normal": [
+    0.15,
+    0.1,
+    1
+   ],
+   "landmark": {
+    "name": "眉頭",
+    "anchor": [
+     0.0,
+     1.6,
+     0.1
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "眉頭凹陷中，額切跡處。",
+   "steps": [
+    "沿鼻樑往上摸",
+    "摸到眉頭",
+    "眉毛內側端的小凹陷就是攢竹"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "BL13",
+   "meridian": "BL",
+   "name_zh": "肺俞",
+   "pinyin": "Fèishū",
+   "name_en": "Lung Shu",
+   "region": "trunk",
+   "bilateral": true,
+   "anchor": [
+    0.04,
+    1.33,
+    -0.1
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "landmark": {
+    "name": "第 3 胸椎棘突",
+    "anchor": [
+     0,
+     1.33,
+     -0.1
+    ],
+    "normal": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "location": "背部，第 3 胸椎棘突下，後正中線旁開 1.5 寸。",
+   "steps": [
+    "低頭找到頸後最突出的骨頭（第 7 頸椎）",
+    "往下數三節脊椎",
+    "往外約兩指寬就是肺俞"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "BL23",
+   "meridian": "BL",
+   "name_zh": "腎俞",
+   "pinyin": "Shènshū",
+   "name_en": "Kidney Shu",
+   "region": "trunk",
+   "bilateral": true,
+   "anchor": [
+    0.04,
+    1.04,
+    -0.088
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "landmark": {
+    "name": "與肚臍同高的脊椎",
+    "anchor": [
+     0,
+     1.04,
+     -0.09
+    ],
+    "normal": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "location": "腰部，第 2 腰椎棘突下，後正中線旁開 1.5 寸。",
+   "steps": [
+    "在後腰找到與肚臍同高的脊椎",
+    "往外量約兩指寬",
+    "左右各一，就是腎俞"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "BL40",
+   "meridian": "BL",
+   "name_zh": "委中",
+   "pinyin": "Wěizhōng",
+   "name_en": "Bend Middle",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.1,
+    0.5,
+    -0.04
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "landmark": {
+    "name": "膝後橫紋",
+    "anchor": [
+     0.07,
+     0.5,
+     -0.035
+    ],
+    "normal": [
+     -0.4,
+     0,
+     -1
+    ]
+   },
+   "location": "膝後區，膕橫紋中點。",
+   "steps": [
+    "膝蓋微彎",
+    "摸膝蓋後方的橫紋",
+    "橫紋正中間就是委中"
+   ],
+   "caution": "有靜脈曲張或腫痛時不要按。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "BL57",
+   "meridian": "BL",
+   "name_zh": "承山",
+   "pinyin": "Chéngshān",
+   "name_en": "Mountain Support",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.1,
+    0.3,
+    -0.06
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "landmark": {
+    "name": "委中",
+    "anchor": [
+     0.1,
+     0.5,
+     -0.04
+    ],
+    "normal": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "location": "小腿後側，腓腸肌兩肌腹下端的人字形凹陷。",
+   "steps": [
+    "腳尖踮起，小腿後面的肌肉會繃緊",
+    "沿小腿肚正中往下摸",
+    "肌肉下方的人字形凹陷就是承山"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "BL60",
+   "meridian": "BL",
+   "name_zh": "崑崙",
+   "pinyin": "Kūnlún",
+   "name_en": "Kunlun Mountains",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.124,
+    0.072,
+    -0.03
+   ],
+   "normal": [
+    0.6,
+    0,
+    -0.8
+   ],
+   "landmark": {
+    "name": "外踝尖",
+    "anchor": [
+     0.125,
+     0.072,
+     -0.008
+    ],
+    "normal": [
+     1,
+     0,
+     0
+    ]
+   },
+   "location": "足外側，外踝尖與跟腱之間的凹陷。",
+   "steps": [
+    "找到腳外側踝骨最高點",
+    "往後摸到腳跟上的粗筋（跟腱）",
+    "兩者之間的凹陷就是崑崙"
+   ],
+   "caution": "孕婦不宜按壓。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "KI1",
+   "meridian": "KI",
+   "name_zh": "湧泉",
+   "pinyin": "Yǒngquán",
+   "name_en": "Gushing Spring",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.108,
+    0,
+    0.095
+   ],
+   "normal": [
+    0,
+    -1,
+    0
+   ],
+   "landmark": {
+    "name": "腳趾",
+    "anchor": [
+     0.11,
+     0.0,
+     0.16
+    ],
+    "normal": [
+     0,
+     -1,
+     0
+    ]
+   },
+   "location": "足底，屈足捲趾時足心最凹陷處，約足底前三分之一。",
+   "steps": [
+    "坐著，把腳趾往下彎",
+    "腳底前三分之一會出現一個凹陷",
+    "凹陷處就是湧泉"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "KI3",
+   "meridian": "KI",
+   "name_zh": "太谿",
+   "pinyin": "Tàixī",
+   "name_en": "Great Ravine",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.083,
+    0.072,
+    -0.03
+   ],
+   "normal": [
+    -0.6,
+    0,
+    -0.8
+   ],
+   "landmark": {
+    "name": "內踝尖",
+    "anchor": [
+     0.083,
+     0.075,
+     -0.004
+    ],
+    "normal": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "location": "足內側，內踝尖與跟腱之間的凹陷。",
+   "steps": [
+    "找到腳內側踝骨最高點",
+    "往後摸到跟腱",
+    "兩者之間的凹陷就是太谿"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "KI6",
+   "meridian": "KI",
+   "name_zh": "照海",
+   "pinyin": "Zhàohǎi",
+   "name_en": "Shining Sea",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.082,
+    0.045,
+    -0.004
+   ],
+   "normal": [
+    -1,
+    -0.2,
+    0
+   ],
+   "landmark": {
+    "name": "內踝尖",
+    "anchor": [
+     0.083,
+     0.075,
+     -0.004
+    ],
+    "normal": [
+     -1,
+     0,
+     0
+    ]
+   },
+   "location": "足內側，內踝尖下 1 寸，內踝下緣凹陷。",
+   "steps": [
+    "找到內側踝骨最高點",
+    "往下滑到骨頭下緣",
+    "踝骨正下方的凹陷就是照海"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "KI27",
+   "meridian": "KI",
+   "name_zh": "俞府",
+   "pinyin": "Shūfǔ",
+   "name_en": "Shu Mansion",
+   "region": "trunk",
+   "bilateral": true,
+   "anchor": [
+    0.05,
+    1.4,
+    0.075
+   ],
+   "normal": [
+    0.1,
+    0.2,
+    1
+   ],
+   "landmark": {
+    "name": "鎖骨下緣",
+    "anchor": [
+     0.0,
+     1.415,
+     0.065
+    ],
+    "normal": [
+     0,
+     0.3,
+     1
+    ]
+   },
+   "location": "胸部，鎖骨下緣，前正中線旁開 2 寸。",
+   "steps": [
+    "摸到胸骨上端的凹窩",
+    "沿鎖骨下緣往外約三指寬",
+    "鎖骨下的凹陷就是俞府"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "PC3",
+   "meridian": "PC",
+   "name_zh": "曲澤",
+   "pinyin": "Qūzé",
+   "name_en": "Marsh at the Bend",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.233,
+    1.1,
+    0.034
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "肘橫紋",
+    "anchor": [
+     0.238,
+     1.1,
+     0.035
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "肘橫紋上，肱二頭肌腱的尺側緣凹陷。",
+   "steps": [
+    "手肘微彎，摸到肘窩中間那條粗筋",
+    "沿肘橫紋移到這條筋的小指側",
+    "筋旁的凹陷就是曲澤"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "PC6",
+   "meridian": "PC",
+   "name_zh": "內關",
+   "pinyin": "Nèiguān",
+   "name_en": "Inner Pass",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.27,
+    0.913,
+    0.027
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "腕橫紋",
+    "anchor": [
+     0.271,
+     0.862,
+     0.03
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "前臂掌側，腕橫紋上 2 寸，掌長肌腱與橈側腕屈肌腱之間。",
+   "steps": [
+    "手掌朝上，找到手腕的橫紋",
+    "往手肘方向量三指寬",
+    "握拳時浮起的兩條筋之間就是內關"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "PC7",
+   "meridian": "PC",
+   "name_zh": "大陵",
+   "pinyin": "Dàlíng",
+   "name_en": "Great Mound",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.271,
+    0.862,
+    0.03
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "腕橫紋",
+    "anchor": [
+     0.271,
+     0.83,
+     0.03
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "腕掌側橫紋中點，兩筋之間。",
+   "steps": [
+    "手掌朝上，找到手腕橫紋",
+    "在橫紋正中間",
+    "兩條筋之間的位置就是大陵"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "PC8",
+   "meridian": "PC",
+   "name_zh": "勞宮",
+   "pinyin": "Láogōng",
+   "name_en": "Palace of Toil",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.282,
+    0.795,
+    0.03
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "中指指尖",
+    "anchor": [
+     0.285,
+     0.71,
+     0.02
+    ],
+    "normal": [
+     0,
+     -0.2,
+     1
+    ]
+   },
+   "location": "掌心，第 2、3 掌骨之間，握拳時中指尖所點處。",
+   "steps": [
+    "輕輕握拳",
+    "中指指尖碰到掌心的位置",
+    "鬆開手，那一點就是勞宮"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "TE5",
+   "meridian": "TE",
+   "name_zh": "外關",
+   "pinyin": "Wàiguān",
+   "name_en": "Outer Pass",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.272,
+    0.913,
+    -0.008
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "landmark": {
+    "name": "腕背橫紋",
+    "anchor": [
+     0.27,
+     0.862,
+     -0.005
+    ],
+    "normal": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "location": "前臂背側，腕背橫紋上 2 寸，尺骨與橈骨之間。",
+   "steps": [
+    "手背朝上，找到手腕的橫紋",
+    "往手肘方向量三指寬",
+    "兩根骨頭之間就是外關"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "TE14",
+   "meridian": "TE",
+   "name_zh": "肩髎",
+   "pinyin": "Jiānliáo",
+   "name_en": "Shoulder Crevice",
+   "region": "upper",
+   "bilateral": true,
+   "anchor": [
+    0.205,
+    1.4,
+    -0.03
+   ],
+   "normal": [
+    0.6,
+    0.35,
+    -0.6
+   ],
+   "landmark": {
+    "name": "肩峰",
+    "anchor": [
+     0.2,
+     1.43,
+     0
+    ],
+    "normal": [
+     0.4,
+     1,
+     0
+    ]
+   },
+   "location": "肩峰角與肱骨大結節之間，手臂外展時肩後出現的凹陷。",
+   "steps": [
+    "手臂向側邊平舉",
+    "肩膀上會出現前後兩個凹陷",
+    "後面那個凹陷就是肩髎"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "TE17",
+   "meridian": "TE",
+   "name_zh": "翳風",
+   "pinyin": "Yìfēng",
+   "name_en": "Wind Screen",
+   "region": "head",
+   "bilateral": true,
+   "anchor": [
+    0.07,
+    1.567,
+    -0.012
+   ],
+   "normal": [
+    0.8,
+    0,
+    -0.3
+   ],
+   "landmark": {
+    "name": "耳垂",
+    "anchor": [
+     0.078,
+     1.575,
+     0.0
+    ],
+    "normal": [
+     1,
+     0,
+     0
+    ]
+   },
+   "location": "耳垂後方，乳突下端前方的凹陷。",
+   "steps": [
+    "把耳垂往後壓",
+    "耳垂蓋住的地方",
+    "耳後骨頭前方的凹陷就是翳風"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "TE23",
+   "meridian": "TE",
+   "name_zh": "絲竹空",
+   "pinyin": "Sīzhúkōng",
+   "name_en": "Silk Bamboo Hole",
+   "region": "head",
+   "bilateral": true,
+   "anchor": [
+    0.056,
+    1.623,
+    0.075
+   ],
+   "normal": [
+    0.5,
+    0.1,
+    1
+   ],
+   "landmark": {
+    "name": "眉尾",
+    "anchor": [
+     0.045,
+     1.625,
+     0.085
+    ],
+    "normal": [
+     0.3,
+     0.1,
+     1
+    ]
+   },
+   "location": "眉梢凹陷處。",
+   "steps": [
+    "沿眉毛往外摸",
+    "摸到眉毛尾端",
+    "眉尾的小凹陷就是絲竹空"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "GB20",
+   "meridian": "GB",
+   "name_zh": "風池",
+   "pinyin": "Fēngchí",
+   "name_en": "Wind Pool",
+   "region": "neck",
+   "bilateral": true,
+   "anchor": [
+    0.042,
+    1.53,
+    -0.08
+   ],
+   "normal": [
+    0.3,
+    0,
+    -1
+   ],
+   "landmark": {
+    "name": "後腦勺下方",
+    "anchor": [
+     0,
+     1.55,
+     -0.09
+    ],
+    "normal": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "location": "枕骨之下，胸鎖乳突肌上端與斜方肌上端之間的凹陷。",
+   "steps": [
+    "摸到後腦勺下方中間的骨頭",
+    "沿頭骨下緣往外摸",
+    "兩條粗大頸部肌肉外側的凹陷，就是風池"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "GB21",
+   "meridian": "GB",
+   "name_zh": "肩井",
+   "pinyin": "Jiānjǐng",
+   "name_en": "Shoulder Well",
+   "region": "neck",
+   "bilateral": true,
+   "anchor": [
+    0.11,
+    1.45,
+    -0.01
+   ],
+   "normal": [
+    0,
+    1,
+    0
+   ],
+   "landmark": {
+    "name": "第 7 頸椎",
+    "anchor": [
+     0,
+     1.445,
+     -0.06
+    ],
+    "normal": [
+     0,
+     0.3,
+     -1
+    ]
+   },
+   "location": "肩上，第 7 頸椎棘突與肩峰端連線的中點。",
+   "steps": [
+    "低頭時，脖子後下方最突出的骨頭",
+    "再摸到肩膀外側的骨頭尖端",
+    "兩點連線的中點、肩膀最高處就是肩井"
+   ],
+   "caution": "孕婦不宜按壓。力道要輕。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "GB30",
+   "meridian": "GB",
+   "name_zh": "環跳",
+   "pinyin": "Huántiào",
+   "name_en": "Jumping Round",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.13,
+    0.875,
+    -0.055
+   ],
+   "normal": [
+    0.7,
+    0,
+    -0.6
+   ],
+   "landmark": {
+    "name": "股骨大轉子",
+    "anchor": [
+     0.15,
+     0.85,
+     0.0
+    ],
+    "normal": [
+     1,
+     0,
+     0
+    ]
+   },
+   "location": "臀外側，股骨大轉子最高點與骶管裂孔連線的外三分之一處。",
+   "steps": [
+    "側躺，摸到大腿外上方最突出的骨頭",
+    "與尾椎上方連一條線",
+    "靠外側三分之一處就是環跳"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "GB34",
+   "meridian": "GB",
+   "name_zh": "陽陵泉",
+   "pinyin": "Yánglíngquán",
+   "name_en": "Yang Mound Spring",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.136,
+    0.44,
+    0.012
+   ],
+   "normal": [
+    1,
+    0,
+    0.3
+   ],
+   "landmark": {
+    "name": "腓骨頭",
+    "anchor": [
+     0.138,
+     0.47,
+     0.0
+    ],
+    "normal": [
+     1,
+     0,
+     0
+    ]
+   },
+   "location": "小腿外側，腓骨頭前下方凹陷。",
+   "steps": [
+    "坐著屈膝，在膝蓋外下方摸到一個圓圓的骨頭（腓骨頭）",
+    "往前下方滑一點",
+    "骨頭前下方的凹陷就是陽陵泉"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "GB39",
+   "meridian": "GB",
+   "name_zh": "懸鐘",
+   "pinyin": "Xuánzhōng",
+   "name_en": "Suspended Bell",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.126,
+    0.15,
+    0.002
+   ],
+   "normal": [
+    1,
+    0,
+    0.25
+   ],
+   "landmark": {
+    "name": "外踝尖",
+    "anchor": [
+     0.125,
+     0.072,
+     -0.008
+    ],
+    "normal": [
+     1,
+     0,
+     0
+    ]
+   },
+   "location": "小腿外側，外踝尖上 3 寸，腓骨前緣。",
+   "steps": [
+    "找到腳外側踝骨最高點",
+    "往上量四指寬",
+    "腓骨前緣就是懸鐘"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LR3",
+   "meridian": "LR",
+   "name_zh": "太衝",
+   "pinyin": "Tàichōng",
+   "name_en": "Great Surge",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.088,
+    0.04,
+    0.1
+   ],
+   "normal": [
+    0,
+    1,
+    0.5
+   ],
+   "landmark": {
+    "name": "第 1、2 趾縫",
+    "anchor": [
+     0.088,
+     0.022,
+     0.16
+    ],
+    "normal": [
+     0,
+     1,
+     0.5
+    ]
+   },
+   "location": "足背，第 1、2 蹠骨間，蹠骨結合部前方凹陷。",
+   "steps": [
+    "找到大拇趾和第二趾之間的趾縫",
+    "沿縫往腳背上滑",
+    "滑到兩根骨頭交會前的凹陷，就是太衝"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LR8",
+   "meridian": "LR",
+   "name_zh": "曲泉",
+   "pinyin": "Qūquán",
+   "name_en": "Spring at the Bend",
+   "region": "lower",
+   "bilateral": true,
+   "anchor": [
+    0.07,
+    0.5,
+    -0.015
+   ],
+   "normal": [
+    -1,
+    0,
+    -0.2
+   ],
+   "landmark": {
+    "name": "膝內側橫紋頭",
+    "anchor": [
+     0.072,
+     0.5,
+     0.01
+    ],
+    "normal": [
+     -1,
+     0,
+     0.2
+    ]
+   },
+   "location": "膝內側，屈膝時膝橫紋內側端，半腱肌、半膜肌腱前緣凹陷。",
+   "steps": [
+    "膝蓋彎曲",
+    "找到膝蓋後方橫紋最內側的尾端",
+    "尾端上方的凹陷就是曲泉"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LR13",
+   "meridian": "LR",
+   "name_zh": "章門",
+   "pinyin": "Zhāngmén",
+   "name_en": "Camphorwood Gate",
+   "region": "trunk",
+   "bilateral": true,
+   "anchor": [
+    0.135,
+    1.12,
+    0.03
+   ],
+   "normal": [
+    1,
+    0,
+    0.25
+   ],
+   "landmark": {
+    "name": "第 11 肋游離端",
+    "anchor": [
+     0.13,
+     1.15,
+     0.05
+    ],
+    "normal": [
+     1,
+     0,
+     0.3
+    ]
+   },
+   "location": "側腹部，第 11 肋游離端下方。",
+   "steps": [
+    "手臂自然下垂、手肘貼在身側",
+    "手肘尖碰到側腹的位置",
+    "附近肋骨末端下方就是章門"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "LR14",
+   "meridian": "LR",
+   "name_zh": "期門",
+   "pinyin": "Qīmén",
+   "name_en": "Cycle Gate",
+   "region": "trunk",
+   "bilateral": true,
+   "anchor": [
+    0.1,
+    1.22,
+    0.09
+   ],
+   "normal": [
+    0.1,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "乳頭",
+    "anchor": [
+     0.1,
+     1.29,
+     0.095
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "胸部，第 6 肋間隙，前正中線旁開 4 寸（乳頭直下）。",
+   "steps": [
+    "找到乳頭（女性以鎖骨中線代替）",
+    "往下數兩根肋骨",
+    "兩根肋骨之間就是期門"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "CV4",
+   "meridian": "CV",
+   "name_zh": "關元",
+   "pinyin": "Guānyuán",
+   "name_en": "Origin Pass",
+   "region": "trunk",
+   "bilateral": false,
+   "anchor": [
+    0,
+    0.945,
+    0.09
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "肚臍",
+    "anchor": [
+     0,
+     1.02,
+     0.1
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "下腹部，臍中下 3 寸，前正中線上。",
+   "steps": [
+    "先找到肚臍",
+    "往下量四指寬",
+    "在身體中線上就是關元"
+   ],
+   "caution": "孕婦不宜按壓。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "CV6",
+   "meridian": "CV",
+   "name_zh": "氣海",
+   "pinyin": "Qìhǎi",
+   "name_en": "Sea of Qi",
+   "region": "trunk",
+   "bilateral": false,
+   "anchor": [
+    0,
+    0.983,
+    0.098
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "肚臍",
+    "anchor": [
+     0,
+     1.02,
+     0.1
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "下腹部，臍中下 1.5 寸，前正中線上。",
+   "steps": [
+    "先找到肚臍",
+    "往下量約兩指寬",
+    "在身體中線上就是氣海"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "CV8",
+   "meridian": "CV",
+   "name_zh": "神闕",
+   "pinyin": "Shénquè",
+   "name_en": "Spirit Gate Tower",
+   "region": "trunk",
+   "bilateral": false,
+   "anchor": [
+    0,
+    1.02,
+    0.1
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "肚臍",
+    "anchor": [
+     0,
+     1.02,
+     0.1
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "肚臍中央。",
+   "steps": [
+    "肚臍正中央就是神闕",
+    "只適合溫敷或輕揉"
+   ],
+   "caution": "不要用力按壓；有傷口或發炎時不要碰。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "CV12",
+   "meridian": "CV",
+   "name_zh": "中脘",
+   "pinyin": "Zhōngwǎn",
+   "name_en": "Middle Cavity",
+   "region": "trunk",
+   "bilateral": false,
+   "anchor": [
+    0,
+    1.12,
+    0.098
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "肚臍",
+    "anchor": [
+     0,
+     1.02,
+     0.1
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "上腹部，臍中上 4 寸，前正中線上。",
+   "steps": [
+    "先找到肚臍",
+    "再找到胸骨最下端",
+    "兩點連線的中點就是中脘"
+   ],
+   "caution": "飯後一小時內不要按。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "CV17",
+   "meridian": "CV",
+   "name_zh": "膻中",
+   "pinyin": "Dànzhōng",
+   "name_en": "Chest Center",
+   "region": "trunk",
+   "bilateral": false,
+   "anchor": [
+    0,
+    1.285,
+    0.1
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "兩乳頭連線",
+    "anchor": [
+     0.1,
+     1.29,
+     0.095
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "胸部，橫平第 4 肋間隙，前正中線上。",
+   "steps": [
+    "找到兩個乳頭（女性以第四肋間代替）",
+    "兩點連線的中點",
+    "胸骨上的這一點就是膻中"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "CV22",
+   "meridian": "CV",
+   "name_zh": "天突",
+   "pinyin": "Tiāntū",
+   "name_en": "Celestial Chimney",
+   "region": "neck",
+   "bilateral": false,
+   "anchor": [
+    0,
+    1.415,
+    0.06
+   ],
+   "normal": [
+    0,
+    0.35,
+    1
+   ],
+   "landmark": {
+    "name": "胸骨上窩",
+    "anchor": [
+     0,
+     1.43,
+     0.05
+    ],
+    "normal": [
+     0,
+     0.3,
+     1
+    ]
+   },
+   "location": "頸前區，胸骨上窩中央，前正中線上。",
+   "steps": [
+    "摸到兩根鎖骨內端之間",
+    "胸骨上方有一個凹窩",
+    "凹窩正中就是天突"
+   ],
+   "caution": "只能輕輕往下按，不可往喉嚨方向用力。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "GV4",
+   "meridian": "GV",
+   "name_zh": "命門",
+   "pinyin": "Mìngmén",
+   "name_en": "Life Gate",
+   "region": "trunk",
+   "bilateral": false,
+   "anchor": [
+    0,
+    1.04,
+    -0.09
+   ],
+   "normal": [
+    0,
+    0,
+    -1
+   ],
+   "landmark": {
+    "name": "與肚臍同高的脊椎",
+    "anchor": [
+     0,
+     1.04,
+     -0.09
+    ],
+    "normal": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "location": "腰部，第 2 腰椎棘突下凹陷，後正中線上。",
+   "steps": [
+    "在後腰找到與肚臍同高的脊椎",
+    "兩節脊椎之間的凹陷",
+    "在身體中線上就是命門"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "GV14",
+   "meridian": "GV",
+   "name_zh": "大椎",
+   "pinyin": "Dàzhuī",
+   "name_en": "Great Vertebra",
+   "region": "neck",
+   "bilateral": false,
+   "anchor": [
+    0,
+    1.44,
+    -0.062
+   ],
+   "normal": [
+    0,
+    0.3,
+    -1
+   ],
+   "landmark": {
+    "name": "第 7 頸椎",
+    "anchor": [
+     0,
+     1.47,
+     -0.06
+    ],
+    "normal": [
+     0,
+     0.2,
+     -1
+    ]
+   },
+   "location": "後正中線上，第 7 頸椎棘突下凹陷。",
+   "steps": [
+    "低頭，脖子後下方最突出的骨頭是第 7 頸椎",
+    "找到它的下緣",
+    "下方的凹陷就是大椎"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "GV20",
+   "meridian": "GV",
+   "name_zh": "百會",
+   "pinyin": "Bǎihuì",
+   "name_en": "Hundred Convergences",
+   "region": "head",
+   "bilateral": false,
+   "anchor": [
+    0,
+    1.712,
+    -0.01
+   ],
+   "normal": [
+    0,
+    1,
+    -0.1
+   ],
+   "landmark": {
+    "name": "兩耳尖",
+    "anchor": [
+     0.08,
+     1.62,
+     -0.005
+    ],
+    "normal": [
+     1,
+     0.3,
+     0
+    ]
+   },
+   "location": "頭頂正中線上，前髮際正中直上 5 寸，約兩耳尖連線中點。",
+   "steps": [
+    "兩手拇指放在兩耳尖",
+    "手指往頭頂延伸，兩邊在頭頂正中相遇",
+    "相遇處輕按有微微凹陷，就是百會"
+   ],
+   "caution": "",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "GV26",
+   "meridian": "GV",
+   "name_zh": "水溝",
+   "pinyin": "Shuǐgōu",
+   "name_en": "Water Trough",
+   "region": "head",
+   "bilateral": false,
+   "anchor": [
+    0,
+    1.556,
+    0.098
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ],
+   "landmark": {
+    "name": "人中溝",
+    "anchor": [
+     0,
+     1.545,
+     0.095
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   },
+   "location": "面部，人中溝上三分之一與中三分之一交點。",
+   "steps": [
+    "找到鼻子下方到上唇的那條溝（人中）",
+    "把溝分成三等分",
+    "上三分之一的交界處就是水溝（人中）"
+   ],
+   "caution": "有人昏倒時，先打 119。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  },
+  {
+   "code": "EX-HN5",
+   "meridian": "EX",
+   "name_zh": "太陽",
+   "pinyin": "Tàiyáng",
+   "name_en": "Sun",
+   "region": "head",
+   "bilateral": true,
+   "anchor": [
+    0.069,
+    1.613,
+    0.056
+   ],
+   "normal": [
+    1,
+    0,
+    0.5
+   ],
+   "landmark": {
+    "name": "眉尾",
+    "anchor": [
+     0.052,
+     1.628,
+     0.076
+    ],
+    "normal": [
+     0.5,
+     0.1,
+     1
+    ]
+   },
+   "location": "顳部，眉梢與目外眥之間，向後約一橫指的凹陷。",
+   "steps": [
+    "先找到眉毛尾端",
+    "再找到外眼角",
+    "兩者之間往耳朵方向約一橫指的凹陷就是太陽"
+   ],
+   "caution": "力道要輕。",
+   "verification": "位置描述依常見標準定位整理，待專業人員校對；3D 座標為示意，未經醫學驗證"
+  }
+ ]
+}

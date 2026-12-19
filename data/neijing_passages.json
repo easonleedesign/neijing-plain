@@ -1,0 +1,557 @@
+[
+ {
+  "id": "p1",
+  "text": "春三月，此謂發陳，天地俱生，萬物以榮，夜臥早起，廣步於庭",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "春天萬物開始生長，傳統主張晚一點睡、早一點起，到戶外散步。",
+  "tags": [
+   "春",
+   "睡眠",
+   "作息",
+   "運動",
+   "散步",
+   "季節"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p2",
+  "text": "被髮緩形，以使志生",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "春天把頭髮放鬆、衣著寬鬆，讓心情跟著舒展。",
+  "tags": [
+   "春",
+   "情緒",
+   "穿衣"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p3",
+  "text": "夜臥早起，無厭於日，使志無怒",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "夏天可以晚一點睡、早一點起，不嫌白天長，也盡量別發怒。",
+  "tags": [
+   "夏",
+   "睡眠",
+   "作息",
+   "情緒",
+   "季節"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p4",
+  "text": "使氣得泄",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "夏天讓體內的氣適度發散，例如活動到自然出汗。",
+  "tags": [
+   "夏",
+   "運動",
+   "流汗"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p5",
+  "text": "早臥早起，與雞俱興",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "秋天早睡早起，跟著雞鳴起床。",
+  "tags": [
+   "秋",
+   "睡眠",
+   "作息",
+   "季節"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p6",
+  "text": "收斂神氣",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "秋天把心神收一收，減少向外的消耗。",
+  "tags": [
+   "秋",
+   "情緒"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p7",
+  "text": "冬三月，此謂閉藏",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "冬天是收藏的季節，萬物都在保存能量。",
+  "tags": [
+   "冬",
+   "季節",
+   "作息"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p8",
+  "text": "早臥晚起，必待日光",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "冬天早點睡、晚點起，等太陽出來再活動。",
+  "tags": [
+   "冬",
+   "睡眠",
+   "作息"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p9",
+  "text": "使志若伏若匿，若有私意，若已有得",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "冬天讓心思內斂安定，像把心事收好、心裡踏實。",
+  "tags": [
+   "冬",
+   "情緒"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p10",
+  "text": "聖人春夏養陽，秋冬養陰，以從其根",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "春夏照顧陽氣、秋冬照顧陰精，順著季節的根本節奏。",
+  "tags": [
+   "季節",
+   "陰陽",
+   "養生",
+   "春",
+   "夏",
+   "秋",
+   "冬"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p11",
+  "text": "是故聖人不治已病，治未病",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "重點放在生病之前的日常調養，而不是等生病才處理。",
+  "tags": [
+   "養生",
+   "預防"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p12",
+  "text": "譬猶渴而穿井，鬭而鑄錐，不亦晚乎",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "就像口渴才挖井、打仗才造兵器，都太晚了。",
+  "tags": [
+   "養生",
+   "預防"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p13",
+  "text": "法於陰陽，和於術數，食飲有節，起居有常，不妄作勞",
+  "book": "素問",
+  "chapter": "素問・上古天真論",
+  "plain": "順應自然規律，吃喝有節制，作息規律，不過度勞累。",
+  "tags": [
+   "養生",
+   "飲食",
+   "作息",
+   "勞累",
+   "陰陽",
+   "睡眠"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/shang-gu-tian-zhen-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p14",
+  "text": "陰陽者，天地之道也，萬物之綱紀，變化之父母，生殺之本始",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "陰陽是天地運行的規律，萬物的變化都從這裡開始。",
+  "tags": [
+   "陰陽"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/yin-yang-ying-xiang-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p15",
+  "text": "東方生風，風生木，木生酸，酸生肝",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "五行的一條對應鏈：東方、風、木、酸味、肝連在一起。",
+  "tags": [
+   "五行",
+   "肝",
+   "春",
+   "酸",
+   "飲食",
+   "五味"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/yin-yang-ying-xiang-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p16",
+  "text": "陰勝則陽病，陽勝則陰病",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "陰陽任何一邊太過，另一邊就會受影響，重點在平衡。",
+  "tags": [
+   "陰陽"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/yin-yang-ying-xiang-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p17",
+  "text": "平旦人氣生，日中而陽氣隆，日西而陽氣已虛",
+  "book": "素問",
+  "chapter": "素問・生氣通天論",
+  "plain": "清晨陽氣開始生起，中午最旺，傍晚轉弱。",
+  "tags": [
+   "一日",
+   "陽氣",
+   "時辰",
+   "作息"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/sheng-qi-tong-tian-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p18",
+  "text": "謹和五味，骨正筋柔，氣血以流",
+  "book": "素問",
+  "chapter": "素問・生氣通天論",
+  "plain": "酸苦甘辛鹹五味調和著吃，身體才能順暢。",
+  "tags": [
+   "飲食",
+   "五味"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/sheng-qi-tong-tian-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p19",
+  "text": "經脈者，所以能決死生，處百病，調虛實，不可不通",
+  "book": "靈樞",
+  "chapter": "靈樞・經脈",
+  "plain": "古人認為經脈是理解身體運作的核心，必須通曉。",
+  "tags": [
+   "經絡"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/ling_shu/ling-shu-di-shi/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p20",
+  "text": "寒傷形，熱傷氣",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "傳統認為寒冷容易傷到形體，炎熱容易耗損元氣。",
+  "tags": [
+   "寒",
+   "熱",
+   "天氣"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/yin-yang-ying-xiang-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p21",
+  "text": "以酒為漿，以妄為常",
+  "book": "素問",
+  "chapter": "素問・上古天真論",
+  "plain": "把酒當水喝、把不規律當正常，是古人批評的生活方式。",
+  "tags": [
+   "酒",
+   "作息",
+   "飲食"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/shang-gu-tian-zhen-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p22",
+  "text": "恬惔虛無，真氣從之，精神內守，病安從來",
+  "book": "素問",
+  "chapter": "素問・上古天真論",
+  "plain": "心裡清靜、不胡思亂想，精神守在身體裡，古人認為這樣比較不容易生病。",
+  "tags": [
+   "情緒",
+   "養生",
+   "預防",
+   "放鬆"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/shang-gu-tian-zhen-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p23",
+  "text": "志閑而少欲，心安而不懼，形勞而不倦",
+  "book": "素問",
+  "chapter": "素問・上古天真論",
+  "plain": "欲望少一點、心安定不慌張，身體雖然在做事卻不會累垮。",
+  "tags": [
+   "情緒",
+   "勞累",
+   "養生",
+   "放鬆"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/shang-gu-tian-zhen-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p24",
+  "text": "陽氣者，若天與日，失其所，則折壽而不彰",
+  "book": "素問",
+  "chapter": "素問・生氣通天論",
+  "plain": "陽氣對人就像太陽對天地，作息亂了、陽氣用錯地方，古人認為會折損壽命。",
+  "tags": [
+   "陽氣",
+   "作息",
+   "長壽"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/sheng-qi-tong-tian-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p25",
+  "text": "陰平陽秘，精神乃治；陰陽離決，精氣乃絕",
+  "book": "素問",
+  "chapter": "素問・生氣通天論",
+  "plain": "陰陽平穩協調，精神就安定；陰陽分離失調，精氣就會衰竭。重點是平衡。",
+  "tags": [
+   "陰陽",
+   "養生",
+   "情緒"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/sheng-qi-tong-tian-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p26",
+  "text": "夫精者，身之本也",
+  "book": "素問",
+  "chapter": "素問・金匱真言論",
+  "plain": "「精」是身體的根本，傳統養生強調不要過度消耗它，冬天尤其要收藏。",
+  "tags": [
+   "養生",
+   "冬",
+   "長壽"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/jin-kui-zhen-yan-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p27",
+  "text": "人有五臟化五氣，以生喜怒悲憂恐",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "古人認為五臟之氣化生出喜、怒、悲、憂、恐五種情緒，情緒和身體互相影響。",
+  "tags": [
+   "情緒",
+   "五行"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/yin-yang-ying-xiang-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p28",
+  "text": "暴怒傷陰，暴喜傷陽",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "大怒或大喜這種突然又劇烈的情緒，都被認為會擾亂身體的陰陽。",
+  "tags": [
+   "情緒",
+   "陰陽"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/yin-yang-ying-xiang-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p29",
+  "text": "心者，君主之官也，神明出焉",
+  "book": "素問",
+  "chapter": "素問・靈蘭秘典論",
+  "plain": "古人把心比喻成一國之君，精神、意識和判斷都從心而出。",
+  "tags": [
+   "情緒",
+   "五行",
+   "心"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/ling-lan-mi-dian-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p30",
+  "text": "久視傷血、久臥傷氣、久坐傷肉、久立傷骨、久行傷筋",
+  "book": "素問",
+  "chapter": "素問・宣明五氣",
+  "plain": "盯著看太久、躺太久、坐太久、站太久、走太久，都會傷身。上班族久坐、久看螢幕，記得起來動一動、讓眼睛休息。",
+  "tags": [
+   "久坐",
+   "用眼",
+   "勞累",
+   "運動",
+   "作息"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/xuan-ming-wu-qi/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p31",
+  "text": "百病生於氣也，怒則氣上，喜則氣緩，悲則氣消，恐則氣下",
+  "book": "素問",
+  "chapter": "素問・舉痛論",
+  "plain": "古人認為很多不適和「氣」的變化有關：生氣時氣往上衝，高興時氣舒緩，悲傷時氣消散，害怕時氣往下沉。",
+  "tags": [
+   "情緒",
+   "預防"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/ju-tong-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p32",
+  "text": "人臥血歸於肝，肝受血而能視，足受血而能步，掌受血而能握，指受血而能攝",
+  "book": "素問",
+  "chapter": "素問・五藏生成",
+  "plain": "人躺下休息時血回到肝，眼睛、腳、手掌、手指得到血的滋養才能看、走、握、拿。所以傳統很重視睡眠休息。",
+  "tags": [
+   "睡眠",
+   "肝",
+   "用眼",
+   "作息"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/wu-cang-sheng-cheng/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p33",
+  "text": "秋三月，此謂容平",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "秋天萬物成熟、形態平定，是收斂的季節。",
+  "tags": [
+   "秋",
+   "季節"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p34",
+  "text": "夏三月，此謂蕃秀",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "夏天萬物繁茂、開花結果，是最旺盛的季節。",
+  "tags": [
+   "夏",
+   "季節"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/su_wen/si-qi-tiao-shen-da-lun/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p35",
+  "text": "故智者之養生也，必順四時而適寒暑，和喜怒而安居處，節陰陽而調剛柔",
+  "book": "靈樞",
+  "chapter": "靈樞・本神",
+  "plain": "懂得養生的人，會跟著四季調整、適應冷熱，情緒平和、住得安穩，生活有節度、剛柔並濟。",
+  "tags": [
+   "養生",
+   "季節",
+   "情緒",
+   "寒",
+   "熱",
+   "天氣"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/ling_shu/ben-shen-di-ba/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p36",
+  "text": "陽氣盡，陰氣盛，則目瞑；陰氣盡而陽氣盛，則寤矣",
+  "book": "靈樞",
+  "chapter": "靈樞・口問",
+  "plain": "夜裡陽氣退、陰氣盛，人就想閉眼睡覺；早上陰氣退、陽氣盛，人就醒來。這是古人對睡與醒的解釋。",
+  "tags": [
+   "睡眠",
+   "作息",
+   "陽氣",
+   "一日"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/ling_shu/kou-wen-di-er-shi-ba/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p37",
+  "text": "食飲者，熱無灼灼，寒無滄滄",
+  "book": "靈樞",
+  "chapter": "靈樞・師傳",
+  "plain": "吃喝的東西，熱的不要燙口，冷的不要冰涼，溫度適中最好。",
+  "tags": [
+   "飲食",
+   "寒",
+   "熱"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/ling_shu/shi-chuan-di-er-shi-jiu/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p38",
+  "text": "穀不入，半日則氣衰，一日則氣少矣",
+  "book": "靈樞",
+  "chapter": "靈樞・五味",
+  "plain": "半天沒吃東西氣就變弱，一整天不吃氣就不足。三餐按時吃很重要。",
+  "tags": [
+   "飲食",
+   "作息",
+   "勞累"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/ling_shu/wu-wei-di-wu-shi-liu/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p39",
+  "text": "五藏堅固，血脈和調，肌肉解利，皮膚緻密",
+  "book": "靈樞",
+  "chapter": "靈樞・天年",
+  "plain": "古人描述長壽的人：五臟穩固、血脈順暢、肌肉靈活、皮膚緊實。",
+  "tags": [
+   "長壽",
+   "養生"
+  ],
+  "source_url": "https://www.huangdineijing.org/docs/ling_shu/tian-nian-di-wu-shi-si/",
+  "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ }
+]

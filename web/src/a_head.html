@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>黃帝內經說人話</title>
+<meta name="theme-color" content="#e9efe8">
+<meta name="claude:search" content="以《黃帝內經》與二十四節氣為底的白話養生網站。整個介面會隨當天節氣換配色與主視覺：青綠山水的 3D 分層畫面，每個節氣有自己的插畫，例如大雪是雪中枯樹與孤舟、夏至是紅日荷花、清明是細雨柳樹，也可以點二十四節氣時間軸預覽其他節氣。內容有今日節氣行動建議與當令食材、早安節氣卡、不舒服小幫手、穴位按摩教練、養生說法查核、陰陽五行與經絡穴位 3D 模型，以及附原文出處的內經問答。「不舒服找穴位」分頁把三題問答和經絡 3D 人體放在同一頁，建議穴位直接標在人體上、點了會拉近示範；「辦公室按摩」是獨立分頁，辦公室按摩教練有中文語音引導，3D 人體同步示範按哪裡、按住與放鬆，左右手換邊會提醒，語音是事先錄好的音檔，iPhone App 內也能播，可先按「試聽語音」確認聲音；被身體擋住的穴位會透出淡點；內經問答收 39 段《素問》《靈樞》原文，每段附篇章連結；內經問答頁下方也能貼上轉傳的養生文查核。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--paper:light-dark(#f1ecdd,#121716);--paper2:light-dark(#e8e1cc,#1a2120);--ink:light-dark(#1d2321,#e2e4de);--soft:light-dark(#545c57,#a9b2ad);
+--line:light-dark(rgba(29,35,33,.16),rgba(226,228,222,.16));--mist:light-dark(rgba(243,239,228,.92),rgba(18,23,22,.9));
+--seal:#b8392a;--gold:#b0773a;--jade:#2f7a6a;--azure:#2f6f86;
+--wood:#5a8a5e;--fire:#c2513b;--earth:#b8893a;--metal:#8c9194;--water:#3f6386;
+--serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+--stage-h:min(100svh,860px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans);overflow-x:clip;position:relative}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .35  0 0 0 0 .25  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
+body[data-view=today]{--stage-h:min(100svh,880px)}
+body:not([data-view=today]){--stage-h:min(56vh,520px)}
+h1,h2,h3{font-family:var(--serif);font-weight:900;line-height:1.15;margin:0 0 .4em}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:21px;font-weight:700}
+a{color:inherit}
+button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+pre,.scroll{overflow-x:auto}
+#stage{position:absolute;inset:0 0 auto 0;height:var(--stage-h);z-index:0;overflow:hidden;transition:height .8s ease;
+ -webkit-mask-image:linear-gradient(#000 55%,transparent 98%);mask-image:linear-gradient(#000 55%,transparent 98%)}
+#gl,#fallback{position:absolute;inset:0;width:100%;height:100%;display:block}
+#fallback{display:none;object-fit:cover}
+.nogl #fallback{display:block}
+header,main,footer{position:relative;z-index:1}
+header{background:linear-gradient(var(--mist) 30%,transparent)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:14px 0 26px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:26px;font-weight:900;text-decoration:none;letter-spacing:.06em}
+.brand small{display:block;font:400 13px/1.3 var(--sans);color:var(--soft);letter-spacing:0}
+.seal{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:5px;background:var(--seal);color:#f6ecdc;font:900 15px/1 var(--serif);writing-mode:vertical-rl;box-shadow:inset 0 0 0 2px rgba(246,236,220,.6)}
+nav{display:flex;gap:2px;overflow-x:auto;margin-inline-start:auto}
+nav a{flex:none;text-decoration:none;padding:10px 14px;min-height:44px;display:flex;align-items:center;font-family:var(--serif);font-weight:700;font-size:16px;position:relative}
+nav a[aria-current=page]::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:5px;border-radius:3px;background:var(--seal);opacity:.85;transform:skewX(-20deg)}
+main section{display:none}main section.on{display:block}
+.mist{background:radial-gradient(ellipse at 45% 50%,var(--mist) 52%,transparent 74%);padding:42px 48px}
+@media(max-width:700px){.mist{padding:28px 18px;background:radial-gradient(ellipse at 50% 50%,var(--mist) 62%,transparent 82%)}}
+.hero{min-height:calc(var(--stage-h) - 110px);display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);align-items:end;padding-top:32vh}}
+.pagehead{min-height:calc(var(--stage-h) - 140px);display:flex;align-items:flex-end}
+.pagehead .mist{max-width:680px}
+.pagehead h1{font-size:clamp(40px,6vw,64px);margin:0}
+.kicker{font-size:15px;color:var(--jade);font-weight:700;margin:0 0 4px;font-family:var(--serif)}
+.term{color:var(--jade);font-family:var(--serif);font-size:clamp(56px,9vw,96px);font-weight:900;line-height:1;letter-spacing:.04em}
+.daycount{font-size:17px;margin:.4em 0 .9em;color:var(--soft)}
+.todo{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:8px}
+.todo li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.todo b{font-family:var(--serif);font-size:18px;color:var(--seal)}
+.foods{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 4px}
+.food{border:1px solid var(--line);background:var(--paper2);border-radius:999px;padding:1px 12px;font-size:15px}
+.quote{font-family:var(--serif);font-size:21px;line-height:1.7;padding:2px 0 2px 18px;margin:0 0 6px;position:relative}
+.quote::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:4px;border-radius:2px;background:var(--seal);opacity:.8}
+.cite{font-size:14px;color:var(--soft);margin:0 0 14px}
+.tag{display:inline-block;font-size:13px;border:1px solid currentColor;border-radius:4px;padding:0 8px;margin-inline-end:6px;color:var(--seal)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:14px 0}
+.fact span{font-size:14px;color:var(--soft)}
+.fact b{display:block;font-size:24px;font-family:var(--serif)}
+.daynav{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--ink);background:transparent;font-family:var(--serif);font-weight:700}
+.btn.solid{background:var(--seal);border-color:var(--seal);color:#fff}
+.band2{padding:30px 0 40px}
+.cloud{display:block;width:100%;height:90px;margin:6px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:radial-gradient(ellipse at 50% 45%,light-dark(rgba(255,255,255,.7),rgba(32,41,39,.75)) 45%,transparent 75%);padding:26px 30px}
+.lead{font-size:18px;color:var(--soft);max-width:70ch}
+.warn{border-inline-start:3px solid var(--gold);padding:8px 16px;margin:0 0 20px;font-size:15px;background:linear-gradient(90deg,light-dark(rgba(180,138,60,.12),rgba(180,138,60,.16)),transparent)}
+.alert{border-inline-start:3px solid var(--seal);padding:10px 16px;margin:16px 0 0;font-size:15px;background:linear-gradient(90deg,light-dark(rgba(184,57,42,.1),rgba(184,57,42,.18)),transparent)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--soft);font-size:14px;font-family:var(--serif)}
+tr.hl td{background:light-dark(rgba(184,57,42,.08),rgba(184,57,42,.16))}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:6px;vertical-align:middle}
+.twocol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:860px){.twocol{grid-template-columns:minmax(0,1fr)}}
+.inkimg{width:100%;display:block;-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 48%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 50%,#000 48%,transparent 72%)}
+.dial{width:100%;max-width:440px;margin:0 auto;display:block}
+.dial text{font-family:var(--serif);user-select:none}
+.dial .seg{cursor:pointer}
+.wx{width:100%;max-width:420px;display:block;margin:0 auto}
+.wx .node{cursor:pointer}
+.wx .gen{stroke:var(--soft);stroke-width:2;fill:none}
+.wx .ctl{stroke:var(--soft);stroke-width:1.5;stroke-dasharray:6 5;fill:none;opacity:.7}
+.wx .on{stroke:var(--seal);stroke-width:3.5;opacity:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{min-height:44px;padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:light-dark(rgba(255,255,255,.55),rgba(255,255,255,.04));font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.now{color:var(--seal);font-weight:700;font-size:13px;margin-inline-start:6px}
+.state h3{font-size:26px}
+.meter{display:grid;grid-template-columns:2.5em minmax(0,1fr) 2.5em;align-items:center;gap:8px;font-size:14px;margin:8px 0 14px;color:var(--soft)}
+.meter .bar{height:8px;border-radius:999px;background:linear-gradient(90deg,var(--water),light-dark(#d8d2c4,#3a3f3c),var(--fire));position:relative;opacity:.85}
+.meter i{position:absolute;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.rows{display:grid;gap:10px;margin:10px 0}
+.row{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px}
+.row>b{color:var(--soft);font-weight:700;font-size:15px;font-family:var(--serif)}
+.row ul{margin:0;padding-inline-start:1.2em}
+.mgrid{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:860px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+.body{width:100%;max-width:280px;display:block;margin:0 auto}
+.body .area{cursor:pointer;fill:transparent}
+.body .area:hover,.body .area.sel{fill:rgba(184,57,42,.16)}
+.points{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px}
+.point{padding:20px 24px}
+.point h3{margin:0}
+.point .code{font-size:13px;color:var(--soft)}
+.point p{margin:.35em 0;font-size:15px}
+.ask{display:flex;gap:8px;flex-wrap:wrap}
+.ask input{flex:1 1 260px;min-height:50px;font-size:16px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.05));color:var(--ink)}
+.answer{margin-top:18px}
+.ans{padding:20px 26px;margin:0 0 8px;background:radial-gradient(ellipse at 50% 50%,light-dark(rgba(255,255,255,.7),rgba(32,41,39,.75)) 50%,transparent 78%)}
+.ans .plain{margin:.2em 0 0}
+.ai h3{color:var(--gold)}
+.fb{display:flex;gap:8px;margin-top:10px;align-items:center;font-size:14px;color:var(--soft)}
+.fb button{min-height:40px;min-width:44px;border-radius:999px;border:1px solid var(--line);background:transparent}
+.fb button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.demo{font-size:14px;color:var(--soft);margin:8px 0 0}
+.why{margin-top:10px}
+footer{margin-top:30px;padding:22px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink)}
+.src li{margin:.3em 0}
+.mcard{position:relative;background:light-dark(#f7f3e8,#1f2725);padding:30px 30px 26px;border-top:12px solid #6b5232;border-bottom:12px solid #6b5232;border-radius:4px;box-shadow:0 14px 30px rgba(40,30,10,.18)}
+.mc-top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:15px}
+.seal.sm{width:34px;height:auto;padding:4px 0;font-size:14px}
+.mc-term{font:900 64px/1 var(--serif);margin:10px 0 6px;color:var(--jade)}
+.mc-greet{font-family:var(--serif);font-size:19px;margin:0 0 12px}
+.mc-list{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:8px 10px;margin:0 0 14px}
+.mc-list dt{font-family:var(--serif);font-weight:700;color:var(--seal)}.mc-list dd{margin:0}
+.trace{font-size:13px;color:var(--soft);font-family:ui-monospace,Menlo,monospace;padding-inline-start:1.4em;margin:8px 0}
+.grp{font-size:14px;color:var(--soft);width:100%;margin:6px 0 0}
+.flags{display:grid;gap:6px;margin:0 0 12px}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px;font-size:16px}
+.chk input{width:20px;height:20px;accent-color:var(--seal)}
+.alert.big h3{color:var(--seal);margin-bottom:.2em}
+.coach{margin:12px 0}
+.rtstep{display:grid;grid-template-columns:130px minmax(0,1fr);gap:22px;align-items:center;min-height:150px}
+@media(max-width:600px){.rtstep{grid-template-columns:minmax(0,1fr)}}
+.ring{position:relative;width:120px;height:120px;display:grid;place-items:center}
+.ring svg{position:absolute;inset:0}.ring b{font:900 36px/1 var(--serif)}.ring span{position:absolute;bottom:26px;font-size:12px;color:var(--soft)}
+.bar{height:6px;border-radius:3px;background:var(--line);margin:14px 0}.bar i{display:block;height:100%;width:0;border-radius:3px;background:var(--jade);transition:width .4s}
+textarea{width:100%;font:16px/1.6 var(--sans);padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.05));color:var(--ink)}
+.b3 canvas{width:100%;height:460px;display:none;touch-action:pan-y;cursor:grab;background:radial-gradient(ellipse at 50% 45%,light-dark(rgba(255,255,255,.75),rgba(32,41,39,.7)) 40%,transparent 72%)}
+.b3.has3d canvas{display:block}.b3.has3d #bodySvg{display:none}
+.b3steps{padding-inline-start:1.3em;margin:.4em 0}.b3steps li{opacity:.45;transition:opacity .3s;margin:.2em 0}.b3steps li.on{opacity:1;font-weight:700}
+.remind{position:fixed;left:50%;top:12px;transform:translateX(-50%);z-index:9;display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:0 10px 30px rgba(0,0,0,.18);max-width:calc(100% - 24px)}
+.remind[hidden],[hidden]{display:none!important}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--soft)}.stack td:empty{display:none}.row{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:no-preference){.inkimg .fall{animation:fall 9s linear infinite}@keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(60px)}}}
+@media(prefers-reduced-motion:reduce){#stage{transition:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body data-view="today">
+<div class="remind" id="remindBar" hidden role="status"><span>坐一小時了，起來做 3 分鐘肩頸放鬆吧。</span><button class="btn solid" type="button" id="remindGo">開始</button><button class="btn" type="button" id="remindX">稍後</button></div>
+<div id="stage" aria-hidden="true"><canvas id="gl"></canvas><canvas id="fallback"></canvas></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <filter id="cloudf" x="-20%" y="-50%" width="140%" height="200%"><feTurbulence type="fractalNoise" baseFrequency=".012 .04" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="40"/><feGaussianBlur stdDeviation="6"/></filter>
+</defs></svg>
+<header><div class="wrap top">
+  <a class="brand" href="#today"><span class="seal">內經</span><span>黃帝內經說人話<small>把《黃帝內經》說成今天用得上的話</small></span></a>
+  <a class="pill" href="#today" aria-label="今天的節氣"><i></i><span id="pillTerm">節氣</span></a>
+  <nav aria-label="主要分頁">
+    <a href="#today">今日節氣</a><a href="#meridian">不舒服找穴位</a><a href="#coach">辦公室按摩</a><a href="#ask">內經問答</a><a href="#wuxing">陰陽五行</a><a href="#about">關於與來源</a>
+  </nav>
+</div></header>
+
+<main>
+<section id="v-today" aria-label="今日節氣">
+  <div class="hero">
+    <div class="wrap herogrid">
+      <div class="heroL">
+        <p class="eyebrow" id="dateLine">　</p>
+        <div class="glass herocard">
+          <div class="term" id="termName">　</div>
+          <div class="daycount" id="dayCount">　</div>
+          <div class="facts">
+            <div class="fact"><span>下一個節氣</span><b id="nextTerm">　</b><span id="nextWhen"></span></div>
+            <div class="fact"><span>此刻時辰</span><b id="scName">　</b><span id="scInfo"></span></div>
+          </div>
+          <div class="daynav">
+            <button class="btn" id="prevDay">前一天</button>
+            <button class="btn" id="todayBtn">今天</button>
+            <button class="btn" id="nextDay">後一天</button>
+          </div>
+        </div>
+      </div>
+      <h1 class="vtitle"><span id="heroTerm">　</span><small id="heroMood">　</small></h1>
+    </div>
+  </div>
+  <div class="sheet first"><div class="wrap">
+    <div class="sechead"><p class="kicker">今天這樣做</p><h2>順著節氣，過今天</h2></div>
+    <ul class="todo todo4" id="todo"></ul>
+  </div></div>
+  <div class="sheet"><div class="wrap">
+    <div class="sechead row2"><div><p class="kicker">二十四節氣</p><h2>點一個節氣，整個網站換成那時的樣子</h2></div>
+      <div class="tlnav"><button class="btn icon" type="button" id="tlPrev" aria-label="往前捲">‹</button><button class="btn icon" type="button" id="tlNext" aria-label="往後捲">›</button></div></div>
+    <div class="terms" id="terms" role="list"></div>
+  </div></div>
+  <div class="sheet" id="mcWrap"><div class="wrap">
+    <div class="twocol">
+      <div>
+        <p class="kicker">早安節氣卡</p>
+        <h2>出門前，看這一張就好</h2>
+        <p class="lead">選今天的天氣感覺，卡片會跟著調整。可以複製文字貼到 LINE 或筆記。</p>
+        <div class="chips" id="wxChips" role="group" aria-label="今天天氣感覺"></div>
+        <div class="daynav"><button class="btn" type="button" id="mcCopy">複製卡片文字</button></div>
+        <p class="demo" id="mcNote" aria-live="polite"></p>
+              </div>
+      <article class="mcard" id="mcard" aria-live="polite"></article>
+    </div>
+  </div>
+  </div>
+  <div class="sheet whyband"><div class="wrap">
+    <svg class="cloud" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="twocol">
+      <svg class="inkimg" id="art" viewBox="0 0 600 440" role="img" aria-label="節氣插畫" hidden></svg>
+      <div>
+        <p class="kicker">為什麼這樣做</p>
+        <h2 id="whyTitle">順著季節過日子</h2>
+        <p class="quote" id="todayQuote"></p>
+        <p class="cite" id="todayCite"></p>
+        <p class="lead" id="whyText"></p>
+      </div>
+    </div>
+    <svg class="cloud" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="why">
+      <p class="kicker">一天之中</p>
+      <h2>這個時辰，身體在做什麼</h2>
+      <div class="twocol">
+        <svg class="dial" id="dial" viewBox="0 0 400 400" role="img" aria-label="天時盤：外圈二十四節氣，內圈十二時辰"></svg>
+        <div>
+          <div class="card" id="scDetail" aria-live="polite"></div>
+          <p class="quote" data-qid="p17">平旦人氣生，日中而陽氣隆，日西而陽氣已虛</p>
+          <p class="cite">《素問・生氣通天論》：清晨陽氣開始生起，中午最旺，傍晚轉弱。時辰與經脈的對應稱為「子午流注」，是後世醫家整理的傳統說法。</p>
+        </div>
+      </div>
+      <details class="more"><summary>看十二時辰對照表</summary><div><div class="scroll"><table class="stack" id="scTable"><thead><tr><th>時辰</th><th>時間</th><th>經脈</th><th>作息提醒</th></tr></thead><tbody></tbody></table></div></div></details>
+    </div>
+  </div></div>
+</section>
+
+
+<section id="v-coach" aria-label="辦公室按摩">
+  <div class="wrap pagehead"><div class="mist"><p class="kicker">辦公室按摩</p><h1><span>三分鐘，</span><span>跟著按一按</span></h1></div></div>
+  <div class="wrap band2">
+  <div class="warn">按壓以微痠不痛為度；皮膚破損、發炎處不要按；懷孕可勾選自動跳過孕期避免的穴位。</div>
+  <div id="tool-coach">
+    
+    <p class="lead">約 3 分鐘。語音會念出每一步，3D 人體同步示範按哪裡、怎麼按：圓點壓下時按住，浮起時放鬆。</p>
+    <div class="chips" id="rtChips" role="group" aria-label="選擇按摩組合"></div>
+    <label class="chk"><input type="checkbox" id="rtPreg"> 我正在懷孕（自動跳過孕期避免的穴位）</label>
+    <div class="vrow"><label class="chk"><input type="checkbox" id="rtVoice" checked> 語音引導（念出步驟、提醒換邊）</label><button class="btn ghost" type="button" id="rtVoiceTest">試聽語音</button></div><p class="demo" id="rtVoiceNote" aria-live="polite"></p>
+    <div class="coach card"><div class="rtgrid"><div id="rt3dBox" class="b3 sm"><p class="rtpress" id="rtPress" aria-live="off"></p></div>
+      <div><div class="rtstep" id="rtStep" aria-live="polite"></div><div class="bar"><i id="rtBar"></i></div>
+      <div class="daynav"><button class="btn solid" type="button" id="rtGo">開始</button><button class="btn" type="button" id="rtSkip">下一步</button><button class="btn" type="button" id="rtReset">重來</button></div></div></div></div>
+    <label class="chk"><input type="checkbox" id="rtRemind"> 網頁開著時，每 60 分鐘提醒我起來動一動</label>
+    <p class="demo">提醒只在這個網頁開著時有效；正式版可改成手機推播。</p>
+  </div>
+
+</div></section>
+
+<section id="v-wuxing" aria-label="陰陽五行">
+  <div class="wrap pagehead"><div class="mist"><p class="kicker">陰陽五行</p><h1><span>從身體的</span><span>冷熱通滯說起</span></h1></div></div>
+  <div class="wrap band2">
+  <p class="kicker">先看身體</p>
+  <h2>你最近比較常覺得…</h2>
+  <div class="chips" role="group" aria-label="選擇身體狀態" id="stChips"></div>
+  <div class="card state" id="stOut" aria-live="polite"></div>
+  <svg class="cloud" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="why">
+    <p class="kicker">為什麼這樣看</p>
+    <h2>陰陽五行：古人看身體的分類法</h2>
+    <p class="lead">陰陽是一組相對的概念：熱與冷、動與靜、亢奮與疲乏。五行把臟腑、季節、情緒分成木、火、土、金、水五類，彼此「相生」也「相剋」。上面的身體狀態，就是用這套框架去對應臟腑與原因。</p>
+    <p class="quote" data-qid="p14">陰陽者，天地之道也，萬物之綱紀，變化之父母，生殺之本始</p>
+    <p class="cite">《素問・陰陽應象大論》：陰陽是天地運行的規律，萬物的變化都從這裡開始。</p>
+    <div class="warn">陰陽五行是傳統的理論框架，用來理解古人的觀察方式，不是現代醫學的診斷依據。</div>
+    <div class="twocol">
+      <div>
+        <svg class="wx" id="wx" viewBox="0 0 400 400" role="img" aria-label="五行相生相剋圖"></svg>
+        <p class="demo">實線箭頭＝相生（順時針），虛線箭頭＝相剋（內部星形）。點選任一行看它的關係。</p>
+      </div>
+      <div class="card" id="wxDetail" aria-live="polite"></div>
+    </div>
+    <details class="more"><summary>看五行對應表（臟腑、季節、五味、情志…）</summary><div><p class="cite">整理自《素問・陰陽應象大論》《素問・金匱真言論》</p><div class="scroll"><table class="stack" id="wxTable"><thead><tr><th>五行</th><th>臟</th><th>腑</th><th>季節</th><th>方位</th><th>五味</th><th>五色</th><th>情志</th><th>五官</th><th>形體</th><th>氣候</th></tr></thead><tbody></tbody></table></div></div></details>
+  </div>
+</div></section>
+
+<section id="v-meridian" aria-label="不舒服找穴位">
+  <div class="wrap pagehead"><div class="mist"><p class="kicker">不舒服找穴位</p><h1><span>哪裡不舒服，</span><span>從這裡按起</span></h1></div></div>
+  <div class="wrap band2">
+  <div class="warn">提供傳統養生的生活建議與按摩穴位，不做診斷、不開藥。情況緊急請撥 119。</div>
+  <div class="mgrid">
+    <div id="meridianBody" class="b3"><div id="b3cap" class="b3cap" aria-live="polite" hidden></div><div id="b3labels" class="b3labels" aria-hidden="true"></div>
+      <canvas id="body3d" aria-label="3D 人體穴位模型，可拖曳轉動，點圓點選穴位"></canvas>
+      <svg class="body" id="bodySvg" viewBox="0 0 200 440" role="img" aria-label="人體示意圖，可點選部位"></svg>
+      <div id="b3panel" aria-live="polite"><p class="demo">自繪示意圖，點身體部位也能選；圓點只標大概位置。</p></div>
+      <div id="hpPtsBox" hidden><p class="grp">你的建議穴位，點一下看怎麼找</p><div class="chips" id="hpPts"></div></div>
+      <details class="more" id="b3all"><summary>或從全部穴位挑一個，看 3D 示範怎麼找</summary><p class="demo"><a class="atlas" href="atlas/" target="_blank" rel="noopener">打開完整版 3D 人體穴位圖（14 經絡 62 穴）</a></p>
+      <div class="chips" id="b3chips"></div></details>
+    </div>
+    <div class="mside">
+  <div id="tool-hp">
+        <h2>回答三個問題，找出可以按的穴位</h2>
+        <p class="lead">會先檢查需要就醫的情況，再給生活建議與穴位；建議的穴位會標在 3D 人體上。</p>
+        <h3>一、哪裡不舒服？（部位和狀態都可以複選）</h3><div class="chips" id="hpWhat"></div><p class="demo" id="hpPicked">部位和狀態都可以複選。</p>
+        <h3>二、多久了？</h3><div class="chips" id="hpDur"></div>
+        <h3>三、有沒有這些情況？（可複選）</h3><div class="flags" id="hpFlags"></div>
+        <div class="daynav"><button class="btn solid" type="button" id="hpGo">看建議</button></div>
+        <div id="hpOut" aria-live="polite" class="hpout"></div>
+        <button class="btn" type="button" id="hpAI" hidden>請 Claude 整理成一段話</button>
+        <ol class="trace" id="hpTrace"></ol>
+        <p class="ans" id="hpAIOut" aria-live="polite"></p>
+      </div>
+
+      <div hidden><div id="areaChips"></div><div id="areaWhy"></div><div class="points" id="points"></div></div>
+      <div class="alert"><b>這些情況先就醫，不要只靠按摩：</b>劇烈疼痛、突然發生的痛、受傷後的痛、持續超過一週、伴隨麻木無力、發燒、胸痛或呼吸困難。按壓時以微痠不痛為度，皮膚破損、發炎處不要按；懷孕、有慢性病或正在用抗凝血藥的人，先問醫師。</div>
+    </div>
+  </div>
+  <svg class="cloud" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="why">
+    <p class="kicker">為什麼按這裡</p>
+    <h2>經脈像身體裡的路線圖</h2>
+    <p class="lead">傳統認為十二條經脈各連著一個臟腑，沿著固定路線走過手、腳、軀幹與頭。所以頭痛可以按手上的穴位，腸胃不適可以按腿上的穴位：同一條經脈的穴位，被認為能影響這條路線經過的地方。</p>
+    <p class="quote" data-qid="p19">經脈者，所以能決死生，處百病，調虛實，不可不通</p>
+    <p class="cite">《靈樞・經脈》：古人認為經脈是理解身體運作的核心，必須通曉。</p>
+    <p class="quote" data-src="other">肚腹三里留，腰背委中求，頭項尋列缺，面口合谷收</p>
+    <p class="cite">明代流傳的針灸口訣〈四總穴歌〉：肚子找足三里、腰背找委中、頭頸找列缺、臉和嘴找合谷。上面的推薦也參考這個「遠端取穴」的思路。</p>
+    <details class="more"><summary>看十二經脈一覽</summary><div><div class="chips" role="group" aria-label="篩選經脈" id="mFilter"></div>
+    <div class="scroll"><table class="stack" id="mTable"><thead><tr><th>經脈</th><th>手足</th><th>陰陽</th><th>五行</th><th>當令時辰</th></tr></thead><tbody></tbody></table></div></div></details>
+  </div>
+</div></section>

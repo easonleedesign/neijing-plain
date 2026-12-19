@@ -1,0 +1,826 @@
+{
+ "timezone": "Asia/Taipei",
+ "coverage": [
+  "2026-01-05",
+  "2027-12-31"
+ ],
+ "note": "日期時刻逐筆抄自中央氣象署日曆資料表；表上沒有的年份不推算。",
+ "terms": [
+  {
+   "year": 2026,
+   "index": 0,
+   "name": "小寒",
+   "season": "冬",
+   "datetime": "2026-01-05T16:23:00+08:00",
+   "advice": "一年最冷的開始。早睡、等天亮再出門，頭頸與腳踝要保暖。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "白蘿蔔",
+    "芥菜",
+    "高麗菜",
+    "柑橘"
+   ],
+   "food_note": "天冷可喝溫熱湯品，如麻油雞、羊肉爐等溫補料理，適量就好。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 1,
+   "name": "大寒",
+   "season": "冬",
+   "datetime": "2026-01-20T09:45:00+08:00",
+   "advice": "寒到極點、春天將近。飲食溫熱、份量適中，少吃生冷。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "白蘿蔔",
+    "山藥",
+    "茼蒿",
+    "甘蔗"
+   ],
+   "food_note": "年節前後鍋物多，選溫熱但少油少鹽的煮法。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 2,
+   "name": "立春",
+   "season": "春",
+   "datetime": "2026-02-04T04:02:00+08:00",
+   "advice": "陽氣開始生發。早起到戶外走走，衣服別急著減，心情保持舒展。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "春筍",
+    "韭菜",
+    "菠菜",
+    "草莓"
+   ],
+   "food_note": "多吃新鮮綠葉菜，飲食由厚重轉清爽。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 3,
+   "name": "雨水",
+   "season": "春",
+   "datetime": "2026-02-18T23:52:00+08:00",
+   "advice": "降雨增多、濕氣漸重。注意保暖防潮，飲食清淡。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "山藥",
+    "蓮藕",
+    "薏仁",
+    "草莓"
+   ],
+   "food_note": "濕氣漸重，少吃生冷甜膩，煮熟吃較溫和。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 4,
+   "name": "驚蟄",
+   "season": "春",
+   "datetime": "2026-03-05T21:59:00+08:00",
+   "advice": "春雷響起、萬物甦醒。作息跟著天亮提早，適度伸展筋骨。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "梨子",
+    "豆芽",
+    "菠菜",
+    "韭菜"
+   ],
+   "food_note": "天氣忽冷忽熱，飲食清淡、多喝溫水。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 5,
+   "name": "春分",
+   "season": "春",
+   "datetime": "2026-03-20T22:46:00+08:00",
+   "advice": "晝夜等長。作息規律、動靜平衡，情緒保持平和。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "春筍",
+    "豌豆",
+    "青江菜",
+    "草莓"
+   ],
+   "food_note": "均衡為主，冷熱食物搭配著吃。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 6,
+   "name": "清明",
+   "season": "春",
+   "datetime": "2026-04-05T02:40:00+08:00",
+   "advice": "氣清景明。適合戶外走走，早晚溫差大要記得添衣。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "高麗菜",
+    "豆芽",
+    "紅蘿蔔",
+    "艾草"
+   ],
+   "food_note": "清明吃潤餅、草仔粿的習俗，正好吃進當令蔬菜。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 7,
+   "name": "穀雨",
+   "season": "春",
+   "datetime": "2026-04-20T09:39:00+08:00",
+   "advice": "春季最後一個節氣，雨多濕重。少吃油膩，活動到微微出汗。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "香椿",
+    "綠豆芽",
+    "枇杷",
+    "薏仁"
+   ],
+   "food_note": "雨多濕重，少油膩，可搭配薏仁、山藥。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 8,
+   "name": "立夏",
+   "season": "夏",
+   "datetime": "2026-05-05T19:49:00+08:00",
+   "advice": "進入夏季。可稍晚睡、早起，午後找時間小歇，避免急躁。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "絲瓜",
+    "蘆筍",
+    "綠豆",
+    "桑椹"
+   ],
+   "food_note": "天氣轉熱，飲食轉清淡，多補充水分。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 9,
+   "name": "小滿",
+   "season": "夏",
+   "datetime": "2026-05-21T08:37:00+08:00",
+   "advice": "氣溫升高、濕熱漸起。飲食清淡，多補充水分。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "苦瓜",
+    "冬瓜",
+    "空心菜",
+    "芒果"
+   ],
+   "food_note": "濕熱漸起，少吃油炸，冰品別過量。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 10,
+   "name": "芒種",
+   "season": "夏",
+   "datetime": "2026-06-05T23:48:00+08:00",
+   "advice": "忙碌的時節。作息規律，別過度勞累，注意防暑。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "毛豆",
+    "綠豆",
+    "荔枝",
+    "梅子"
+   ],
+   "food_note": "忙碌又悶熱，三餐定時、補充水分。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 11,
+   "name": "夏至",
+   "season": "夏",
+   "datetime": "2026-06-21T16:24:00+08:00",
+   "advice": "白晝最長。早起、午間小憩，出汗後適時補水，少貪冰涼。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "冬瓜",
+    "苦瓜",
+    "西瓜",
+    "蓮子"
+   ],
+   "food_note": "吃些清爽的瓜類，但別一次吃太多冰涼。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 12,
+   "name": "小暑",
+   "season": "夏",
+   "datetime": "2026-07-07T09:57:00+08:00",
+   "advice": "暑熱開始。避開正午烈日活動，飲食清淡，心情平靜。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "絲瓜",
+    "蓮藕",
+    "龍眼",
+    "鳳梨"
+   ],
+   "food_note": "流汗多，喝水少量多次，飲食清淡。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 13,
+   "name": "大暑",
+   "season": "夏",
+   "datetime": "2026-07-23T03:13:00+08:00",
+   "advice": "一年最熱。減少正午外出，室內外溫差別太大，留意補水。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "冬瓜",
+    "綠豆",
+    "西瓜",
+    "苦瓜"
+   ],
+   "food_note": "一年最熱，冰飲別一口氣灌，溫涼適中最好。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 14,
+   "name": "立秋",
+   "season": "秋",
+   "datetime": "2026-08-07T19:43:00+08:00",
+   "advice": "進入秋季。作息改為早睡早起，暑氣未消時仍要防曬補水。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "秋葵",
+    "蓮藕",
+    "文旦",
+    "梨子"
+   ],
+   "food_note": "暑氣未消，仍以清淡為主，慢慢加入潤燥的食材。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 15,
+   "name": "處暑",
+   "season": "秋",
+   "datetime": "2026-08-23T10:19:00+08:00",
+   "advice": "暑熱漸退。早晚轉涼可添薄衣，維持早睡早起。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "蓮藕",
+    "百香果",
+    "柚子",
+    "鴨肉"
+   ],
+   "food_note": "早晚轉涼，可吃些溫和滋潤的食物。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 16,
+   "name": "白露",
+   "season": "秋",
+   "datetime": "2026-09-07T22:41:00+08:00",
+   "advice": "露水凝結、天氣轉涼。早晚保暖，飲食少辛辣。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "白木耳",
+    "梨子",
+    "地瓜",
+    "柚子"
+   ],
+   "food_note": "天氣轉燥，白木耳、梨子等潤性食材正當時。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 17,
+   "name": "秋分",
+   "season": "秋",
+   "datetime": "2026-09-23T08:05:00+08:00",
+   "advice": "晝夜再次等長。作息規律、情緒安定。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "栗子",
+    "柿子",
+    "蓮藕",
+    "菱角"
+   ],
+   "food_note": "飲食均衡，少辛辣，多吃潤燥的食物。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 18,
+   "name": "寒露",
+   "season": "秋",
+   "datetime": "2026-10-08T14:29:00+08:00",
+   "advice": "氣溫明顯下降。腳與腹部保暖，空氣乾燥時多喝水。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "芝麻",
+    "山藥",
+    "柿子",
+    "蜂蜜"
+   ],
+   "food_note": "天氣乾冷，多喝溫水，飲食溫潤。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 19,
+   "name": "霜降",
+   "season": "秋",
+   "datetime": "2026-10-23T17:38:00+08:00",
+   "advice": "秋季最後一個節氣。添衣保暖，運動以和緩為主。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "柿子",
+    "栗子",
+    "白蘿蔔",
+    "白菜"
+   ],
+   "food_note": "俗語說「補冬不如補霜降」，以溫和的食補為主。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 20,
+   "name": "立冬",
+   "season": "冬",
+   "datetime": "2026-11-07T17:52:00+08:00",
+   "advice": "進入冬季。早睡晚起，等日出再活動，注意保暖。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "白蘿蔔",
+    "高麗菜",
+    "芝麻",
+    "柑橘"
+   ],
+   "food_note": "台灣有「立冬補冬」的習俗，薑母鴨、麻油雞等溫補料理適量吃。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 21,
+   "name": "小雪",
+   "season": "冬",
+   "datetime": "2026-11-22T15:23:00+08:00",
+   "advice": "氣溫續降。保暖為先，運動以不大量出汗為度。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "白蘿蔔",
+    "芥菜",
+    "香菇",
+    "橘子"
+   ],
+   "food_note": "天冷吃溫熱熟食，芥菜正好做成鹹菜或酸菜。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 22,
+   "name": "大雪",
+   "season": "冬",
+   "datetime": "2026-12-07T10:52:00+08:00",
+   "advice": "天氣嚴寒。早睡、等天亮再活動，飲食溫熱，避免大汗淋漓。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "山藥",
+    "白菜",
+    "核桃",
+    "柑橘"
+   ],
+   "food_note": "可適度溫補，記得搭配蔬菜，別只吃肉。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2026,
+   "index": 23,
+   "name": "冬至",
+   "season": "冬",
+   "datetime": "2026-12-22T04:50:00+08:00",
+   "advice": "白晝最短，陽氣開始回升。作息安穩，適度休息，注意保暖。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "湯圓",
+    "白蘿蔔",
+    "高麗菜",
+    "柳丁"
+   ],
+   "food_note": "冬至有吃湯圓的習俗，甜湯圓糖分高，適量就好。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2026cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 0,
+   "name": "小寒",
+   "season": "冬",
+   "datetime": "2027-01-05T22:10:00+08:00",
+   "advice": "一年最冷的開始。早睡、等天亮再出門，頭頸與腳踝要保暖。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "白蘿蔔",
+    "芥菜",
+    "高麗菜",
+    "柑橘"
+   ],
+   "food_note": "天冷可喝溫熱湯品，如麻油雞、羊肉爐等溫補料理，適量就好。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 1,
+   "name": "大寒",
+   "season": "冬",
+   "datetime": "2027-01-20T15:30:00+08:00",
+   "advice": "寒到極點、春天將近。飲食溫熱、份量適中，少吃生冷。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "白蘿蔔",
+    "山藥",
+    "茼蒿",
+    "甘蔗"
+   ],
+   "food_note": "年節前後鍋物多，選溫熱但少油少鹽的煮法。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 2,
+   "name": "立春",
+   "season": "春",
+   "datetime": "2027-02-04T09:46:00+08:00",
+   "advice": "陽氣開始生發。早起到戶外走走，衣服別急著減，心情保持舒展。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "春筍",
+    "韭菜",
+    "菠菜",
+    "草莓"
+   ],
+   "food_note": "多吃新鮮綠葉菜，飲食由厚重轉清爽。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 3,
+   "name": "雨水",
+   "season": "春",
+   "datetime": "2027-02-19T05:33:00+08:00",
+   "advice": "降雨增多、濕氣漸重。注意保暖防潮，飲食清淡。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "山藥",
+    "蓮藕",
+    "薏仁",
+    "草莓"
+   ],
+   "food_note": "濕氣漸重，少吃生冷甜膩，煮熟吃較溫和。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 4,
+   "name": "驚蟄",
+   "season": "春",
+   "datetime": "2027-03-06T03:40:00+08:00",
+   "advice": "春雷響起、萬物甦醒。作息跟著天亮提早，適度伸展筋骨。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "梨子",
+    "豆芽",
+    "菠菜",
+    "韭菜"
+   ],
+   "food_note": "天氣忽冷忽熱，飲食清淡、多喝溫水。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 5,
+   "name": "春分",
+   "season": "春",
+   "datetime": "2027-03-21T04:25:00+08:00",
+   "advice": "晝夜等長。作息規律、動靜平衡，情緒保持平和。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "春筍",
+    "豌豆",
+    "青江菜",
+    "草莓"
+   ],
+   "food_note": "均衡為主，冷熱食物搭配著吃。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 6,
+   "name": "清明",
+   "season": "春",
+   "datetime": "2027-04-05T08:17:00+08:00",
+   "advice": "氣清景明。適合戶外走走，早晚溫差大要記得添衣。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "高麗菜",
+    "豆芽",
+    "紅蘿蔔",
+    "艾草"
+   ],
+   "food_note": "清明吃潤餅、草仔粿的習俗，正好吃進當令蔬菜。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 7,
+   "name": "穀雨",
+   "season": "春",
+   "datetime": "2027-04-20T15:18:00+08:00",
+   "advice": "春季最後一個節氣，雨多濕重。少吃油膩，活動到微微出汗。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "香椿",
+    "綠豆芽",
+    "枇杷",
+    "薏仁"
+   ],
+   "food_note": "雨多濕重，少油膩，可搭配薏仁、山藥。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 8,
+   "name": "立夏",
+   "season": "夏",
+   "datetime": "2027-05-06T01:25:00+08:00",
+   "advice": "進入夏季。可稍晚睡、早起，午後找時間小歇，避免急躁。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "絲瓜",
+    "蘆筍",
+    "綠豆",
+    "桑椹"
+   ],
+   "food_note": "天氣轉熱，飲食轉清淡，多補充水分。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 9,
+   "name": "小滿",
+   "season": "夏",
+   "datetime": "2027-05-21T14:18:00+08:00",
+   "advice": "氣溫升高、濕熱漸起。飲食清淡，多補充水分。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "苦瓜",
+    "冬瓜",
+    "空心菜",
+    "芒果"
+   ],
+   "food_note": "濕熱漸起，少吃油炸，冰品別過量。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 10,
+   "name": "芒種",
+   "season": "夏",
+   "datetime": "2027-06-06T05:26:00+08:00",
+   "advice": "忙碌的時節。作息規律，別過度勞累，注意防暑。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "毛豆",
+    "綠豆",
+    "荔枝",
+    "梅子"
+   ],
+   "food_note": "忙碌又悶熱，三餐定時、補充水分。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 11,
+   "name": "夏至",
+   "season": "夏",
+   "datetime": "2027-06-21T22:11:00+08:00",
+   "advice": "白晝最長。早起、午間小憩，出汗後適時補水，少貪冰涼。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "冬瓜",
+    "苦瓜",
+    "西瓜",
+    "蓮子"
+   ],
+   "food_note": "吃些清爽的瓜類，但別一次吃太多冰涼。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 12,
+   "name": "小暑",
+   "season": "夏",
+   "datetime": "2027-07-07T15:37:00+08:00",
+   "advice": "暑熱開始。避開正午烈日活動，飲食清淡，心情平靜。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "絲瓜",
+    "蓮藕",
+    "龍眼",
+    "鳳梨"
+   ],
+   "food_note": "流汗多，喝水少量多次，飲食清淡。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 13,
+   "name": "大暑",
+   "season": "夏",
+   "datetime": "2027-07-23T09:05:00+08:00",
+   "advice": "一年最熱。減少正午外出，室內外溫差別太大，留意補水。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "冬瓜",
+    "綠豆",
+    "西瓜",
+    "苦瓜"
+   ],
+   "food_note": "一年最熱，冰飲別一口氣灌，溫涼適中最好。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 14,
+   "name": "立秋",
+   "season": "秋",
+   "datetime": "2027-08-08T01:27:00+08:00",
+   "advice": "進入秋季。作息改為早睡早起，暑氣未消時仍要防曬補水。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "秋葵",
+    "蓮藕",
+    "文旦",
+    "梨子"
+   ],
+   "food_note": "暑氣未消，仍以清淡為主，慢慢加入潤燥的食材。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 15,
+   "name": "處暑",
+   "season": "秋",
+   "datetime": "2027-08-23T16:14:00+08:00",
+   "advice": "暑熱漸退。早晚轉涼可添薄衣，維持早睡早起。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "蓮藕",
+    "百香果",
+    "柚子",
+    "鴨肉"
+   ],
+   "food_note": "早晚轉涼，可吃些溫和滋潤的食物。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 16,
+   "name": "白露",
+   "season": "秋",
+   "datetime": "2027-09-08T04:28:00+08:00",
+   "advice": "露水凝結、天氣轉涼。早晚保暖，飲食少辛辣。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "白木耳",
+    "梨子",
+    "地瓜",
+    "柚子"
+   ],
+   "food_note": "天氣轉燥，白木耳、梨子等潤性食材正當時。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 17,
+   "name": "秋分",
+   "season": "秋",
+   "datetime": "2027-09-23T14:02:00+08:00",
+   "advice": "晝夜再次等長。作息規律、情緒安定。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "栗子",
+    "柿子",
+    "蓮藕",
+    "菱角"
+   ],
+   "food_note": "飲食均衡，少辛辣，多吃潤燥的食物。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 18,
+   "name": "寒露",
+   "season": "秋",
+   "datetime": "2027-10-08T20:17:00+08:00",
+   "advice": "氣溫明顯下降。腳與腹部保暖，空氣乾燥時多喝水。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "芝麻",
+    "山藥",
+    "柿子",
+    "蜂蜜"
+   ],
+   "food_note": "天氣乾冷，多喝溫水，飲食溫潤。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 19,
+   "name": "霜降",
+   "season": "秋",
+   "datetime": "2027-10-23T23:33:00+08:00",
+   "advice": "秋季最後一個節氣。添衣保暖，運動以和緩為主。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "柿子",
+    "栗子",
+    "白蘿蔔",
+    "白菜"
+   ],
+   "food_note": "俗語說「補冬不如補霜降」，以溫和的食補為主。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 20,
+   "name": "立冬",
+   "season": "冬",
+   "datetime": "2027-11-07T23:39:00+08:00",
+   "advice": "進入冬季。早睡晚起，等日出再活動，注意保暖。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "白蘿蔔",
+    "高麗菜",
+    "芝麻",
+    "柑橘"
+   ],
+   "food_note": "台灣有「立冬補冬」的習俗，薑母鴨、麻油雞等溫補料理適量吃。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 21,
+   "name": "小雪",
+   "season": "冬",
+   "datetime": "2027-11-22T21:16:00+08:00",
+   "advice": "氣溫續降。保暖為先，運動以不大量出汗為度。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "白蘿蔔",
+    "芥菜",
+    "香菇",
+    "橘子"
+   ],
+   "food_note": "天冷吃溫熱熟食，芥菜正好做成鹹菜或酸菜。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 22,
+   "name": "大雪",
+   "season": "冬",
+   "datetime": "2027-12-07T16:38:00+08:00",
+   "advice": "天氣嚴寒。早睡、等天亮再活動，飲食溫熱，避免大汗淋漓。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "山藥",
+    "白菜",
+    "核桃",
+    "柑橘"
+   ],
+   "food_note": "可適度溫補，記得搭配蔬菜，別只吃肉。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  },
+  {
+   "year": 2027,
+   "index": 23,
+   "name": "冬至",
+   "season": "冬",
+   "datetime": "2027-12-22T10:42:00+08:00",
+   "advice": "白晝最短，陽氣開始回升。作息安穩，適度休息，注意保暖。",
+   "advice_label": "傳統觀點",
+   "foods": [
+    "湯圓",
+    "白蘿蔔",
+    "高麗菜",
+    "柳丁"
+   ],
+   "food_note": "冬至有吃湯圓的習俗，甜湯圓糖分高，適量就好。",
+   "source": "https://www.cwa.gov.tw/Data/astronomy/2027cal.pdf"
+  }
+ ]
+}
