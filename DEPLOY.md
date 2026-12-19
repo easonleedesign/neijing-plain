@@ -31,8 +31,8 @@
 部署步驟（帳號、條款與金鑰都由你自己操作）：
 1. 到 render.com 註冊或登入，用 GitHub 帳號登入最省事。
 2. 後台右上角選 **New** → **Blueprint**，授權 Render 讀取 GitHub，選 `easonleedesign/neijing-plain`。
-3. Render 讀到 `render.yaml` 後會列出服務 `neijing-api`，並要你填 `OPENAI_API_KEY`：貼上你在 OpenAI 後台建的專案金鑰。
-4. 按 **Apply** 建立。第一次建置約需幾分鐘，完成後服務頁面上方會出現網址，例如 `https://neijing-api.onrender.com`。
+3. Render 讀到 `render.yaml` 後會列出服務 `neijing-plain`，並要你填 `OPENAI_API_KEY`：貼上你在 OpenAI 後台建的專案金鑰。
+4. 按 **Apply** 建立。第一次建置約需幾分鐘，完成後服務頁面上方會出現網址，例如 `https://neijing-plain.onrender.com`。
 5. 打開「網址/api/health」，看到 `"ok": true` 就代表後端正常。
 6. 回 GitHub，編輯 `docs/config.js`，把網址填進 `window.NEIJING_API = "…"` 的引號裡，存檔提交。網站的內經問答就會出現「請 AI 白話整理」。
 

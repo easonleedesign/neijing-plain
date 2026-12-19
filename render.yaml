@@ -2,7 +2,7 @@
 # 金鑰（OPENAI_API_KEY）標成 sync: false，建立時由你在 Render 畫面上自己填，不會寫進 repo。
 services:
   - type: web
-    name: neijing-api
+    name: neijing-plain
     runtime: docker
     plan: free
     region: singapore
