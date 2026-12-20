@@ -121,14 +121,18 @@ function renderToday(){
   }
   const s=SHICHEN[scI];$('scName').textContent=`${s[0]}時・${s[2]}`;$('scInfo').textContent=`${s[1]} 點・${s[3]}`;
   drawDial(info,scI);showSc(selSc??scI);
+  $('todayBtn').disabled=!offsetDays;$('todayBtn').title=offsetDays?'回到今天':'已經是今天';
   $('scTable').tBodies[0].innerHTML=SHICHEN.map((r,k)=>`<tr class="${k===scI?'hl':''}"><td><b>${r[0]}時</b>${k===scI?'<span class="now">此刻</span>':''}</td><td>${r[1]} 點</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('');
   verifyQuotes();
 }
-$('dial').addEventListener('click',e=>{const g=e.target.closest('.seg');if(g){selSc=+g.dataset.k;renderToday()}});
-$('dial').addEventListener('keydown',e=>{const g=e.target.closest('.seg');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();selSc=+g.dataset.k;renderToday();$('dial').querySelector(`.seg[data-k="${selSc}"]`)?.focus()}});
-$('prevDay').onclick=()=>{offsetDays--;renderToday()};
-$('nextDay').onclick=()=>{offsetDays++;renderToday()};
-$('todayBtn').onclick=()=>{offsetDays=0;selSc=null;renderToday()};
+const scShown=()=>FX.reveal($('scDetail'),{mode:'peek',focus:false,msg:$('scDetail').querySelector('h3,b')?.textContent||''});
+$('dial').addEventListener('click',e=>{const g=e.target.closest('.seg');if(g){selSc=+g.dataset.k;renderToday();scShown()}});
+$('dial').addEventListener('keydown',e=>{const g=e.target.closest('.seg');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();selSc=+g.dataset.k;renderToday();scShown();$('dial').querySelector(`.seg[data-k="${selSc}"]`)?.focus()}});
+// 換日：主卡亮一下，並念出換到哪一天
+const dayShown=()=>{FX.flash(document.querySelector('.herocard'));FX.say(`${$('dateLine').textContent.replace('台灣時間','')}，${$('dayCount').textContent.split('・')[0]}`)};
+$('prevDay').onclick=()=>{offsetDays--;renderToday();dayShown()};
+$('nextDay').onclick=()=>{offsetDays++;renderToday();dayShown()};
+$('todayBtn').onclick=()=>{offsetDays=0;selSc=null;renderToday();dayShown()};
 
 /* --- 身體狀態 → 陰陽五行 --- */
 let stSel=0,wxSel=4;
@@ -148,7 +152,7 @@ function renderState(){
   <div class="alert"><b>這些情況請就醫：</b>${esc(s.doctor)} 以上只是傳統養生觀點，不是診斷；不舒服持續或加重，請找醫師。</div>`;
   wxSel=s.el[0];drawWx();
 }
-$('stChips').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){stSel=+b.dataset.i;renderState()}});
+$('stChips').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){stSel=+b.dataset.i;renderState();FX.reveal($('stOut'),{mode:'peek',focus:false,msg:STATES[stSel].label})}});
 
 function drawWx(){
   const C=200,R=140,ang=[198,-90,-18,54,126];const P=ang.map(a=>polar(C,C,R,a));
@@ -171,7 +175,7 @@ function drawWx(){
   $('wxTable').tBodies[0].innerHTML=WX.map((r,i)=>`<tr class="${i===wxSel?'hl':''}"><td><span class="dot" style="background:var(${r.v})"></span><b>${r.k}</b></td><td>${r.zang}</td><td>${r.fu}</td><td>${r.season}</td><td>${r.dir}</td><td>${r.taste}</td><td>${r.color}</td><td>${r.emo}</td><td>${r.sense}</td><td>${r.body}</td><td>${r.clim}</td></tr>`).join('');
   verifyQuotes();
 }
-$('wx').addEventListener('click',e=>{const g=e.target.closest('.node');if(g){wxSel=+g.dataset.i;drawWx()}});
+$('wx').addEventListener('click',e=>{const g=e.target.closest('.node');if(g){wxSel=+g.dataset.i;drawWx();FX.reveal($('wxDetail'),{mode:'peek',focus:false,msg:$('wxDetail').querySelector('h3')?.textContent||''})}});
 $('wx').addEventListener('keydown',e=>{const g=e.target.closest('.node');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();wxSel=+g.dataset.i;drawWx();$('wx').querySelector(`.node[data-i="${wxSel}"]`)?.focus()}});
 
 /* --- 哪裡不舒服 → 穴位 --- */
@@ -208,7 +212,7 @@ function drawMer(){
   $('mFilter').innerHTML=FILTERS.map((f,i)=>`<button class="chip" data-f="${i}" aria-pressed="${i===mF}">${f[0]}</button>`).join('');
   $('mTable').tBodies[0].innerHTML=MER.filter(FILTERS[mF][1]).map(m=>`<tr class="${m[4]===nowSc?'hl':''}"><td><b>${m[0]}</b>${m[4]===nowSc?'<span class="now">此刻當令</span>':''}</td><td>${m[1]}</td><td>${m[2]}</td><td>${m[3]}</td><td>${m[4]}時（${SHICHEN.find(s=>s[0]===m[4])[1]} 點）</td></tr>`).join('');
 }
-$('mFilter').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){mF=+b.dataset.f;drawMer()}});
+$('mFilter').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){mF=+b.dataset.f;drawMer();FX.flash($('mTable'));FX.say(`${FILTERS[mF][0]}：${$('mTable').tBodies[0].rows.length} 條經脈`)}});
 
 /* --- 雲帶 --- */
 function drawClouds(){document.querySelectorAll('svg.cloud').forEach((el,k)=>{let s2=k*131+7;const r=()=>(s2=(s2*9301+49297)%233280)/233280;let h='';

@@ -392,6 +392,58 @@ body.cardstage .herocard>*{position:relative;z-index:1}
 .pagehead h1>span{display:inline-block;white-space:nowrap}
 
 
+/* ===== 互動反饋（fx.js）：按下、選取、等待、結果、漏填 ===== */
+.sr-only{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* 按下：手機點下去就看得到，不用等放開 */
+.btn,.chip,.tm,.fb button,nav a,.pill,details.more>summary,.remind .btn{-webkit-tap-highlight-color:transparent;touch-action:manipulation;
+ transition:transform .12s ease,background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,opacity .18s ease}
+.btn:active:not(:disabled),.chip:active,.fb button:active{transform:scale(.96)}
+.btn:active:not(:disabled):not(.solid),.chip:active:not([aria-pressed=true]),.fb button:active:not([aria-pressed=true]){background:color-mix(in srgb,var(--ink) 14%,transparent)}
+.btn.solid:active:not(:disabled){background:color-mix(in srgb,var(--accent) 82%,#000)}
+.tm:active{transform:scale(.97)}
+nav a:active{background:color-mix(in srgb,var(--ink) 8%,transparent);border-radius:10px}
+details.more>summary:active{opacity:.6}
+#dial .seg,#wx .node,.body .area{transition:opacity .15s}#dial .seg:active,#wx .node:active,.body .area:active{opacity:.6}
+@media(hover:hover){.chip:hover:not([aria-pressed=true]){border-color:color-mix(in srgb,var(--ink) 45%,transparent);background:color-mix(in srgb,var(--ink) 6%,var(--bg2))}
+ .btn.solid:hover:not(:disabled){background:color-mix(in srgb,var(--accent) 90%,#000)}}
+/* 選取：單選填滿；複選另外加勾，一眼看出可以選很多個 */
+.chips.multi .chip[aria-pressed=true]::before{content:"";display:inline-block;width:.55em;height:.3em;border:solid currentColor;border-width:0 0 2px 2px;transform:translateY(-.2em) rotate(-45deg);margin-inline-end:.5em}
+/* 不能按、等待中 */
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn[aria-busy=true]{opacity:1;cursor:progress}
+.btn[aria-busy=true].solid{background:color-mix(in srgb,var(--accent) 88%,var(--bg));color:#fff}
+.btn.icon:disabled{opacity:.3}
+.fx-spin{display:inline-block;flex:none;width:1em;height:1em;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:fx-rot .8s linear infinite;vertical-align:-.15em;margin-inline-end:8px}
+@keyframes fx-rot{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.fx-spin{animation-duration:2.4s}}
+.fx-wait{display:flex;gap:12px;align-items:flex-start;padding:var(--s2) 20px;border-radius:14px;background:color-mix(in srgb,var(--accent) 8%,var(--bg));border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);margin-top:var(--s2)}
+.fx-wait .fx-spin{color:var(--accent);margin:.35em 0 0;width:1.1em;height:1.1em}
+.fx-wait p{margin:0}.fx-wait-t{font-weight:700}.fx-sec{font-weight:400;color:var(--soft);font-size:var(--fs-sec);margin-inline-start:4px}
+.fx-wait-l{margin-top:4px!important;font-size:var(--fs-sec);color:var(--soft);line-height:1.7}
+/* 完成：按鈕短暫顯示「已…」 */
+.btn.fx-done{border-color:var(--accent);color:var(--accent)}
+.fx-ok{display:inline-block;width:.6em;height:.32em;border:solid currentColor;border-width:0 0 2px 2px;transform:translateY(-.2em) rotate(-45deg);margin-inline-end:.55em}
+/* 結果出現：淡淡亮一下 */
+.fx-flash{animation:fx-flash 1.4s ease-out}
+@keyframes fx-flash{0%{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 55%,transparent);background-color:color-mix(in srgb,var(--accent) 10%,transparent)}100%{box-shadow:0 0 0 3px transparent}}
+:is(#answer,#hpOut,#ckOut,#aiOut,#hpAIOut,#stOut,#wxDetail,#scDetail,#mcard,#rtStep,.herocard,#hpPtsBox,#meridianBody,.coach){border-radius:16px;scroll-margin-top:120px}
+main section.on{animation:fx-in .3s ease-out}
+@keyframes fx-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){main section.on{animation:none}.btn:active,.chip:active,.tm:active{transform:none}}
+[tabindex="-1"]:focus{outline:none}
+/* 漏填 */
+.fx-need{outline:2px dashed var(--seal);outline-offset:8px;border-radius:12px}
+.fx-need-note{color:var(--seal)!important;font-weight:700}
+/* 畫面下方短訊息 */
+.fx-toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));z-index:40;transform:translate(-50%,12px);opacity:0;pointer-events:none;
+ max-width:calc(100vw - 40px);padding:10px 20px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:var(--fs-sec);font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.18);transition:opacity .2s,transform .2s}
+.fx-toast.on{opacity:1;transform:translate(-50%,0)}
+/* 結果裡的「去看 3D」提示列（手機上 3D 在上方、看不到） */
+.fx-jump{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1) var(--s2);margin:var(--s2) 0 0;padding:12px var(--s2);border-radius:14px;background:color-mix(in srgb,var(--accent) 8%,var(--bg));font-size:var(--fs-sec)}
+.fx-jump p{margin:0;flex:1 1 12em}
+@media(min-width:861px){.fx-jump .btn{display:none}}
+.fb-msg{color:var(--accent);font-weight:700}
+
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body data-view="today">
@@ -450,7 +502,7 @@ body.cardstage .herocard>*{position:relative;z-index:1}
         <div class="daynav"><button class="btn" type="button" id="mcCopy">複製卡片文字</button></div>
         <p class="demo" id="mcNote" aria-live="polite"></p>
               </div>
-      <article class="mcard" id="mcard" aria-live="polite"></article>
+      <article class="mcard" id="mcard"></article>
     </div>
   </div>
   </div>
@@ -509,7 +561,7 @@ body.cardstage .herocard>*{position:relative;z-index:1}
   <p class="kicker">先看身體</p>
   <h2>你最近比較常覺得…</h2>
   <div class="chips" role="group" aria-label="選擇身體狀態" id="stChips"></div>
-  <div class="card state" id="stOut" aria-live="polite"></div>
+  <div class="card state" id="stOut"></div>
   <svg class="cloud" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div class="why">
     <p class="kicker">為什麼這樣看</p>
@@ -546,11 +598,11 @@ body.cardstage .herocard>*{position:relative;z-index:1}
   <div id="tool-hp">
         <h2>回答三個問題，找出可以按的穴位</h2>
         <p class="lead">會先檢查需要就醫的情況，再給生活建議與穴位；建議的穴位會標在 3D 人體上。</p>
-        <h3>一、哪裡不舒服？（部位和狀態都可以複選）</h3><div class="chips" id="hpWhat"></div><p class="demo" id="hpPicked">部位和狀態都可以複選。</p>
-        <h3>二、多久了？</h3><div class="chips" id="hpDur"></div>
+        <h3>一、哪裡不舒服？（部位和狀態都可以複選）</h3><div class="chips multi" id="hpWhat" role="group" aria-label="哪裡不舒服，可以複選"></div><p class="demo" id="hpPicked">部位和狀態都可以複選。</p>
+        <h3>二、多久了？</h3><div class="chips" id="hpDur" role="group" aria-label="多久了"></div><p class="demo" id="hpDurNote" hidden></p>
         <h3>三、有沒有這些情況？（可複選）</h3><div class="flags" id="hpFlags"></div>
         <div class="daynav"><button class="btn solid" type="button" id="hpGo">看建議</button></div>
-        <div id="hpOut" aria-live="polite" class="hpout"></div>
+        <div id="hpOut" class="hpout"></div>
         <button class="btn" type="button" id="hpAI" hidden>請 Claude 整理成一段話</button>
         <ol class="trace" id="hpTrace"></ol>
         <p class="ans" id="hpAIOut" aria-live="polite"></p>
@@ -580,19 +632,20 @@ body.cardstage .herocard>*{position:relative;z-index:1}
   <p class="lead">用白話問，回答一定附上《黃帝內經》原文與篇名。找不到依據時會直說「內經沒有直接談到」。</p>
   <div class="warn">不提供診斷、藥方或劑量。問題提到症狀、疾病或用藥時，會改為建議就醫。</div>
   <form class="ask" id="askForm">
-    <input id="q" name="q" type="text" placeholder="例如：冬天要早睡嗎？" aria-label="你的問題" autocomplete="off">
-    <button class="btn solid" type="submit">問</button>
+    <input id="q" name="q" type="text" placeholder="例如：冬天要早睡嗎？" aria-label="你的問題" autocomplete="off" enterkeyhint="search">
+    <button class="btn solid" type="submit" id="askGo">問</button>
   </form>
   <div class="chips" style="margin-top:12px" id="sugg"></div>
   <p class="demo" id="modeNote">先比對 117 段附白話說明的精選原文；按「請 AI 白話整理」時，後端會從《素問》《靈樞》全部 162 篇裡找相關段落，只根據找到的原文回答，引用的原文會逐字核對。</p>
-  <div class="answer" id="answer" aria-live="polite"></div>
+  <div class="answer" id="answer"></div>
   <svg class="cloud" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div id="tool-check">
     <h2 id="check">轉傳的養生文，查查看</h2>
     <p class="lead">把群組轉傳的養生文貼上來，看《黃帝內經》原文有沒有這樣說、出處在哪一篇，也會標出常見的誇大用語。</p>
     <textarea id="claim" rows="5" placeholder="例如：黃帝內經說冬天要早睡晚起，等太陽出來再起床。" aria-label="要查核的養生說法"></textarea>
     <div class="daynav"><button class="btn solid" type="button" id="ckGo">查核</button></div>
-    <div id="ckOut" aria-live="polite" style="margin-top:18px"></div>
+    <p class="demo" id="ckNote" hidden></p>
+    <div id="ckOut" style="margin-top:18px"></div>
   </div>
 </div></section>
 
@@ -1770,6 +1823,60 @@ const Hero=(()=>{
   const go=()=>{const card=document.querySelector('.herocard');if(card)new ResizeObserver(later).observe(card);fit();setTimeout(fit,400)};
   document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go()})();
 
+/* ===== 互動反饋：全站共用的「按了有反應、結果看得到」規則 =====
+   1. 按下：所有按鈕、選項按下時縮一點、變深（CSS），手機上也看得到。
+   2. 等待：要等的按鈕顯示轉圈與「…中」，不能重複按；結果位置先出現等待說明，超過幾秒再說明原因。
+   3. 結果：結果出現時淡淡亮一下；結果在畫面外就捲過去（停在頁首下方），並把焦點移到結果標題。
+   4. 小確認（複製、回饋、開關）：按鈕文字短暫改成「已…」，或在畫面下方跳一則短訊息。
+   5. 漏填：標出還沒選的那一題、捲過去並說明要選什麼，不只在按鈕下方顯示錯誤。
+   6. 螢幕閱讀器：用一個共用的播報區念出簡短結果，不念整段內容。 */
+const FX=(()=>{
+  const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const headerBottom=()=>{const h=document.querySelector('header');return h?Math.max(0,h.getBoundingClientRect().bottom):0};
+  const live=document.createElement('div');live.className='sr-only';live.setAttribute('role','status');live.setAttribute('aria-live','polite');document.body.append(live);
+  let liveT=null;
+  function say(t){if(!t)return;live.textContent='';clearTimeout(liveT);liveT=setTimeout(()=>{live.textContent=t},80)}
+  // 結果亮一下：重複按時也會重新亮
+  function flash(el){if(!el)return;el.classList.remove('fx-flash');void el.offsetWidth;el.classList.add('fx-flash');clearTimeout(el._fxT);el._fxT=setTimeout(()=>el.classList.remove('fx-flash'),1500)}
+  function scrollBy2(dy){if(Math.abs(dy)<4)return;scrollBy({top:dy,behavior:reduce()?'auto':'smooth'})}
+  // 把結果的開頭帶到頁首下方；已經在畫面上半部就不動，避免畫面一直跳
+  function toTop(el){if(!el)return false;const r=el.getBoundingClientRect(),top=headerBottom()+12;
+    if(r.top>=top-4&&r.top<=innerHeight*.6)return false;scrollBy2(r.top-top);return true}
+  // 只要露出足夠的一截（結果高度或畫面四成，取小的），用在點選項即時更新的地方，盡量不讓選項跑出畫面
+  function peek(el){if(!el)return false;const r=el.getBoundingClientRect(),top=headerBottom()+12,need=Math.min(r.height,innerHeight*.4);
+    if(r.bottom<top){scrollBy2(r.top-top);return true}
+    const shown=innerHeight-r.top;if(shown>=need)return false;scrollBy2(Math.min(need-shown+16,r.top-top));return true}
+  function focusHead(el){if(!el)return;const h=el.querySelector('h3,h2')||el;if(!h.hasAttribute('tabindex'))h.setAttribute('tabindex','-1');try{h.focus({preventScroll:true})}catch(e){}}
+  // mode：'top'＝按了送出類按鈕，結果捲到頁首下方並移焦點；'peek'＝即時更新，只露出一截
+  function reveal(el,{mode='top',msg,focus=mode==='top',flashEl}={}){if(!el)return;
+    requestAnimationFrame(()=>{flash(flashEl||el);mode==='peek'?peek(el):mode==='top'?toTop(el):0;if(focus)focusHead(el)});
+    if(msg)say(msg)}
+  // 按鈕的等待狀態
+  function busy(btn,on,label){if(!btn)return;
+    if(on){if(!btn.dataset.fxLabel)btn.dataset.fxLabel=btn.innerHTML;btn.disabled=true;btn.setAttribute('aria-busy','true');btn.innerHTML=`<span class="fx-spin" aria-hidden="true"></span>${label||'處理中…'}`}
+    else{btn.disabled=false;btn.removeAttribute('aria-busy');if(btn.dataset.fxLabel!=null){btn.innerHTML=btn.dataset.fxLabel;delete btn.dataset.fxLabel}}}
+  // 按鈕文字短暫改成完成狀態，例如「已複製」
+  function done(btn,label,ms=1800){if(!btn)return;if(!btn.dataset.fxDone)btn.dataset.fxDone=btn.innerHTML;clearTimeout(btn._fxD);
+    btn.innerHTML=`<span class="fx-ok" aria-hidden="true"></span>${label}`;btn.classList.add('fx-done');
+    btn._fxD=setTimeout(()=>{btn.innerHTML=btn.dataset.fxDone;delete btn.dataset.fxDone;btn.classList.remove('fx-done')},ms)}
+  // 畫面下方的短訊息
+  let toastEl=null,toastT=null;
+  function toast(t,ms=2400){if(!toastEl){toastEl=document.createElement('div');toastEl.className='fx-toast';toastEl.setAttribute('aria-hidden','true');document.body.append(toastEl)}
+    toastEl.textContent=t;toastEl.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>toastEl.classList.remove('on'),ms);say(t)}
+  // 漏填：標出那一題、捲過去、說明
+  function need(group,note,msg){if(!group)return;group.classList.add('fx-need');if(note){note.classList.add('fx-need-note');note.textContent=msg}
+    const r=group.getBoundingClientRect(),top=headerBottom()+12;if(r.top<top||r.top>innerHeight*.7)scrollBy2(r.top-top-8);
+    flash(group);const f=group.querySelector('button,input,textarea');if(f)try{f.focus({preventScroll:true})}catch(e){}say(msg)}
+  function clearNeed(group,note,text){if(group)group.classList.remove('fx-need');if(note){note.classList.remove('fx-need-note');if(text!=null)note.textContent=text}}
+  // 等待區塊：轉圈＋說明＋秒數；超過 after 秒再補一句原因
+  function wait(box,text,{after=6,later=''}={}){if(!box)return()=>{};const t0=Date.now();
+    box.innerHTML=`<div class="fx-wait" role="status"><span class="fx-spin" aria-hidden="true"></span><div><p class="fx-wait-t">${text}<span class="fx-sec"></span></p><p class="fx-wait-l" hidden>${later}</p></div></div>`;
+    const sec=box.querySelector('.fx-sec'),l=box.querySelector('.fx-wait-l');
+    const iv=setInterval(()=>{const s=Math.round((Date.now()-t0)/1000);if(s>=2)sec.textContent=`（${s} 秒）`;if(later&&s>=after&&l.hidden)l.hidden=false},1000);
+    return()=>clearInterval(iv)}
+  return{say,flash,toTop,peek,reveal,busy,done,toast,need,clearNeed,wait,reduce};
+})();
+
 
 /* ===== 畫面 ===== */
 const $=id=>document.getElementById(id);
@@ -1893,14 +2000,18 @@ function renderToday(){
   }
   const s=SHICHEN[scI];$('scName').textContent=`${s[0]}時・${s[2]}`;$('scInfo').textContent=`${s[1]} 點・${s[3]}`;
   drawDial(info,scI);showSc(selSc??scI);
+  $('todayBtn').disabled=!offsetDays;$('todayBtn').title=offsetDays?'回到今天':'已經是今天';
   $('scTable').tBodies[0].innerHTML=SHICHEN.map((r,k)=>`<tr class="${k===scI?'hl':''}"><td><b>${r[0]}時</b>${k===scI?'<span class="now">此刻</span>':''}</td><td>${r[1]} 點</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('');
   verifyQuotes();
 }
-$('dial').addEventListener('click',e=>{const g=e.target.closest('.seg');if(g){selSc=+g.dataset.k;renderToday()}});
-$('dial').addEventListener('keydown',e=>{const g=e.target.closest('.seg');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();selSc=+g.dataset.k;renderToday();$('dial').querySelector(`.seg[data-k="${selSc}"]`)?.focus()}});
-$('prevDay').onclick=()=>{offsetDays--;renderToday()};
-$('nextDay').onclick=()=>{offsetDays++;renderToday()};
-$('todayBtn').onclick=()=>{offsetDays=0;selSc=null;renderToday()};
+const scShown=()=>FX.reveal($('scDetail'),{mode:'peek',focus:false,msg:$('scDetail').querySelector('h3,b')?.textContent||''});
+$('dial').addEventListener('click',e=>{const g=e.target.closest('.seg');if(g){selSc=+g.dataset.k;renderToday();scShown()}});
+$('dial').addEventListener('keydown',e=>{const g=e.target.closest('.seg');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();selSc=+g.dataset.k;renderToday();scShown();$('dial').querySelector(`.seg[data-k="${selSc}"]`)?.focus()}});
+// 換日：主卡亮一下，並念出換到哪一天
+const dayShown=()=>{FX.flash(document.querySelector('.herocard'));FX.say(`${$('dateLine').textContent.replace('台灣時間','')}，${$('dayCount').textContent.split('・')[0]}`)};
+$('prevDay').onclick=()=>{offsetDays--;renderToday();dayShown()};
+$('nextDay').onclick=()=>{offsetDays++;renderToday();dayShown()};
+$('todayBtn').onclick=()=>{offsetDays=0;selSc=null;renderToday();dayShown()};
 
 /* --- 身體狀態 → 陰陽五行 --- */
 let stSel=0,wxSel=4;
@@ -1920,7 +2031,7 @@ function renderState(){
   <div class="alert"><b>這些情況請就醫：</b>${esc(s.doctor)} 以上只是傳統養生觀點，不是診斷；不舒服持續或加重，請找醫師。</div>`;
   wxSel=s.el[0];drawWx();
 }
-$('stChips').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){stSel=+b.dataset.i;renderState()}});
+$('stChips').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){stSel=+b.dataset.i;renderState();FX.reveal($('stOut'),{mode:'peek',focus:false,msg:STATES[stSel].label})}});
 
 function drawWx(){
   const C=200,R=140,ang=[198,-90,-18,54,126];const P=ang.map(a=>polar(C,C,R,a));
@@ -1943,7 +2054,7 @@ function drawWx(){
   $('wxTable').tBodies[0].innerHTML=WX.map((r,i)=>`<tr class="${i===wxSel?'hl':''}"><td><span class="dot" style="background:var(${r.v})"></span><b>${r.k}</b></td><td>${r.zang}</td><td>${r.fu}</td><td>${r.season}</td><td>${r.dir}</td><td>${r.taste}</td><td>${r.color}</td><td>${r.emo}</td><td>${r.sense}</td><td>${r.body}</td><td>${r.clim}</td></tr>`).join('');
   verifyQuotes();
 }
-$('wx').addEventListener('click',e=>{const g=e.target.closest('.node');if(g){wxSel=+g.dataset.i;drawWx()}});
+$('wx').addEventListener('click',e=>{const g=e.target.closest('.node');if(g){wxSel=+g.dataset.i;drawWx();FX.reveal($('wxDetail'),{mode:'peek',focus:false,msg:$('wxDetail').querySelector('h3')?.textContent||''})}});
 $('wx').addEventListener('keydown',e=>{const g=e.target.closest('.node');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();wxSel=+g.dataset.i;drawWx();$('wx').querySelector(`.node[data-i="${wxSel}"]`)?.focus()}});
 
 /* --- 哪裡不舒服 → 穴位 --- */
@@ -1980,7 +2091,7 @@ function drawMer(){
   $('mFilter').innerHTML=FILTERS.map((f,i)=>`<button class="chip" data-f="${i}" aria-pressed="${i===mF}">${f[0]}</button>`).join('');
   $('mTable').tBodies[0].innerHTML=MER.filter(FILTERS[mF][1]).map(m=>`<tr class="${m[4]===nowSc?'hl':''}"><td><b>${m[0]}</b>${m[4]===nowSc?'<span class="now">此刻當令</span>':''}</td><td>${m[1]}</td><td>${m[2]}</td><td>${m[3]}</td><td>${m[4]}時（${SHICHEN.find(s=>s[0]===m[4])[1]} 點）</td></tr>`).join('');
 }
-$('mFilter').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){mF=+b.dataset.f;drawMer()}});
+$('mFilter').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){mF=+b.dataset.f;drawMer();FX.flash($('mTable'));FX.say(`${FILTERS[mF][0]}：${$('mTable').tBodies[0].rows.length} 條經脈`)}});
 
 /* --- 雲帶 --- */
 function drawClouds(){document.querySelectorAll('svg.cloud').forEach((el,k)=>{let s2=k*131+7;const r=()=>(s2=(s2*9301+49297)%233280)/233280;let h='';
@@ -2154,11 +2265,16 @@ function goTerm(ms,i){
   let off=dayNum(t1.y,t1.m,t1.d)-dayNum(t0.y,t0.m,t0.d);
   const at=termAt(now+off*864e5);if(at&&at.cur.idx!==i)off+=1;
   offsetDays=off;selSc=null;renderToday();
-  scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  // 換節氣：整頁換主題後捲回頁頂，主卡亮一下並念出換到哪個節氣
+  const far=scrollY>40;scrollTo({top:0,behavior:FX.reduce()?'auto':'smooth'});
+  setTimeout(()=>{FX.flash(document.querySelector('.herocard'));FX.toast(`已換成${NAMES[i]}的樣子`)},far&&!FX.reduce()?450:0);
 }
 $('terms').addEventListener('click',e=>{const b=e.target.closest('.tm');if(b)goTerm(+b.dataset.ms,+b.dataset.i)});
 const tlStep=d=>$('terms').scrollBy({left:d*$('terms').clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 $('tlPrev').onclick=()=>tlStep(-1);$('tlNext').onclick=()=>tlStep(1);
+// 時間軸捲到頭或尾時，往前／往後的箭頭變淡、不能按
+const tlEdge=()=>{const t=$('terms');$('tlPrev').disabled=t.scrollLeft<=4;$('tlNext').disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4};
+$('terms').addEventListener('scroll',()=>{cancelAnimationFrame(tlEdge.r);tlEdge.r=requestAnimationFrame(tlEdge)},{passive:true});addEventListener('resize',tlEdge);setTimeout(tlEdge,1200);
 $('terms').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const bs=[...$('terms').querySelectorAll('.tm')];const k=bs.indexOf(document.activeElement);if(k<0)return;e.preventDefault();const n=bs[Math.max(0,Math.min(bs.length-1,k+(e.key==='ArrowRight'?1:-1)))];n.focus();n.scrollIntoView({block:'nearest',inline:'nearest'})}});
 new MutationObserver(()=>{const c=$('terms').querySelector('[aria-current=true]');if(c&&!$('terms').dataset.done){$('terms').dataset.done=1;$('terms').scrollLeft=c.offsetLeft-$('terms').clientWidth/2+c.clientWidth/2}}).observe($('terms'),{attributes:true,subtree:true,attributeFilter:['aria-current']});
 addEventListener('scroll',()=>document.body.classList.toggle('scrolled',scrollY>40),{passive:true});
@@ -2209,10 +2325,10 @@ function renderCard(){
    <p class="quote" style="font-size:17px" data-qid="${q.id}">${esc(q.t)}</p><p class="cite" style="margin:0">《${esc(q.c)}》${a.greeting?'・Claude 依工具資料整理':''}・傳統養生觀點</p>`;
   verifyQuotes();
 }
-$('wxChips').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b)return;mcWeather=b.dataset.w;mcAI=null;$('wxChips').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));renderCard()});
+$('wxChips').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b)return;mcWeather=b.dataset.w;mcAI=null;$('wxChips').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));renderCard();FX.reveal($('mcard'),{mode:'peek',focus:false,msg:`卡片已改成「${mcWeather}」`})});
 $('mcCopy').addEventListener('click',async()=>{const d=cardData();if(!d)return;const a=mcAI||{};const q=a.quote||d.quote;
   const txt=`【黃帝內經說人話・早安節氣卡】${d.date}\n${a.greeting||d.greet}\n今日一動：${a.action||d.action}\n天氣：${a.weather_tip||d.weather}\n當令：${d.foods.join('、')}。${a.food_tip||d.food}\n此刻：${d.sc}\n「${q.t}」《${q.c}》\n（傳統養生觀點，僅供參考）`;
-  try{await navigator.clipboard.writeText(txt);$('mcNote').textContent='已複製，可以貼到 LINE 或筆記。'}catch(e){$('mcNote').textContent='這個瀏覽器不允許複製，請手動選取卡片文字。'}});
+  try{await navigator.clipboard.writeText(txt);FX.done($('mcCopy'),'已複製');$('mcNote').textContent='已複製，可以貼到 LINE 或筆記。';FX.say('已複製卡片文字')}catch(e){$('mcNote').textContent='這個瀏覽器不允許複製，請手動選取卡片文字。';FX.flash($('mcNote'))}});
 /* --- 分頁與 3D 人體的位置 ---
    「不舒服找穴位」分頁：小幫手問答與經絡 3D 人體在同一頁，共用同一個 3D；「辦公室按摩」是獨立分頁 */
 let toolsReady=false;
@@ -2230,8 +2346,8 @@ $('hpWhat').innerHTML=`<p class="grp">身體部位</p>${AREAS.map(a=>`<button cl
 $('hpDur').innerHTML=DURS.map((d,i)=>`<button class="chip" type="button" data-d="${i}" aria-pressed="false">${d}</button>`).join('');
 $('hpFlags').innerHTML=FLAGS.map(([id,t])=>`<label class="chk"><input type="checkbox" id="${id}"> ${t}</label>`).join('');
 $('hpWhat').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k;hpSel.has(k)?hpSel.delete(k):hpSel.add(k);b.setAttribute('aria-pressed',hpSel.has(k));
-  const n=$('hpPicked');if(n)n.textContent=hpSel.size?`已選 ${hpSel.size} 項：${[...hpSel].map(x=>{const[kd,id]=x.split(':');return(kd==='a'?AREAS.find(a=>a.id===id):STATES.find(s=>s.id===id)).label}).join('、')}`:'部位和狀態都可以複選。'});
-$('hpDur').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;hpDur=+b.dataset.d;$('hpDur').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  FX.clearNeed($('hpWhat'),$('hpPicked'));const n=$('hpPicked');if(n)n.textContent=hpSel.size?`已選 ${hpSel.size} 項：${[...hpSel].map(x=>{const[kd,id]=x.split(':');return(kd==='a'?AREAS.find(a=>a.id===id):STATES.find(s=>s.id===id)).label}).join('、')}`:'部位和狀態都可以複選。'});
+$('hpDur').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;hpDur=+b.dataset.d;$('hpDur').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));FX.clearNeed($('hpDur'),$('hpDurNote'));$('hpDurNote').hidden=true});
 let hpLast=null;
 function hpEvaluate(){
   const flags=FLAGS.filter(([id])=>$(id).checked);
@@ -2248,29 +2364,39 @@ function hpEvaluate(){
   return{level,items,label:items.map(i=>i.label).join('、'),why:items.map(i=>i.label+'：'+i.why).join(' '),tips:[...new Set(states.flatMap(x=>x.tips))],doctor:states.map(x=>x.doctor).filter(Boolean).join(' '),pts:level==='doctor'?[]:pts,ptWhy:why,preg,flags:flags.map(f=>f[1]),dur:DURS[hpDur]};
 }
 function hpRender(){
-  if(!hpSel.size||hpDur==null){$('hpOut').innerHTML='<p class="alert">請先至少選一個部位或狀態，再選「多久了」。</p>';hp3dShow([]);return}
+  // 漏填：標出還沒選的那一題並捲過去，不只在按鈕下方說
+  if(!hpSel.size){$('hpOut').innerHTML='';FX.need($('hpWhat'),$('hpPicked'),'還沒選哪裡不舒服：先點一個部位或狀態。');return}
+  if(hpDur==null){$('hpOut').innerHTML='';$('hpDurNote').hidden=false;FX.need($('hpDur'),$('hpDurNote'),'還沒選多久了：點一個最接近的。');return}
   const r=hpEvaluate();hpLast=r;let h='';
-  if(r.level==='urgent'){h=`<div class="alert big"><h3>請立即就醫或撥 119</h3><p>你勾選的「${esc(r.flags.join('、'))}」可能是需要馬上處理的情況，不適合自己按摩或等待。</p></div>`;$('hpOut').innerHTML=h;$('hpAI').hidden=true;hp3dShow([]);return}
+  if(r.level==='urgent'){h=`<div class="alert big"><h3>請立即就醫或撥 119</h3><p>你勾選的「${esc(r.flags.join('、'))}」可能是需要馬上處理的情況，不適合自己按摩或等待。</p></div>`;$('hpOut').innerHTML=h;$('hpAI').hidden=true;hp3dShow([]);FX.reveal($('hpOut'),{msg:'請立即就醫或撥 119'});return}
   if(r.level==='doctor')h+=`<div class="alert big"><h3>建議先看醫師</h3><p>你勾選了「${esc(r.flags.join('、'))}」。這種情況需要醫師看過，先不要自己按壓穴位；就醫前多休息、別勉強活動。</p></div>`;
   if(r.level==='watch')h+=`<div class="alert"><b>已經${esc(r.dur)}，建議找醫師看看。</b>等待看診時，可以先試試下面的方法，不舒服加重就停。</div>`;
   h+=`<h3 style="margin-top:18px">${esc(r.label)}</h3>`;
   if(r.tips.length)h+=`<div class="row"><b>生活上</b><ul>${r.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`;
   h+=`<details class="more"><summary>為什麼會這樣（中醫觀點）</summary><div>${r.items.map(i=>`<p><b>${esc(i.label)}</b>　${esc(i.why)}</p>`).join('')}</div></details>`;
+  // 手機上 3D 人體在上方看不到：在結果裡說一聲並給一個按鈕帶過去
+  if(r.pts.length)h+=`<div class="fx-jump"><p>建議的 ${r.pts.length} 個穴位已用圓點標在 3D 人體上，點下面任一個穴位的「在 3D 人體上找」看示範。</p><button class="btn" type="button" data-b3see>看 3D 人體</button></div>`;
   if(r.pts.length)h+=`<div class="points">${r.pts.map(n=>{const p=PT[n];return`<article class="card point"><h3>${n}</h3><div class="code">${p.code}・${esc(p.m)}</div><p class="demo">對應：${esc((r.ptWhy.get(n)||[]).join('、'))}</p><p><b>位置</b>　${esc(p.loc)}</p><p><b>按法</b>　${esc(p.how)}每次 1 到 3 分鐘，微痠不痛。</p><p><b>注意</b>　${esc(p.note)}</p><button class="btn" type="button" data-find3="${n}">在 3D 人體上找</button></article>`}).join('')}</div>`;
   else if(r.level!=='doctor')h+=`<p class="demo">這個狀態以生活調整為主，不特別推薦穴位。</p>`;
   if(r.preg)h+='<p class="alert">懷孕期間已排除合谷、三陰交、肩井、中脘；任何按摩前請先問產科醫師。</p>';
   if(r.doctor)h+=`<p class="alert"><b>這些情況請就醫：</b>${esc(r.doctor)}</p>`;
   $('hpOut').innerHTML=h;$('hpAI').hidden=!sampleFn;$('hpAIOut').textContent='';$('hpTrace').replaceChildren();
   hp3dShow(r.pts);
+  FX.reveal($('hpOut'),{msg:r.pts.length?`建議 ${r.pts.length} 個穴位：${r.pts.join('、')}`:r.level==='doctor'?'建議先看醫師':'已整理好生活建議'});FX.flash($('hpPtsBox'));
 }
 // 把建議穴位標到同一頁的 3D 人體上
 function hp3dShow(pts){const ok=!!(pts&&pts.length);$('hpPtsBox').hidden=!ok;$('hpPts').innerHTML=ok?pts.map(n=>`<button class="chip" type="button" data-find3="${n}">${n}</button>`).join(''):'';
   if(typeof Body3D==='undefined'||!Body3D.ready)return;Body3D.emphasize(ok?pts:null,'meridian');Body3D.overview()}
-document.getElementById('v-meridian').addEventListener('click',e=>{const b=e.target.closest('[data-find3]');if(!b||typeof Body3D==='undefined'||!Body3D.ready)return;Body3D.select(b.dataset.find3);
-  $('meridianBody').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+// 點穴位：3D 人體帶過去並亮一下；按鈕本身也短暫顯示「示範中」
+document.getElementById('v-meridian').addEventListener('click',e=>{
+  if(e.target.closest('[data-b3see]')){FX.toTop($('meridianBody'));FX.flash($('meridianBody'));return}
+  const b=e.target.closest('[data-find3]');if(!b||typeof Body3D==='undefined'||!Body3D.ready)return;Body3D.select(b.dataset.find3);
+  $('meridianBody').querySelectorAll('[data-find3]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.find3===b.dataset.find3));
+  if(b.classList.contains('btn'))FX.done(b,`3D 示範中`,1600);
+  const moved=FX.toTop($('meridianBody'));setTimeout(()=>FX.flash($('meridianBody')),moved&&!FX.reduce()?350:0);FX.say(`3D 人體正在示範${b.dataset.find3}怎麼找`)});
 $('hpGo').addEventListener('click',hpRender);
 $('hpAI').addEventListener('click',async()=>{
-  if(!sampleFn||!hpLast)return;const b=$('hpAI');b.disabled=true;$('hpAIOut').textContent='整理中…';
+  if(!sampleFn||!hpLast)return;const b=$('hpAI');FX.busy(b,true,'整理中…');const stop=FX.wait($('hpAIOut'),'Claude 正在整理');FX.peek($('hpAIOut'));
   const r=hpLast;
   const tools=[{name:'get_triage_result',description:'取得紅旗症狀分流結果（程式規則判定，不可更改）。',inputSchema:{type:'object',properties:{}},execute:()=>({level:r.level,flags:r.flags,duration:r.dur})},
    {name:'get_advice',description:'取得這個不舒服的中醫觀點常見原因與生活建議。',inputSchema:{type:'object',properties:{}},execute:()=>({topics:r.items,tips:r.tips,see_doctor_if:r.doctor})},
@@ -2278,8 +2404,8 @@ $('hpAI').addEventListener('click',async()=>{
   const prompt=`你是「黃帝內經說人話」的不舒服小幫手。請依序呼叫 get_triage_result、get_advice、get_acupoints，只根據工具回傳的內容，用繁體中文、溫和白話寫 120 字以內的建議給使用者。
 規則：不診斷、不說病名、不提藥物或劑量；level 若是 watch 或 doctor，第一句就建議看醫師；說明是傳統養生觀點。只輸出這段文字。`;
   try{const t=await runAgent(prompt,tools,$('hpTrace'));const s=String(t||'').trim().slice(0,400);
-    $('hpAIOut').textContent=(!s||/藥|劑量|處方/.test(s))?'這次的整理沒通過安全檢查，請參考上面的建議。':s;
-  }catch(err){$('hpAIOut').textContent=err&&err.code==='rate_limited'?'目前使用次數太多，請稍後再試。':'這次沒有成功，請參考上面的建議。'}finally{b.disabled=false}});
+    stop();$('hpAIOut').textContent=(!s||/藥|劑量|處方/.test(s))?'這次的整理沒通過安全檢查，請參考上面的建議。':s;FX.reveal($('hpAIOut'),{mode:'peek',focus:false,msg:'整理好了'});
+  }catch(err){stop();$('hpAIOut').textContent=err&&err.code==='rate_limited'?'目前使用次數太多，請稍後再試。':'這次沒有成功，請參考上面的建議。';FX.flash($('hpAIOut'))}finally{FX.busy(b,false)}});
 
 /* --- 辦公室按摩教練 --- */
 const ROUTINES={
@@ -2319,7 +2445,8 @@ au.addEventListener('playing',()=>{if(!auOK){auOK=true;vnote('語音檢測：錄
 au.addEventListener('error',()=>{const k=(au.src.match(/voice\/(\w+)\.mp3/)||[])[1];vnote('語音檢測：錄音檔載入失敗，改用瀏覽器語音。');auQ=[];if(k)speak(voiceText(k))});
 function say(keys){if(!$('rtVoice').checked)return;try{au.pause()}catch(e){}if(canSpeak&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel();auQ=[].concat(keys);playQ()}
 function hush(){auQ=[];try{au.pause()}catch(e){}speak('')}
-$('rtVoiceTest').addEventListener('click',()=>say('test'));
+$('rtVoiceTest').addEventListener('click',()=>{const b=$('rtVoiceTest');if(!$('rtVoice').checked){$('rtVoice').checked=true;FX.toast('已打開語音引導')}
+  FX.busy(b,true,'播放中…');b.disabled=false;const end=()=>{FX.busy(b,false);au.removeEventListener('ended',end);au.removeEventListener('error',end)};au.addEventListener('ended',end);au.addEventListener('error',end);setTimeout(end,6000);say('test')});
 vnote('語音檢測：還沒播放。可以先按「試聽語音」。');
 const sides=s=>/左右各|換邊/.test(s[1]);
 // 讓 3D 人體跟著目前這一步：有穴位就拉近並示範按壓，沒有就看全身
@@ -2347,15 +2474,16 @@ $('rtGo').addEventListener('click',()=>{try{actx=actx||new (window.AudioContext|
     if(s&&s[3]&&sides(s)&&rtLeft===Math.floor(s[2]/2)){say('swap');rt3d()}
     else if(rtLeft===5&&s&&s[2]>=20)say('five');
     if(rtLeft<=0)rtNext();else rtDraw()},1000);
-  rtDraw();rt3d();if(fresh)rtSay()});
-$('rtSkip').addEventListener('click',()=>{if(rtI>=0)rtNext()});
+  rtDraw();rt3d();if(fresh)rtSay();
+  if(fresh){const c=document.querySelector('#tool-coach .coach'),r=c.getBoundingClientRect();if(r.top<0||r.bottom>innerHeight)FX.toTop(c)}});
+$('rtSkip').addEventListener('click',()=>{if(rtI>=0){rtNext();FX.flash($('rtStep'));FX.say(rtI>=0?`第 ${rtI+1} 步：${rtSteps[rtI][0]}`:'完成了')}});
 if(typeof Body3D!=='undefined')Body3D.onPress=ph=>{const el=$('rtPress');if(!ph||!rtTimer){el.className='rtpress';return}el.textContent=ph==='按住'?'按住，微痠不痛':'放鬆';el.className='rtpress on'+(ph==='按住'?' hold':'')};
-$('rtReset').addEventListener('click',rtBuild);
-$('rtChips').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;rtSel=b.dataset.r;$('rtChips').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));rtBuild()});
-$('rtPreg').addEventListener('change',rtBuild);
+$('rtReset').addEventListener('click',()=>{rtBuild();FX.flash($('rtStep'));FX.toast('已回到第一步')});
+$('rtChips').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;rtSel=b.dataset.r;$('rtChips').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));rtBuild();FX.reveal(document.querySelector('#tool-coach .coach'),{mode:'peek',focus:false,msg:`已換成${ROUTINES[rtSel].label}，共 ${rtSteps.length} 步`})});
+$('rtPreg').addEventListener('change',e=>{rtBuild();FX.flash(document.querySelector('#tool-coach .coach'));FX.toast(e.target.checked?`已跳過孕期避免的穴位，共 ${rtSteps.length} 步`:`已恢復完整步驟，共 ${rtSteps.length} 步`)});
 let remindT=null;
 function setRemind(on){clearTimeout(remindT);remindT=null;if(on)remindT=setTimeout(()=>{$('remindBar').hidden=false;beep();setRemind($('rtRemind').checked)},60*60e3);try{localStorage.setItem('remind',on?'1':'')}catch(e){}}
-$('rtRemind').addEventListener('change',e=>setRemind(e.target.checked));
+$('rtRemind').addEventListener('change',e=>{setRemind(e.target.checked);FX.toast(e.target.checked?'已開啟：每 60 分鐘提醒一次':'已關閉提醒')});
 $('remindGo').addEventListener('click',()=>{$('remindBar').hidden=true;location.hash='#coach';rtBuild()});
 $('remindX').addEventListener('click',()=>{$('remindBar').hidden=true});
 try{if(localStorage.getItem('remind')){$('rtRemind').checked=true;setRemind(true)}}catch(e){}
@@ -2363,14 +2491,16 @@ rtBuild();
 
 /* --- 養生說法查核 --- */
 const HYPE=['治好','根治','治癒','包治','百病','神奇','秘方','偏方','不用吃藥','停藥','不用看醫生','醫生不會告訴你','排毒','抗癌','保證','一定要','立刻見效'];
+$('claim').addEventListener('input',()=>{FX.clearNeed($('claim'),$('ckNote'));$('ckNote').hidden=true});
 $('ckGo').addEventListener('click',async()=>{
-  const txt=$('claim').value.trim();const out=$('ckOut');if(!txt){out.innerHTML='<p class="alert">請先貼上一段養生說法。</p>';return}
+  const txt=$('claim').value.trim();const out=$('ckOut');if(!txt){out.innerHTML='';$('ckNote').hidden=false;FX.need($('claim'),$('ckNote'),'先把要查的養生文貼進上面的框。');return}
   const hype=HYPE.filter(w=>txt.includes(w));const hits=retrieve(txt,3);let h='';
   if(hype.length)h+=`<div class="alert"><b>要小心的用語：</b>${hype.map(esc).join('、')}。這類字眼常見於誇大宣傳；涉及停藥或疾病，請一定先問醫師或藥師。</div>`;
   h+=hits.length?`<h3 style="margin-top:16px">可能相關的內經原文</h3>${hits.map(passageCard).join('')}`:'<div class="ans"><h3>內經原文中沒有找到直接相關的段落</h3><p>附白話說明的 117 段精選原文裡沒有找到；可以到「內經問答」請 AI 從《素問》《靈樞》全文找找看。</p></div>';
   h+=sampleFn&&hits.length?'<div id="ckAIOut" aria-live="polite"><p class="demo">請 Claude 比對中…</p></div>':'';
   h+='<p class="demo">這裡只比對《黃帝內經》原文有沒有這樣說，不判斷療效。</p>';
   out.innerHTML=h;verifyQuotes();
+  FX.reveal(out,{msg:(hype.length?`有 ${hype.length} 個要小心的用語，`:'')+(hits.length?`找到 ${hits.length} 段可能相關的原文`:'沒有找到直接相關的原文')});
   if(!sampleFn||!hits.length)return;
   const ctx=hits.map(p=>`[${p.id}]《${p.c}》：${p.t}（白話：${p.p}）`).join('\n');
   const prompt=`你是「黃帝內經說人話」的養生說法查核員。比對使用者貼上的說法，與下面編號的《黃帝內經》原文。
@@ -2404,28 +2534,39 @@ const SRC={'素問・上古天真論':'su_wen/shang-gu-tian-zhen-lun/','素問�
 const srcLink=c=>SRC[c]?`<a class="ctx" href="${H+SRC[c]}" target="_blank" rel="noopener">看《${esc(c)}》全篇（簡體）</a>`:'';
 const passageCard=p=>`<div class="ans"><p class="quote" data-qid="${p.id}">${esc(p.t)}</p><p class="cite" style="margin-bottom:4px">《${esc(p.c)}》・${srcLink(p.c)}</p><p class="plain"><span class="tag">白話</span>${esc(p.p)}</p></div>`;
 function fbRow(key){let v=null;try{v=localStorage.getItem('fb:'+key)}catch(e){}
-  return`<div class="fb" data-key="${esc(key)}">這個回答有幫助嗎？<button type="button" data-v="up" aria-pressed="${v==='up'}" aria-label="有幫助">讚</button><button type="button" data-v="down" aria-pressed="${v==='down'}" aria-label="沒幫助">倒讚</button></div>`}
+  return`<div class="fb" data-key="${esc(key)}"><span class="fb-q">${v?'<span class="fb-msg">謝謝，已記下你的回饋。</span>':'這個回答有幫助嗎？'}</span><button type="button" data-v="up" aria-pressed="${v==='up'}" aria-label="有幫助">讚</button><button type="button" data-v="down" aria-pressed="${v==='down'}" aria-label="沒幫助">倒讚</button></div>`}
 $('answer').addEventListener('click',e=>{
-  const b=e.target.closest('.fb button');if(b){const box=b.parentElement;try{localStorage.setItem('fb:'+box.dataset.key,b.dataset.v)}catch(err){}box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));return}
+  const b=e.target.closest('.fb button');if(b){const box=b.parentElement;try{localStorage.setItem('fb:'+box.dataset.key,b.dataset.v)}catch(err){}box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));box.querySelector('.fb-q').innerHTML='<span class="fb-msg">謝謝，已記下你的回饋。</span>';FX.say('謝謝，已記下你的回饋');return}
   if(e.target.closest('#aiBtn'))aiExplain();
 });
 let lastQ='',lastHits=[];
 // 問答後端網址：在 docs/config.js 的 window.NEIJING_API（或 a_head.html 的 <meta name="neijing-api">）填後端網址才會啟用；留空就不呼叫任何後端
 const API=String(window.NEIJING_API||(document.querySelector('meta[name="neijing-api"]')||{}).content||'').replace(/\/$/,'');
 const aiOn=()=>!!(API||sample);
+// 後端在免費方案閒置會休眠：進到問答頁或點輸入框時先輕敲一下叫醒，按「請 AI 整理」時通常就醒了
+let warmAt=0,warming=null;
+function warm(){if(!API||Date.now()-warmAt<8*60e3||warming)return;
+  warming=fetch(API+'/api/health',{cache:'no-store'}).then(r=>{if(r.ok)warmAt=Date.now()}).catch(()=>{}).finally(()=>{warming=null})}
+$('q').addEventListener('focus',warm);
 function ask(){
-  const q=$('q').value.trim();if(!q)return;lastQ=q;const out=$('answer');
+  const q=$('q').value.trim();if(!q){FX.need($('askForm'),null,'先輸入想問的問題，或點下面的建議問題。');FX.toast('先輸入想問的問題');return}
+  FX.clearNeed($('askForm'));lastQ=q;const out=$('answer');const shown=msg=>FX.reveal(out,{msg});
   const s=safetyCheck(q);
-  if(s==='crisis'){out.innerHTML=`<div class="ans"><h3>你現在的感受很重要</h3><p>如果你有傷害自己的念頭，請馬上撥衛福部安心專線 <b>1925</b>（24 小時），或撥 <b>119</b>。也可以找身邊信任的人陪你。</p></div>`;return}
-  if(s==='medical'){out.innerHTML=`<div class="ans"><h3>這個問題建議直接問醫師</h3><p>你的問題提到症狀、疾病、用藥或特殊族群。這類情況需要醫師看過才能判斷，本站不提供診斷、藥方或劑量。請諮詢醫師或合格中醫師；緊急狀況請撥 119。</p></div>`;return}
+  if(s==='crisis'){out.innerHTML=`<div class="ans"><h3>你現在的感受很重要</h3><p>如果你有傷害自己的念頭，請馬上撥衛福部安心專線 <b>1925</b>（24 小時），或撥 <b>119</b>。也可以找身邊信任的人陪你。</p></div>`;shown('如果你有傷害自己的念頭，請撥 1925 或 119');return}
+  if(s==='medical'){out.innerHTML=`<div class="ans"><h3>這個問題建議直接問醫師</h3><p>你的問題提到症狀、疾病、用藥或特殊族群。這類情況需要醫師看過才能判斷，本站不提供診斷、藥方或劑量。請諮詢醫師或合格中醫師；緊急狀況請撥 119。</p></div>`;shown('這個問題建議直接問醫師');return}
   const hits=retrieve(q);lastHits=hits;
   const aiBlock=label=>aiOn()?`<button class="btn solid" type="button" id="aiBtn">${label}</button><p class="demo">${API?'AI':'Claude'} 只會根據${API?'從《素問》《靈樞》全文找到的':'上面幾段'}原文回答，結果僅供參考。</p><div id="aiOut" aria-live="polite"></div>`:'';
-  if(!hits.length){out.innerHTML=`<div class="ans"><h3>精選原文裡沒有直接談到</h3><p>附白話說明的 117 段精選原文裡找不到相關段落。${API?'可以請 AI 從《素問》《靈樞》全文找找看，或':'可以'}換個說法再問，也可以試試上面的建議問題。</p></div>${API?aiBlock('請 AI 從全文找'):''}${fbRow(q)}`;return}
+  if(!hits.length){out.innerHTML=`<div class="ans"><h3>精選原文裡沒有直接談到</h3><p>附白話說明的 117 段精選原文裡找不到相關段落。${API?'可以請 AI 從《素問》《靈樞》全文找找看，或':'可以'}換個說法再問，也可以試試上面的建議問題。</p></div>${API?aiBlock('請 AI 從全文找'):''}${fbRow(q)}`;shown('精選原文裡沒有直接談到');return}
   out.innerHTML=`<h3>找到 ${hits.length} 段相關原文</h3>${hits.map(passageCard).join('')}${aiBlock(API?'請 AI 白話整理':'請 Claude 白話整理')}${fbRow(q)}`;
-  verifyQuotes();
+  verifyQuotes();shown(`找到 ${hits.length} 段相關原文`);
 }
 async function aiExplain(){
-  const box=$('aiOut'),btn=$('aiBtn');if(!box||!aiOn())return;btn.disabled=true;box.innerHTML='<p class="demo">整理中…</p>';
+  const box=$('aiOut'),btn=$('aiBtn');if(!box||!aiOn())return;
+  // 等待：按鈕轉圈、結果位置先出現說明與秒數；主機還沒醒時，幾秒後補一句為什麼要等
+  const cold=API&&Date.now()-warmAt>8*60e3;
+  FX.busy(btn,true,'整理中…');
+  const stop=FX.wait(box,API?'AI 正在從《素問》《靈樞》找原文並整理':'Claude 正在整理',{after:cold?3:15,later:cold?'AI 主機閒置一陣子會休眠，叫醒大約要一分鐘，之後就快了。請先不要關掉頁面。':'還在整理，請再等一下。'});
+  FX.peek(box);
   const ctx=lastHits.map(p=>`[${p.id}]《${p.c}》：${p.t}（白話：${p.p}）`).join('\n');
   const prompt=`你是「黃帝內經說人話」的解說員。只能根據下面編號的《黃帝內經》原文回答使用者的問題，用繁體中文、台灣用語、白話、120 字以內。
 規則：不做診斷、不開處方、不提藥名或劑量、不宣稱療效；內容一律說成「傳統觀點」。原文與問題無關時，answer 寫「內經沒有直接談到這個問題」，cite 留空陣列。
@@ -2436,9 +2577,12 @@ ${ctx}
   try{
     let ans,cites,quotes=[];
     if(API){ // 後端：安全分流、檢索、生成與引文逐字比對都在伺服器做，金鑰只在伺服器
-      const res=await fetch(API+'/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:lastQ})});
+      const ac=new AbortController(),to=setTimeout(()=>ac.abort(),100e3);
+      let res;try{res=await fetch(API+'/api/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:lastQ}),signal:ac.signal})}
+      catch(e){throw{code:e&&e.name==='AbortError'?'timeout':'network'}}finally{clearTimeout(to)}
+      warmAt=Date.now();
       if(res.status===429)throw{code:'rate_limited'};
-      const r=await res.json();if(r.status!=='ok'){box.innerHTML=`<div class="ans">${esc(r.message||r.answer||'內經沒有直接談到這個問題。')}</div>`;return}
+      const r=await res.json();if(r.status!=='ok'){stop();box.innerHTML=`<div class="ans">${esc(r.message||r.answer||'內經沒有直接談到這個問題。')}</div>`;FX.reveal(box,{mode:'peek',focus:false,msg:r.message||'內經沒有直接談到這個問題'});return}
       ans=String(r.answer||'').slice(0,400);cites=[];
       // 引文要能在本站資料逐字找到：先比對 117 段精選，找不到再比對全文（必要時才下載全文）
       const inCur=x=>PASSAGES.some(p=>p.t.includes(x.text)&&p.c===x.chapter);
@@ -2451,27 +2595,31 @@ ${ctx}
       ans=String(r&&r.answer||'').slice(0,400);
       cites=(Array.isArray(r&&r.cite)?r.cite:[]).filter(id=>lastHits.some(p=>p.id===id));
     }
-    if(!ans||/藥|劑量|處方/.test(ans)){box.innerHTML='<div class="ans">這題的整理結果未通過安全檢查，請直接參考上方原文。</div>';return}
+    stop();
+    if(!ans||/藥|劑量|處方/.test(ans)){box.innerHTML='<div class="ans">這題的整理結果未通過安全檢查，請直接參考上方原文。</div>';FX.flash(box);return}
     const el=document.createElement('div');el.className='ans ai';
     const h=document.createElement('h3');h.textContent=API?'AI 的白話整理':'Claude 的白話整理';const p=document.createElement('p');p.textContent=ans;
     el.append(h,p);
     if(cites.length||quotes.length){const c=document.createElement('p');c.className='cite';c.textContent='依據：'+(quotes.length?quotes.map(x=>`「${x.text}」《${x.chapter}》`):cites.map(id=>{const x=PASSAGES.find(q=>q.id===id);return`「${x.t}」《${x.c}》`})).join('、');el.append(c)}
     const t=document.createElement('p');t.className='demo';t.innerHTML='<span class="tag">傳統觀點</span>AI 整理，僅供參考，不能取代醫師建議。';el.append(t);
     box.replaceChildren(el);
+    FX.reveal(box,{msg:(API?'AI':'Claude')+' 的白話整理好了'});btn.innerHTML='';btn.dataset.fxLabel='重新整理一次';
   }catch(err){
-    box.innerHTML=`<div class="ans">${err&&err.code==='rate_limited'?'目前使用次數太多，請稍後再試。':err&&err.code==='not_granted'?'沒有取得使用 AI 的同意，仍可參考上方原文。':'這次整理沒有成功，請稍後再試。'}</div>`;
-  }finally{btn.disabled=false}
+    stop();
+    const m=err&&err.code==='rate_limited'?'目前使用次數太多，請稍後再試。':err&&err.code==='not_granted'?'沒有取得使用 AI 的同意，仍可參考上方原文。':err&&err.code==='timeout'?'等了一分半還沒有回應，AI 主機可能還在醒來。可以再按一次上面的按鈕試試。':err&&err.code==='network'?'連不上 AI 主機，請確認網路後再按一次上面的按鈕。':'這次整理沒有成功，請再按一次上面的按鈕試試。';
+    box.innerHTML=`<div class="alert">${m}</div>`;FX.reveal(box,{mode:'peek',focus:false,msg:m});
+  }finally{FX.busy(btn,false)}
 }
 $('askForm').addEventListener('submit',e=>{e.preventDefault();ask()});
 
 /* 路由 */
 const VIEWS=['today','meridian','coach','ask','wuxing','about'];
 let curView='today';
-function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'today';curView=v;document.body.dataset.view=v;if(typeof Scene!=='undefined')Scene.setView(v);if(typeof Body3D!=='undefined')Body3D.show(helper3D());if(v!=='coach'&&typeof leaveCoach==='function')leaveCoach();
+function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'today';curView=v;if(v==='ask')warm();document.body.dataset.view=v;if(typeof Scene!=='undefined')Scene.setView(v);if(typeof Body3D!=='undefined')Body3D.show(helper3D());if(v!=='coach'&&typeof leaveCoach==='function')leaveCoach();
   VIEWS.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
   document.querySelectorAll('nav a').forEach(a=>{if(a.getAttribute('href')==='#'+v){a.setAttribute('aria-current','page');const n=a.parentElement;if(n&&n.scrollWidth>n.clientWidth)n.scrollTo({left:Math.max(0,a.offsetLeft-n.offsetLeft-(n.clientWidth-a.offsetWidth)/2),behavior:'smooth'})}else a.removeAttribute('aria-current')});
 }
-addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+addEventListener('hashchange',()=>{route();scrollTo(0,0);FX.say(`已切換到「${$('v-'+curView).getAttribute('aria-label')}」`)});
 route();renderToday();renderState();renderArea();drawMer();initScene();
 setInterval(()=>{if(!offsetDays)renderToday();drawMer()},60e3);
 addEventListener('claude:export',e=>e.detail.setRows('#mTable',MER.map(m=>({經脈:m[0],手足:m[1],陰陽:m[2],五行:m[3],當令時辰:m[4]}))));

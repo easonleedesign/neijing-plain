@@ -25,11 +25,16 @@ function goTerm(ms,i){
   let off=dayNum(t1.y,t1.m,t1.d)-dayNum(t0.y,t0.m,t0.d);
   const at=termAt(now+off*864e5);if(at&&at.cur.idx!==i)off+=1;
   offsetDays=off;selSc=null;renderToday();
-  scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  // 換節氣：整頁換主題後捲回頁頂，主卡亮一下並念出換到哪個節氣
+  const far=scrollY>40;scrollTo({top:0,behavior:FX.reduce()?'auto':'smooth'});
+  setTimeout(()=>{FX.flash(document.querySelector('.herocard'));FX.toast(`已換成${NAMES[i]}的樣子`)},far&&!FX.reduce()?450:0);
 }
 $('terms').addEventListener('click',e=>{const b=e.target.closest('.tm');if(b)goTerm(+b.dataset.ms,+b.dataset.i)});
 const tlStep=d=>$('terms').scrollBy({left:d*$('terms').clientWidth*.8,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 $('tlPrev').onclick=()=>tlStep(-1);$('tlNext').onclick=()=>tlStep(1);
+// 時間軸捲到頭或尾時，往前／往後的箭頭變淡、不能按
+const tlEdge=()=>{const t=$('terms');$('tlPrev').disabled=t.scrollLeft<=4;$('tlNext').disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4};
+$('terms').addEventListener('scroll',()=>{cancelAnimationFrame(tlEdge.r);tlEdge.r=requestAnimationFrame(tlEdge)},{passive:true});addEventListener('resize',tlEdge);setTimeout(tlEdge,1200);
 $('terms').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const bs=[...$('terms').querySelectorAll('.tm')];const k=bs.indexOf(document.activeElement);if(k<0)return;e.preventDefault();const n=bs[Math.max(0,Math.min(bs.length-1,k+(e.key==='ArrowRight'?1:-1)))];n.focus();n.scrollIntoView({block:'nearest',inline:'nearest'})}});
 new MutationObserver(()=>{const c=$('terms').querySelector('[aria-current=true]');if(c&&!$('terms').dataset.done){$('terms').dataset.done=1;$('terms').scrollLeft=c.offsetLeft-$('terms').clientWidth/2+c.clientWidth/2}}).observe($('terms'),{attributes:true,subtree:true,attributeFilter:['aria-current']});
 addEventListener('scroll',()=>document.body.classList.toggle('scrolled',scrollY>40),{passive:true});

@@ -216,7 +216,7 @@ textarea{width:100%;font:16px/1.6 var(--sans);padding:12px 16px;border-radius:12
         <div class="daynav"><button class="btn" type="button" id="mcCopy">複製卡片文字</button></div>
         <p class="demo" id="mcNote" aria-live="polite"></p>
               </div>
-      <article class="mcard" id="mcard" aria-live="polite"></article>
+      <article class="mcard" id="mcard"></article>
     </div>
   </div>
   </div>
@@ -275,7 +275,7 @@ textarea{width:100%;font:16px/1.6 var(--sans);padding:12px 16px;border-radius:12
   <p class="kicker">先看身體</p>
   <h2>你最近比較常覺得…</h2>
   <div class="chips" role="group" aria-label="選擇身體狀態" id="stChips"></div>
-  <div class="card state" id="stOut" aria-live="polite"></div>
+  <div class="card state" id="stOut"></div>
   <svg class="cloud" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div class="why">
     <p class="kicker">為什麼這樣看</p>
@@ -312,11 +312,11 @@ textarea{width:100%;font:16px/1.6 var(--sans);padding:12px 16px;border-radius:12
   <div id="tool-hp">
         <h2>回答三個問題，找出可以按的穴位</h2>
         <p class="lead">會先檢查需要就醫的情況，再給生活建議與穴位；建議的穴位會標在 3D 人體上。</p>
-        <h3>一、哪裡不舒服？（部位和狀態都可以複選）</h3><div class="chips" id="hpWhat"></div><p class="demo" id="hpPicked">部位和狀態都可以複選。</p>
-        <h3>二、多久了？</h3><div class="chips" id="hpDur"></div>
+        <h3>一、哪裡不舒服？（部位和狀態都可以複選）</h3><div class="chips multi" id="hpWhat" role="group" aria-label="哪裡不舒服，可以複選"></div><p class="demo" id="hpPicked">部位和狀態都可以複選。</p>
+        <h3>二、多久了？</h3><div class="chips" id="hpDur" role="group" aria-label="多久了"></div><p class="demo" id="hpDurNote" hidden></p>
         <h3>三、有沒有這些情況？（可複選）</h3><div class="flags" id="hpFlags"></div>
         <div class="daynav"><button class="btn solid" type="button" id="hpGo">看建議</button></div>
-        <div id="hpOut" aria-live="polite" class="hpout"></div>
+        <div id="hpOut" class="hpout"></div>
         <button class="btn" type="button" id="hpAI" hidden>請 Claude 整理成一段話</button>
         <ol class="trace" id="hpTrace"></ol>
         <p class="ans" id="hpAIOut" aria-live="polite"></p>

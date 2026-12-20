@@ -231,3 +231,55 @@ body.cardstage .herocard>*{position:relative;z-index:1}
 .pagehead .mist{width:fit-content;max-width:100%}
 .pagehead h1>span{display:inline-block;white-space:nowrap}
 
+
+/* ===== 互動反饋（fx.js）：按下、選取、等待、結果、漏填 ===== */
+.sr-only{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* 按下：手機點下去就看得到，不用等放開 */
+.btn,.chip,.tm,.fb button,nav a,.pill,details.more>summary,.remind .btn{-webkit-tap-highlight-color:transparent;touch-action:manipulation;
+ transition:transform .12s ease,background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,opacity .18s ease}
+.btn:active:not(:disabled),.chip:active,.fb button:active{transform:scale(.96)}
+.btn:active:not(:disabled):not(.solid),.chip:active:not([aria-pressed=true]),.fb button:active:not([aria-pressed=true]){background:color-mix(in srgb,var(--ink) 14%,transparent)}
+.btn.solid:active:not(:disabled){background:color-mix(in srgb,var(--accent) 82%,#000)}
+.tm:active{transform:scale(.97)}
+nav a:active{background:color-mix(in srgb,var(--ink) 8%,transparent);border-radius:10px}
+details.more>summary:active{opacity:.6}
+#dial .seg,#wx .node,.body .area{transition:opacity .15s}#dial .seg:active,#wx .node:active,.body .area:active{opacity:.6}
+@media(hover:hover){.chip:hover:not([aria-pressed=true]){border-color:color-mix(in srgb,var(--ink) 45%,transparent);background:color-mix(in srgb,var(--ink) 6%,var(--bg2))}
+ .btn.solid:hover:not(:disabled){background:color-mix(in srgb,var(--accent) 90%,#000)}}
+/* 選取：單選填滿；複選另外加勾，一眼看出可以選很多個 */
+.chips.multi .chip[aria-pressed=true]::before{content:"";display:inline-block;width:.55em;height:.3em;border:solid currentColor;border-width:0 0 2px 2px;transform:translateY(-.2em) rotate(-45deg);margin-inline-end:.5em}
+/* 不能按、等待中 */
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn[aria-busy=true]{opacity:1;cursor:progress}
+.btn[aria-busy=true].solid{background:color-mix(in srgb,var(--accent) 88%,var(--bg));color:#fff}
+.btn.icon:disabled{opacity:.3}
+.fx-spin{display:inline-block;flex:none;width:1em;height:1em;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:fx-rot .8s linear infinite;vertical-align:-.15em;margin-inline-end:8px}
+@keyframes fx-rot{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.fx-spin{animation-duration:2.4s}}
+.fx-wait{display:flex;gap:12px;align-items:flex-start;padding:var(--s2) 20px;border-radius:14px;background:color-mix(in srgb,var(--accent) 8%,var(--bg));border:1px solid color-mix(in srgb,var(--accent) 25%,transparent);margin-top:var(--s2)}
+.fx-wait .fx-spin{color:var(--accent);margin:.35em 0 0;width:1.1em;height:1.1em}
+.fx-wait p{margin:0}.fx-wait-t{font-weight:700}.fx-sec{font-weight:400;color:var(--soft);font-size:var(--fs-sec);margin-inline-start:4px}
+.fx-wait-l{margin-top:4px!important;font-size:var(--fs-sec);color:var(--soft);line-height:1.7}
+/* 完成：按鈕短暫顯示「已…」 */
+.btn.fx-done{border-color:var(--accent);color:var(--accent)}
+.fx-ok{display:inline-block;width:.6em;height:.32em;border:solid currentColor;border-width:0 0 2px 2px;transform:translateY(-.2em) rotate(-45deg);margin-inline-end:.55em}
+/* 結果出現：淡淡亮一下 */
+.fx-flash{animation:fx-flash 1.4s ease-out}
+@keyframes fx-flash{0%{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 55%,transparent);background-color:color-mix(in srgb,var(--accent) 10%,transparent)}100%{box-shadow:0 0 0 3px transparent}}
+:is(#answer,#hpOut,#ckOut,#aiOut,#hpAIOut,#stOut,#wxDetail,#scDetail,#mcard,#rtStep,.herocard,#hpPtsBox,#meridianBody,.coach){border-radius:16px;scroll-margin-top:120px}
+main section.on{animation:fx-in .3s ease-out}
+@keyframes fx-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){main section.on{animation:none}.btn:active,.chip:active,.tm:active{transform:none}}
+[tabindex="-1"]:focus{outline:none}
+/* 漏填 */
+.fx-need{outline:2px dashed var(--seal);outline-offset:8px;border-radius:12px}
+.fx-need-note{color:var(--seal)!important;font-weight:700}
+/* 畫面下方短訊息 */
+.fx-toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));z-index:40;transform:translate(-50%,12px);opacity:0;pointer-events:none;
+ max-width:calc(100vw - 40px);padding:10px 20px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:var(--fs-sec);font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.18);transition:opacity .2s,transform .2s}
+.fx-toast.on{opacity:1;transform:translate(-50%,0)}
+/* 結果裡的「去看 3D」提示列（手機上 3D 在上方、看不到） */
+.fx-jump{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1) var(--s2);margin:var(--s2) 0 0;padding:12px var(--s2);border-radius:14px;background:color-mix(in srgb,var(--accent) 8%,var(--bg));font-size:var(--fs-sec)}
+.fx-jump p{margin:0;flex:1 1 12em}
+@media(min-width:861px){.fx-jump .btn{display:none}}
+.fb-msg{color:var(--accent);font-weight:700}
