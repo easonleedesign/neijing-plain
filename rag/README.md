@@ -11,7 +11,7 @@
 ## 安裝與執行
 ```bash
 pip install -r requirements-rag.txt
-python -m rag.ingest                       # 建索引（39 段）；全文授權確認後加 --corpus 全文資料夾
+python -m rag.ingest                       # 建索引（117 段精選＋全文）
 uvicorn rag.app:app --port 8000
 curl -s localhost:8000/api/ask -H 'Content-Type: application/json' -d '{"question":"冬天要早睡嗎"}'
 ```
@@ -44,4 +44,4 @@ docker run -p 8000:8000 -e LLM_PROVIDER=openai -e OPENAI_API_KEY=... -e ALLOW_OR
 ## 目前的限制
 - 預設向量是離線的「字 n-gram 雜湊向量」，不需要下載模型，但沒有語意理解；正式版要換成中文句向量模型或向量 API，評測報告裡的 Naive RAG 數字就是用它跑的。
 - 向量庫目前是本機檔案（`rag/index/`）。資料量到全書規模時再換 Chroma 或 Supabase pgvector，介面只需改 `Retriever`。
-- 知識庫只有網站用的 39 段原文；《素問》全書要等底本與授權確認後再匯入。
+- 知識庫＝網站用的 117 段精選（附白話與標籤）＋《素問》《靈樞》全文切塊（漢籍リポジトリ，CC BY-SA 4.0）；全文還沒與顧從德本逐字校對。

@@ -1,5 +1,5 @@
 """切塊與建立索引（P8）。
-來源一：data/neijing_passages.json（網站用的 39 段，已有白話與標籤）。
+來源一：data/neijing_passages.json（網站用的 117 段精選，已有白話與標籤）。
 來源二：data/neijing_fulltext.json（《素問》《靈樞》全文 162 篇，漢籍リポジトリ轉錄，CC BY-SA 4.0）。
 每段一塊；超過 240 字的段落在句號處切成幾塊。沒有白話與標籤，檢索時排在精選段落之後比較。
 來源三（選用）：--corpus 資料夾，每篇一個 UTF-8 .txt，檔名為篇名（例如「素問・上古天真論.txt」），

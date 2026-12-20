@@ -21,7 +21,7 @@
 | `docs/` | GitHub Pages 網站（組好的單頁網站、3D 人體穴位圖、語音檔、安全測試頁、每日 `today.json`；`config.js` 填問答後端網址） |
 | `web/` | 網站原始碼，`python web/build.py` 組成 `docs/index.html` |
 | `atlas/` | 3D 人體穴位圖原始碼（Vite + React + three.js），`npm ci && npm run build` 後把 `dist/` 複製到 `docs/atlas/` |
-| `data/` | 節氣、時辰、五行、經脈、穴位、39 段精選原文、《素問》《靈樞》全文（`neijing_fulltext.json`）等 JSON，網站與後端共用 |
+| `data/` | 節氣、時辰、五行、經脈、穴位、117 段精選原文、《素問》《靈樞》全文（`neijing_fulltext.json`）等 JSON，網站與後端共用 |
 | `safety/` | 安全守門規則、30＋30 題測試、上線前人工審查清單 |
 | `neijing_core/` | Python 共用核心：節氣、時辰、檢索、安全規則 |
 | `mcp_server/` | MCP server「neijing-tools」（get_solar_term、get_shichen、search_neijing） |
@@ -45,7 +45,7 @@ Settings → Pages → Build and deployment：Source 選「Deploy from a branch�
   - 《素問》：[KR3e0001 tls 分支](https://github.com/kanripo/KR3e0001/tree/tls)，已標點；每段與[四部叢刊本（KR3e0001 主分支）](https://github.com/kanripo/KR3e0001)比對用字並標出差異。
   - 《靈樞》：[KR3e0002](https://github.com/kanripo/KR3e0002)，四部叢刊本；本站刪去注文與卷末音釋、異體字改通行字，標點與分段由 AI 加上（程式檢查沒有改字），未經人工校對。
   - 本站的分段、標點、用字轉換與比對標註為改作，同樣以 CC BY-SA 4.0 授權。兩書都還沒與顧從德本逐字校對。產生方式見 `scripts/fulltext/`。
-- **《黃帝內經》精選 39 段**：比對與篇章連結來自 [黃帝內經原文在線（huangdineijing.org）](https://www.huangdineijing.org/)，以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權；本站把原文轉為繁體，並與 [再探針灸大成網站](https://acupun.site/huangdineijing/suwen01.html) 交叉核對用字。白話說明為本站自寫。上線前仍需選定底本逐字校對。
+- **《黃帝內經》精選 117 段（附白話）**：後 78 段（p40–p117）的原文逐字取自上面的漢籍リポジトリ全文轉錄（CC BY-SA 4.0），《靈樞》部分的標點由 AI 加上、未經人工校對；每段的 `full_id` 對應全文段落。前 39 段（p1–p39）：比對與篇章連結來自 [黃帝內經原文在線（huangdineijing.org）](https://www.huangdineijing.org/)，以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權；本站把原文轉為繁體，並與 [再探針灸大成網站](https://acupun.site/huangdineijing/suwen01.html) 交叉核對用字。白話說明為本站自寫。上線前仍需選定底本逐字校對。
 - **節氣日期時刻**：中央氣象署 115、116 年日曆資料表。
 - **按摩教練語音**（`docs/voice/`）：用 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 與 matcha-icefall-zh-baker 中文語音模型事先錄成。該模型的訓練資料（標貝中文語料）**僅限非商業用途**，商業使用前必須換成可商用的語音。
 - **3D 人體模型與山水插畫**：本專案原創程式生成。

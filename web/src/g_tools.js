@@ -195,7 +195,7 @@ $('ckGo').addEventListener('click',async()=>{
   const txt=$('claim').value.trim();const out=$('ckOut');if(!txt){out.innerHTML='<p class="alert">請先貼上一段養生說法。</p>';return}
   const hype=HYPE.filter(w=>txt.includes(w));const hits=retrieve(txt,3);let h='';
   if(hype.length)h+=`<div class="alert"><b>要小心的用語：</b>${hype.map(esc).join('、')}。這類字眼常見於誇大宣傳；涉及停藥或疾病，請一定先問醫師或藥師。</div>`;
-  h+=hits.length?`<h3 style="margin-top:16px">可能相關的內經原文</h3>${hits.map(passageCard).join('')}`:'<div class="ans"><h3>內經原文中沒有找到直接相關的段落</h3><p>示範資料庫目前收 39 段原文，正式版會比對《素問》全書。</p></div>';
+  h+=hits.length?`<h3 style="margin-top:16px">可能相關的內經原文</h3>${hits.map(passageCard).join('')}`:'<div class="ans"><h3>內經原文中沒有找到直接相關的段落</h3><p>附白話說明的 117 段精選原文裡沒有找到；可以到「內經問答」請 AI 從《素問》《靈樞》全文找找看。</p></div>';
   h+=sampleFn&&hits.length?'<div id="ckAIOut" aria-live="polite"><p class="demo">請 Claude 比對中…</p></div>':'';
   h+='<p class="demo">這裡只比對《黃帝內經》原文有沒有這樣說，不判斷療效。</p>';
   out.innerHTML=h;verifyQuotes();

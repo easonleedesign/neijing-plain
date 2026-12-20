@@ -39,7 +39,7 @@
 免費方案閒置一段時間後會休眠，休眠後的第一題要等後端醒來，會比較慢。若 Render 不接受 Blueprint 裡的免費方案，在建立畫面改選免費方案即可。
 
 ## 4. 知識庫與向量模型
-- 知識庫：39 段精選（附白話）＋《素問》《靈樞》全文（`data/neijing_fulltext.json`，CC BY-SA 4.0），共 1,555 塊，映像檔建置時由 `python -m rag.ingest` 切好。
+- 知識庫：117 段精選（附白話）＋《素問》《靈樞》全文（`data/neijing_fulltext.json`，CC BY-SA 4.0），共 1,555 塊，映像檔建置時由 `python -m rag.ingest` 切好。
 - 向量：
   - 後端設了 `LLM_PROVIDER=openai` 與 `OPENAI_API_KEY` 時，啟動後會在背景用 OpenAI `text-embedding-3-small` 把 1,555 塊各算一次語意向量（約 25 萬 token，約 0.005 美元），放在記憶體裡；算好之前、或呼叫失敗時，用離線的字 n-gram 雜湊向量。
   - Render 免費方案閒置 15 分鐘會休眠，醒來時要重算一次，每次約 0.005 美元，背景大約 10 到 30 秒。

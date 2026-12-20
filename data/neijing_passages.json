@@ -553,5 +553,1152 @@
   ],
   "source_url": "https://www.huangdineijing.org/docs/ling_shu/tian-nian-di-wu-shi-si/",
   "source_note": "huangdineijing.org 為簡體全文（CC BY 4.0），原文已轉為繁體並與第二來源交叉核對；上線前仍需選定底本逐字校對"
+ },
+ {
+  "id": "p40",
+  "text": "虛邪賊風，避之有時",
+  "book": "素問",
+  "chapter": "素問・上古天真論",
+  "plain": "對於不合時令的風寒等外在變化，古人主張要懂得看時機避開。",
+  "tags": [
+   "季節",
+   "天氣",
+   "寒",
+   "預防"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s01-05"
+ },
+ {
+  "id": "p41",
+  "text": "美其食，任其服，樂其俗，高下不相慕",
+  "book": "素問",
+  "chapter": "素問・上古天真論",
+  "plain": "吃的覺得香、穿的覺得自在，喜歡自己生活的地方，也不跟別人比高低。",
+  "tags": [
+   "情緒",
+   "飲食",
+   "放鬆",
+   "穿衣"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s01-06"
+ },
+ {
+  "id": "p42",
+  "text": "嗜欲不能勞其目，淫邪不能惑其心",
+  "book": "素問",
+  "chapter": "素問・上古天真論",
+  "plain": "各種誘惑勾不走眼睛，不正當的念頭也動搖不了心，心思保持清明。",
+  "tags": [
+   "情緒",
+   "放鬆"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s01-07"
+ },
+ {
+  "id": "p43",
+  "text": "不知持滿，不時御神，務快其心，逆於生樂，起居無節，故半百而衰也",
+  "book": "素問",
+  "chapter": "素問・上古天真論",
+  "plain": "不懂得保存精力、不會照顧精神，只求一時痛快、作息沒有規律，古人說這樣的人五十歲左右就顯得衰老。",
+  "tags": [
+   "作息",
+   "勞累",
+   "養生",
+   "長壽"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s01-04"
+ },
+ {
+  "id": "p44",
+  "text": "生而勿殺，予而勿奪，賞而勿罰",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "春天是萬物生長的季節，待人待物多給予、多鼓勵，少剝奪、少責罰，心態也跟著春天舒展。",
+  "tags": [
+   "春",
+   "情緒"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s02-01"
+ },
+ {
+  "id": "p45",
+  "text": "若所愛在外",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "夏天讓心情向外打開，像心愛的東西就在外頭一樣，樂於出門活動。",
+  "tags": [
+   "夏",
+   "情緒",
+   "運動"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s02-04"
+ },
+ {
+  "id": "p46",
+  "text": "使志安寧，以緩秋刑",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "秋天讓心情安定下來，減少秋天肅殺之氣對身心的影響。",
+  "tags": [
+   "秋",
+   "情緒"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s02-05"
+ },
+ {
+  "id": "p47",
+  "text": "無外其志，使肺氣清",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "秋天別讓心思一直往外奔忙，古人認為這樣肺氣才能保持清爽。",
+  "tags": [
+   "秋",
+   "情緒",
+   "肺"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s02-05"
+ },
+ {
+  "id": "p48",
+  "text": "去寒就溫，無泄皮膚",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "冬天避開寒冷、待在溫暖的地方，也不要讓皮膚大量出汗，把陽氣留在體內。",
+  "tags": [
+   "冬",
+   "寒",
+   "穿衣",
+   "流汗"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s02-08"
+ },
+ {
+  "id": "p49",
+  "text": "夫四時陰陽者，萬物之根本也",
+  "book": "素問",
+  "chapter": "素問・四氣調神大論",
+  "plain": "四季的陰陽變化，是萬物生長的根本。",
+  "tags": [
+   "季節",
+   "陰陽"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s02-13"
+ },
+ {
+  "id": "p50",
+  "text": "起居如驚，神氣乃浮",
+  "book": "素問",
+  "chapter": "素問・生氣通天論",
+  "plain": "天冷時起居要像門軸一樣安穩轉動，如果慌慌張張、坐立不安，精神就會浮動不定。",
+  "tags": [
+   "作息",
+   "情緒",
+   "寒"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s03-02"
+ },
+ {
+  "id": "p51",
+  "text": "陽氣者，煩勞則張",
+  "book": "素問",
+  "chapter": "素問・生氣通天論",
+  "plain": "過度操勞、心煩不休，陽氣就會亢張外散，人也跟著耗損。",
+  "tags": [
+   "勞累",
+   "陽氣"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s03-03"
+ },
+ {
+  "id": "p52",
+  "text": "陽氣者，精則養神，柔則養筋",
+  "book": "素問",
+  "chapter": "素問・生氣通天論",
+  "plain": "陽氣精純，能滋養精神；陽氣柔和，能滋養筋骨。",
+  "tags": [
+   "陽氣",
+   "情緒",
+   "運動"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s03-04"
+ },
+ {
+  "id": "p53",
+  "text": "暮而收拒，無擾筋骨，無見霧露",
+  "book": "素問",
+  "chapter": "素問・生氣通天論",
+  "plain": "傍晚以後要收斂，不做劇烈的活動，也避開夜裡的霧氣與露水。",
+  "tags": [
+   "一日",
+   "作息",
+   "運動",
+   "寒"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s03-05"
+ },
+ {
+  "id": "p54",
+  "text": "因而飽食，筋脈橫解",
+  "book": "素問",
+  "chapter": "素問・生氣通天論",
+  "plain": "吃得太飽，古人認為連筋脈都會鬆弛受損。",
+  "tags": [
+   "飲食",
+   "吃太飽"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s03-07"
+ },
+ {
+  "id": "p55",
+  "text": "陰之所生，本在五味，陰之五宮，傷在五味",
+  "book": "素問",
+  "chapter": "素問・生氣通天論",
+  "plain": "身體的陰精靠五味飲食來生成，但五臟也可能因為某種味道吃過頭而受傷。",
+  "tags": [
+   "飲食",
+   "五味"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s03-09"
+ },
+ {
+  "id": "p56",
+  "text": "天有四時五行，以生長收藏，以生寒暑燥濕風",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "天有四季與五行，萬物因此有生、長、收、藏的節奏，也有寒、暑、燥、濕、風五種氣候。",
+  "tags": [
+   "季節",
+   "五行",
+   "天氣"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-06"
+ },
+ {
+  "id": "p57",
+  "text": "喜怒傷氣，寒暑傷形",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "情緒起伏太大，傷的是氣；冷熱不注意，傷的是身體。",
+  "tags": [
+   "情緒",
+   "寒",
+   "熱",
+   "天氣"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-06"
+ },
+ {
+  "id": "p58",
+  "text": "喜怒不節，寒暑過度，生乃不固",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "情緒沒有節制、冷熱沒有留意，古人認為生命的根基就不穩固。",
+  "tags": [
+   "情緒",
+   "寒",
+   "熱",
+   "天氣",
+   "養生"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-06"
+ },
+ {
+  "id": "p59",
+  "text": "南方生熱，熱生火，火生苦，苦生心",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "五行的一條對應鏈：南方、熱、火、苦味、心連在一起。",
+  "tags": [
+   "五行",
+   "心",
+   "夏",
+   "五味"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-07"
+ },
+ {
+  "id": "p60",
+  "text": "中央生濕，濕生土，土生甘，甘生脾",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "五行的一條對應鏈：中央、濕、土、甘味、脾連在一起。",
+  "tags": [
+   "五行",
+   "脾胃",
+   "五味"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-07"
+ },
+ {
+  "id": "p61",
+  "text": "西方生燥，燥生金，金生辛，辛生肺",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "五行的一條對應鏈：西方、燥、金、辛味、肺連在一起。",
+  "tags": [
+   "五行",
+   "肺",
+   "秋",
+   "五味"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-07"
+ },
+ {
+  "id": "p62",
+  "text": "北方生寒，寒生水，水生鹹，鹹生腎",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "五行的一條對應鏈：北方、寒、水、鹹味、腎連在一起。",
+  "tags": [
+   "五行",
+   "腎",
+   "冬",
+   "五味"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-07"
+ },
+ {
+  "id": "p63",
+  "text": "怒傷肝，悲勝怒",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "大怒被認為會傷肝；悲傷的情緒可以壓住怒氣，這是五行相剋套在情緒上的說法。",
+  "tags": [
+   "情緒",
+   "肝",
+   "五行"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-07"
+ },
+ {
+  "id": "p64",
+  "text": "喜傷心，恐勝喜",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "歡喜過了頭被認為會傷心神；一點畏懼能把過頭的喜收回來。",
+  "tags": [
+   "情緒",
+   "心",
+   "五行"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-07"
+ },
+ {
+  "id": "p65",
+  "text": "思傷脾，怒勝思",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "想太多被認為會傷脾胃；一股怒氣反而能打斷鑽牛角尖。",
+  "tags": [
+   "情緒",
+   "脾胃",
+   "五行"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-07"
+ },
+ {
+  "id": "p66",
+  "text": "憂傷肺，喜勝憂",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "憂愁被認為會傷肺；開心的事能沖淡憂愁。",
+  "tags": [
+   "情緒",
+   "肺",
+   "五行"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-07"
+ },
+ {
+  "id": "p67",
+  "text": "恐傷腎，思勝恐",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "過度恐懼被認為會傷腎；冷靜想清楚可以壓住恐懼。",
+  "tags": [
+   "情緒",
+   "腎",
+   "五行"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本有少數用字不同；尚未與顧從德本逐字校對",
+  "full_id": "s05-07"
+ },
+ {
+  "id": "p68",
+  "text": "年四十，而陰氣自半也，起居衰矣",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "到了四十歲左右，古人認為體內的陰精大約只剩一半，起居動作開始顯出衰退，更要留意保養。",
+  "tags": [
+   "年齡",
+   "長壽",
+   "作息",
+   "養生"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），四部叢刊轉錄本無對應段落可比；尚未與顧從德本逐字校對",
+  "full_id": "s05-09"
+ },
+ {
+  "id": "p69",
+  "text": "智者察同，愚者察異",
+  "book": "素問",
+  "chapter": "素問・陰陽應象大論",
+  "plain": "常見的一種解讀：聰明人在大家都還一樣健康時就留意保養，不聰明的人要等到差別明顯了才發現。",
+  "tags": [
+   "養生",
+   "預防"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），四部叢刊轉錄本無對應段落可比；尚未與顧從德本逐字校對",
+  "full_id": "s05-09"
+ },
+ {
+  "id": "p70",
+  "text": "肝者，將軍之官，謀慮出焉",
+  "book": "素問",
+  "chapter": "素問・靈蘭秘典論",
+  "plain": "古人把肝比作將軍，負責籌劃與謀略。",
+  "tags": [
+   "肝",
+   "五行"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s08-01"
+ },
+ {
+  "id": "p71",
+  "text": "脾胃者，倉廩之官，五味出焉",
+  "book": "素問",
+  "chapter": "素問・靈蘭秘典論",
+  "plain": "古人把脾胃比作管糧倉的官，吃進來的五味由它消化、運送。",
+  "tags": [
+   "脾胃",
+   "飲食",
+   "五味"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s08-01"
+ },
+ {
+  "id": "p72",
+  "text": "主明則下安，以此養生則壽",
+  "book": "素問",
+  "chapter": "素問・靈蘭秘典論",
+  "plain": "心這位「君主」清明，其他臟腑就安穩；古人認為用這個道理養生，就能長壽。",
+  "tags": [
+   "心",
+   "養生",
+   "長壽",
+   "情緒"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s08-02"
+ },
+ {
+  "id": "p73",
+  "text": "天食人以五氣，地食人以五味",
+  "book": "素問",
+  "chapter": "素問・六節藏象論",
+  "plain": "天用空氣養人，地用五味食物養人。",
+  "tags": [
+   "飲食",
+   "五味"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），四部叢刊轉錄本無對應段落可比；尚未與顧從德本逐字校對",
+  "full_id": "s09-06"
+ },
+ {
+  "id": "p74",
+  "text": "多食鹹則脈凝泣而變色",
+  "book": "素問",
+  "chapter": "素問・五藏生成",
+  "plain": "鹹的吃太多，古人認為血脈會變得凝滯，臉色也跟著改變。",
+  "tags": [
+   "飲食",
+   "五味"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s10-02"
+ },
+ {
+  "id": "p75",
+  "text": "心欲苦，肺欲辛，肝欲酸，脾欲甘，腎欲鹹，此五味之所合也",
+  "book": "素問",
+  "chapter": "素問・五藏生成",
+  "plain": "五臟各有相合的味道：心合苦、肺合辛、肝合酸、脾合甘、腎合鹹，適量吃就是相合。",
+  "tags": [
+   "五味",
+   "飲食",
+   "五行"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s10-02"
+ },
+ {
+  "id": "p76",
+  "text": "五穀為養，五果為助，五畜為益，五菜為充",
+  "book": "素問",
+  "chapter": "素問・藏氣法時論",
+  "plain": "以穀類為主食，水果當輔助，肉類為補益，蔬菜作補充，飲食要均衡搭配。",
+  "tags": [
+   "飲食"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s22-13"
+ },
+ {
+  "id": "p77",
+  "text": "酸入肝，辛入肺，苦入心，鹹入腎，甘入脾",
+  "book": "素問",
+  "chapter": "素問・宣明五氣",
+  "plain": "五種味道各有對應的臟腑：酸入肝、辛入肺、苦入心、鹹入腎、甘入脾。",
+  "tags": [
+   "五味",
+   "飲食",
+   "五行"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s23-01"
+ },
+ {
+  "id": "p78",
+  "text": "心藏神，肺藏魄，肝藏魂，脾藏意，腎藏志",
+  "book": "素問",
+  "chapter": "素問・宣明五氣",
+  "plain": "古人認為五臟各自收藏一種精神活動：心藏神、肺藏魄、肝藏魂、脾藏意、腎藏志。",
+  "tags": [
+   "情緒",
+   "五行"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s23-10"
+ },
+ {
+  "id": "p79",
+  "text": "生病起於過用，此為常也",
+  "book": "素問",
+  "chapter": "素問・經脈別論",
+  "plain": "身體出狀況，常常是因為用得太過頭，這是很常見的道理。",
+  "tags": [
+   "養生",
+   "勞累",
+   "預防"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s21-01"
+ },
+ {
+  "id": "p80",
+  "text": "寒則氣收，炅則氣泄",
+  "book": "素問",
+  "chapter": "素問・舉痛論",
+  "plain": "冷的時候氣往內收，熱的時候氣往外散，例如流汗。",
+  "tags": [
+   "寒",
+   "熱",
+   "天氣",
+   "流汗"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s39-06"
+ },
+ {
+  "id": "p81",
+  "text": "驚則氣亂，勞則氣耗，思則氣結",
+  "book": "素問",
+  "chapter": "素問・舉痛論",
+  "plain": "受到驚嚇時氣會亂，過度勞累時氣會耗損，想太多時氣會鬱結。",
+  "tags": [
+   "情緒",
+   "勞累"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s39-06"
+ },
+ {
+  "id": "p82",
+  "text": "陰氣者，靜則神藏，躁則消亡",
+  "book": "素問",
+  "chapter": "素問・痺論",
+  "plain": "心安靜下來，精神就能內藏；浮躁不安，精氣就容易耗散。",
+  "tags": [
+   "情緒",
+   "放鬆"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s43-03"
+ },
+ {
+  "id": "p83",
+  "text": "飲食自倍，腸胃乃傷",
+  "book": "素問",
+  "chapter": "素問・痺論",
+  "plain": "吃喝超過平常的量，腸胃就會受傷。",
+  "tags": [
+   "飲食",
+   "吃太飽",
+   "脾胃"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s43-03"
+ },
+ {
+  "id": "p84",
+  "text": "胃不和則臥不安",
+  "book": "素問",
+  "chapter": "素問・逆調論",
+  "plain": "腸胃不舒服，睡覺也會睡不安穩，所以晚餐別吃得太撐。",
+  "tags": [
+   "睡眠",
+   "脾胃",
+   "飲食"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s34-06"
+ },
+ {
+  "id": "p85",
+  "text": "邪之所湊，其氣必虛",
+  "book": "素問",
+  "chapter": "素問・評熱病論",
+  "plain": "外邪會找上門，往往是因為身體的正氣先虛了。",
+  "tags": [
+   "預防",
+   "養生"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s33-04"
+ },
+ {
+  "id": "p86",
+  "text": "正氣存內，邪不可干",
+  "book": "素問",
+  "chapter": "素問・刺法論",
+  "plain": "體內正氣充足，外邪就不容易侵犯。",
+  "tags": [
+   "預防",
+   "養生"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），四部叢刊轉錄本無對應段落可比；尚未與顧從德本逐字校對；〈刺法論〉為後人補入的遺篇",
+  "full_id": "s72-13"
+ },
+ {
+  "id": "p87",
+  "text": "人以天地之氣生，四時之法成",
+  "book": "素問",
+  "chapter": "素問・寶命全形論",
+  "plain": "人靠天地之氣而生，順著四季的規律而長成。",
+  "tags": [
+   "季節",
+   "養生"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s25-01"
+ },
+ {
+  "id": "p88",
+  "text": "血氣不和，百病乃變化而生",
+  "book": "素問",
+  "chapter": "素問・調經論",
+  "plain": "血氣不協調，各種不適就跟著冒出來。",
+  "tags": [
+   "養生"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s62-01"
+ },
+ {
+  "id": "p89",
+  "text": "穀肉果菜，食養盡之，無使過之，傷其正也",
+  "book": "素問",
+  "chapter": "素問・五常政大論",
+  "plain": "穀類、肉類、水果、蔬菜都靠日常飲食來調養，但不要過量，以免傷了身體的正氣。",
+  "tags": [
+   "飲食"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0001/tree/tls",
+  "source_note": "原文取自漢籍リポジトリ轉錄（CC BY-SA 4.0），與四部叢刊本比對用字相同；尚未與顧從德本逐字校對",
+  "full_id": "s70-09"
+ },
+ {
+  "id": "p90",
+  "text": "天之在我者德也，地之在我者氣也",
+  "book": "靈樞",
+  "chapter": "靈樞・本神",
+  "plain": "上天給人的是德，大地給人的是氣，人是天地相合而生的。",
+  "tags": [
+   "養生"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l08-02"
+ },
+ {
+  "id": "p91",
+  "text": "所以任物者謂之心，心有所憶謂之意，意之所存謂之志，因志而存變謂之思，因思而遠慕謂之慮，因慮而處物謂之智",
+  "book": "靈樞",
+  "chapter": "靈樞・本神",
+  "plain": "古人這樣描述心思的層次：接觸事物的是心，心裡記住的是意，意念堅持下來是志，依志反覆斟酌是思，想得長遠是慮，考慮後妥善處理是智。",
+  "tags": [
+   "情緒",
+   "心"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l08-02"
+ },
+ {
+  "id": "p92",
+  "text": "怵惕思慮者則傷神",
+  "book": "靈樞",
+  "chapter": "靈樞・本神",
+  "plain": "整天提心吊膽、思慮過度，古人認為會傷到精神。",
+  "tags": [
+   "情緒"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l08-03"
+ },
+ {
+  "id": "p93",
+  "text": "喜樂者，神憚散而不藏。愁憂者，氣閉塞而不行",
+  "book": "靈樞",
+  "chapter": "靈樞・本神",
+  "plain": "歡樂過頭，精神會渙散收不回來；憂愁不解，氣會悶住不流通。",
+  "tags": [
+   "情緒"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l08-03"
+ },
+ {
+  "id": "p94",
+  "text": "志意和則精神專直，魂魄不散，悔怒不起",
+  "book": "靈樞",
+  "chapter": "靈樞・本藏",
+  "plain": "心志平和，精神就能專注，心神不渙散，也不容易後悔、發怒。",
+  "tags": [
+   "情緒",
+   "放鬆"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l47-02"
+ },
+ {
+  "id": "p95",
+  "text": "寒溫和則六府化穀",
+  "book": "靈樞",
+  "chapter": "靈樞・本藏",
+  "plain": "冷熱調和，腸胃等六腑才能好好消化食物。",
+  "tags": [
+   "寒",
+   "熱",
+   "飲食",
+   "脾胃"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l47-02"
+ },
+ {
+  "id": "p96",
+  "text": "入國問俗，入家問諱，上堂問禮，臨病人問所便",
+  "book": "靈樞",
+  "chapter": "靈樞・師傳",
+  "plain": "到一個國家先問風俗，到人家裡先問忌諱，上廳堂先問禮節，照顧人時也先問對方怎樣比較舒服。",
+  "tags": [
+   "養生"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l29-02"
+ },
+ {
+  "id": "p97",
+  "text": "人生十歲，五藏始定，血氣已通，其氣在下，故好走",
+  "book": "靈樞",
+  "chapter": "靈樞・天年",
+  "plain": "十歲的孩子五臟剛定型、血氣通暢，氣在下半身，所以愛跑愛跳。",
+  "tags": [
+   "年齡",
+   "長壽",
+   "運動"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l54-04"
+ },
+ {
+  "id": "p98",
+  "text": "二十歲，血氣始盛，肌肉方長，故好趨",
+  "book": "靈樞",
+  "chapter": "靈樞・天年",
+  "plain": "二十歲血氣開始旺盛、肌肉正在長，所以走路喜歡快步。",
+  "tags": [
+   "年齡",
+   "長壽",
+   "運動"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l54-04"
+ },
+ {
+  "id": "p99",
+  "text": "三十歲，五藏大定，肌肉堅固，血脈盛滿，故好步",
+  "book": "靈樞",
+  "chapter": "靈樞・天年",
+  "plain": "三十歲五臟穩定、肌肉結實、血脈充盈，走路從容穩健。",
+  "tags": [
+   "年齡",
+   "長壽",
+   "運動",
+   "散步"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l54-04"
+ },
+ {
+  "id": "p100",
+  "text": "四十歲，五藏六府十二經脈，皆大盛以平定，腠理始踈，榮華頹落，髮頗斑白，平盛不搖，故好坐",
+  "book": "靈樞",
+  "chapter": "靈樞・天年",
+  "plain": "四十歲身體由盛轉為平穩，皮膚開始鬆、容光漸退、頭髮花白，所以喜歡坐著。",
+  "tags": [
+   "年齡",
+   "長壽",
+   "久坐"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l54-04"
+ },
+ {
+  "id": "p101",
+  "text": "五十歲，肝氣始衰，肝葉始薄，膽汁始滅，目始不明",
+  "book": "靈樞",
+  "chapter": "靈樞・天年",
+  "plain": "五十歲肝氣開始衰退，眼睛也漸漸看不清楚。",
+  "tags": [
+   "年齡",
+   "長壽",
+   "肝",
+   "用眼"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l54-04"
+ },
+ {
+  "id": "p102",
+  "text": "六十歲，心氣始衰，苦憂悲，血氣懈惰，故好臥",
+  "book": "靈樞",
+  "chapter": "靈樞・天年",
+  "plain": "六十歲心氣開始衰退，容易憂愁悲傷，血氣懶散，所以喜歡躺著休息。",
+  "tags": [
+   "年齡",
+   "長壽",
+   "情緒",
+   "睡眠"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l54-04"
+ },
+ {
+  "id": "p103",
+  "text": "夜半而大會，萬民皆臥，命曰合陰",
+  "book": "靈樞",
+  "chapter": "靈樞・營衛生會",
+  "plain": "半夜是一天陰氣最盛的時候，古人認為這時人都該睡了，稱為「合陰」。",
+  "tags": [
+   "睡眠",
+   "一日",
+   "時辰",
+   "作息"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l18-02"
+ },
+ {
+  "id": "p104",
+  "text": "壯者之氣血盛，其肌肉滑，氣道通，營衛之行，不失其常，故晝精而夜瞑",
+  "book": "靈樞",
+  "chapter": "靈樞・營衛生會",
+  "plain": "年輕力壯的人氣血旺盛、氣道通暢，所以白天有精神、晚上睡得著。",
+  "tags": [
+   "睡眠",
+   "作息",
+   "年齡"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l18-03"
+ },
+ {
+  "id": "p105",
+  "text": "老者之氣血衰，其肌肉枯，氣道澀，五藏之氣相摶，其營氣衰少而衛氣內伐，故晝不精，夜不瞑",
+  "book": "靈樞",
+  "chapter": "靈樞・營衛生會",
+  "plain": "年紀大的人氣血衰少、氣道不順，所以白天沒精神、晚上又不容易睡著。",
+  "tags": [
+   "睡眠",
+   "年齡",
+   "長壽"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l18-03"
+ },
+ {
+  "id": "p106",
+  "text": "五藏六府之精氣，皆上注於目而為之精",
+  "book": "靈樞",
+  "chapter": "靈樞・大惑論",
+  "plain": "五臟六腑的精氣都往上灌注到眼睛，眼睛才看得清楚；用眼過度，也是在耗這些精氣。",
+  "tags": [
+   "用眼"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l80-02"
+ },
+ {
+  "id": "p107",
+  "text": "肝氣通于目，肝和則目能辨五色矣",
+  "book": "靈樞",
+  "chapter": "靈樞・脈度",
+  "plain": "肝氣通到眼睛，肝氣調和，眼睛就能分辨各種顏色。",
+  "tags": [
+   "用眼",
+   "肝"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l17-02"
+ },
+ {
+  "id": "p108",
+  "text": "悲哀愁憂則心動，心動則五藏六府皆搖",
+  "book": "靈樞",
+  "chapter": "靈樞・口問",
+  "plain": "悲傷憂愁會擾動心，心一動，全身臟腑都跟著受影響。",
+  "tags": [
+   "情緒",
+   "心"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l28-07"
+ },
+ {
+  "id": "p109",
+  "text": "上焦開發，宣五穀味，熏膚，充身，澤毛，若霧露之漑，是謂氣",
+  "book": "靈樞",
+  "chapter": "靈樞・決氣",
+  "plain": "古人這樣解釋「氣」：吃進來的五穀精華往上布散，溫養皮膚、充實身體、潤澤毛髮，像霧露滋潤草木一樣。",
+  "tags": [
+   "飲食"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l30-01"
+ },
+ {
+  "id": "p110",
+  "text": "春生，夏長，秋收，冬藏，是氣之常也，人亦應之",
+  "book": "靈樞",
+  "chapter": "靈樞・順氣一日分為四時",
+  "plain": "春天生發、夏天成長、秋天收成、冬天收藏，是自然的常規，人也跟著這個節奏。",
+  "tags": [
+   "季節",
+   "春",
+   "夏",
+   "秋",
+   "冬"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l44-02"
+ },
+ {
+  "id": "p111",
+  "text": "以一日分為四時，朝則為春，日中為夏，日入為秋，夜半為冬",
+  "book": "靈樞",
+  "chapter": "靈樞・順氣一日分為四時",
+  "plain": "一天也可以分成四季：早上像春天，中午像夏天，傍晚像秋天，半夜像冬天。",
+  "tags": [
+   "一日",
+   "時辰",
+   "作息"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l44-02"
+ },
+ {
+  "id": "p112",
+  "text": "天圓地方，人頭圓足方以應之",
+  "book": "靈樞",
+  "chapter": "靈樞・邪客",
+  "plain": "古人認為人體對應天地：天是圓的、地是方的，所以人頭圓、腳方。",
+  "tags": [
+   "陰陽"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l71-03"
+ },
+ {
+  "id": "p113",
+  "text": "天有風雨，人有喜怒",
+  "book": "靈樞",
+  "chapter": "靈樞・邪客",
+  "plain": "天有風雨，人有喜怒，情緒起伏就像天氣變化一樣自然。",
+  "tags": [
+   "情緒",
+   "天氣"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l71-03"
+ },
+ {
+  "id": "p114",
+  "text": "口嗜而欲食之，不可多也，必自裁也",
+  "book": "靈樞",
+  "chapter": "靈樞・九鍼論",
+  "plain": "嘴巴再愛吃的東西，也不能多吃，要自己節制。",
+  "tags": [
+   "飲食",
+   "五味",
+   "吃太飽"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l78-11"
+ },
+ {
+  "id": "p115",
+  "text": "五穀：秔米甘，麻酸，大豆鹹，麥苦，黃黍辛",
+  "book": "靈樞",
+  "chapter": "靈樞・五味",
+  "plain": "五穀各有味道：米偏甘、麻偏酸、大豆偏鹹、麥偏苦、黃黍偏辛。",
+  "tags": [
+   "五味",
+   "飲食"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l56-03"
+ },
+ {
+  "id": "p116",
+  "text": "風雨寒熱，不得虛，邪不能獨傷人",
+  "book": "靈樞",
+  "chapter": "靈樞・百病始生",
+  "plain": "風雨冷熱本身不一定傷得了人，要身體先虛了，外邪才有機可乘。",
+  "tags": [
+   "天氣",
+   "寒",
+   "熱",
+   "預防"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l66-02"
+ },
+ {
+  "id": "p117",
+  "text": "喜怒不節則傷藏",
+  "book": "靈樞",
+  "chapter": "靈樞・百病始生",
+  "plain": "喜怒沒有節制，會傷到五臟。",
+  "tags": [
+   "情緒"
+  ],
+  "source_url": "https://github.com/kanripo/KR3e0002",
+  "source_note": "原文取自漢籍リポジトリ轉錄四部叢刊本（CC BY-SA 4.0），標點由 AI 加上，未經人工校對",
+  "full_id": "l66-01"
  }
 ]

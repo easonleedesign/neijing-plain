@@ -1,5 +1,5 @@
 /* ===== 《黃帝內經》全文資料：只用來核對問答後端引用的原文，網站上沒有閱讀介面 =====
-   資料：docs/data/neijing-full.json（漢籍リポジトリ轉錄，CC BY-SA 4.0）。只有後端引用到 39 段精選以外的原文時才下載。 */
+   資料：docs/data/neijing-full.json（漢籍リポジトリ轉錄，CC BY-SA 4.0）。只有後端引用到 117 段精選以外的原文時才下載。 */
 const Full=(()=>{
   let data=null,loading=null,flat=[];
   function load(){

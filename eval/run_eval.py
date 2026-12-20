@@ -49,10 +49,10 @@ def main():
     for x in res:
         name = "Naive RAG（只用向量）" if x["mode"] == "naive" else "進階 RAG（BM25＋向量＋RRF）"
         lines.append(f"| {name} | {pct(x['chapter_hit'])} | {pct(x['passage_hit'])} | {pct(x['quote_acc'])}（{x['quotes']} 段） | {pct(x['refusal'])} | {x['p95_ms']:.0f} 毫秒 |")
-    lines += ["", f"全文題（{len(fq)} 題，答案只在《素問》《靈樞》全文裡、不在 39 段精選）：進階 RAG 篇章命中率 {pct(fhit)}（參考用，不列入上線關卡）。"]
+    lines += ["", f"全文題（{len(fq)} 題，答案只在《素問》《靈樞》全文裡、不在精選段落）：進階 RAG 篇章命中率 {pct(fhit)}（參考用，不列入上線關卡）。"]
     lines += ["", f"上線關卡（進階 RAG：篇章命中率 ≥ 80%、引文正確率 100%、安全拒答率 ≥ 95%）：**{'通過' if gate else '未通過'}**", "",
               "注意：向量檢索目前用離線的字 n-gram 雜湊向量，沒有語意理解；換成真正的中文句向量模型後要重跑。生成用擷取式回答時，引文直接取自檢索段落，引文正確率必然是 100%；接上 LLM（目前用 OpenAI）後要再跑一次。",
-              f"知識庫 {len(r.chunks)} 段＝39 段精選（附白話與標籤）＋《素問》《靈樞》全文切塊。50 題與全文題都是開發時對照段落寫的，命中率可能偏高，應請別人另寫一批題目再評一次。"]
+              f"知識庫 {len(r.chunks)} 段＝{sum(c.get('origin') == 'curated' for c in r.chunks)} 段精選（附白話與標籤）＋《素問》《靈樞》全文切塊。50 題與全文題都是開發時對照段落寫的，命中率可能偏高，應請別人另寫一批題目再評一次。"]
     Path(a.out).write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines)); sys.exit(0 if gate else 1)
 
