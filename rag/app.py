@@ -43,7 +43,10 @@ def _client_ip(request: Request) -> str:
 
 @app.get("/api/health")
 def health():
-    return {"ok": True, "chunks": len(retriever.chunks), "generator": os.environ.get("LLM_PROVIDER") or "extractive"}
+    from rag.expand import enabled as expand_on
+    return {"ok": True, "chunks": len(retriever.chunks), "generator": os.environ.get("LLM_PROVIDER") or "extractive",
+            "embedder": retriever.embedder_name, "semantic_error": retriever.sem_error,
+            "query_expand": "openai" if expand_on() else "local", "self_eval": retriever.self_eval}
 
 @app.post("/api/ask")
 def ask(body: Ask, request: Request):

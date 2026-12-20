@@ -54,4 +54,4 @@ Settings → Pages → Build and deployment：Source 選「Deploy from a branch�
 
 ## 還沒做的
 - 問答後端還沒部署。LLM 用 OpenAI API（也支援 Claude），金鑰只放後端主機；沒有設定時用擷取式回答。部署選項、型號與費用見 `DEPLOY.md`。
-- 全文與顧從德本逐字校對、《靈樞》標點人工校對、真正的中文句向量模型、LoRA 微調與 GraphRAG 列在下一階段。
+- 全文與顧從德本逐字校對、《靈樞》標點人工校對、LoRA 微調與 GraphRAG 列在下一階段。問答檢索已改用 OpenAI 語意向量與古文關鍵詞改寫，說明見 `DEPLOY.md` 第 4 節。

@@ -39,8 +39,13 @@
 免費方案閒置一段時間後會休眠，休眠後的第一題要等後端醒來，會比較慢。若 Render 不接受 Blueprint 裡的免費方案，在建立畫面改選免費方案即可。
 
 ## 4. 知識庫與向量模型
-- 《素問》全書：選定底本並確認授權後，放成每篇一個 .txt，再跑 `python -m rag.ingest --corpus 資料夾`。
-- 向量：目前是離線的字 n-gram 雜湊向量。正式版可改用開源中文句向量模型（放在後端主機，不另付費）或向量 API（依用量計費）。
+- 知識庫：39 段精選（附白話）＋《素問》《靈樞》全文（`data/neijing_fulltext.json`，CC BY-SA 4.0），共 1,555 塊，映像檔建置時由 `python -m rag.ingest` 切好。
+- 向量：
+  - 後端設了 `LLM_PROVIDER=openai` 與 `OPENAI_API_KEY` 時，啟動後會在背景用 OpenAI `text-embedding-3-small` 把 1,555 塊各算一次語意向量（約 25 萬 token，約 0.005 美元），放在記憶體裡；算好之前、或呼叫失敗時，用離線的字 n-gram 雜湊向量。
+  - Render 免費方案閒置 15 分鐘會休眠，醒來時要重算一次，每次約 0.005 美元，背景大約 10 到 30 秒。
+  - 不想用語意向量時，在 Render 環境變數設 `EMBED_BACKEND=hash`。換別的模型設 `EMBED_MODEL`。
+- 查詢改寫：檢索前用 `QUERY_MODEL`（預設 `gpt-6-luna`）把白話問題轉成 3 到 8 個古文關鍵詞（例如「睡不好」→「臥不安、目不瞑」），加進關鍵字與向量檢索。每題多一次很小的呼叫；失敗或逾時就只用本機對照表。設 `QUERY_EXPAND=off` 可關閉。
+- 自我評測：語意向量算好後，後端會用 50 題與 12 題全文題只做檢索、量命中率，並比較四個相似度門檻，自動選命中最多的一個（設 `SEM_MIN` 可固定門檻，設 `SELF_EVAL=0` 可關閉）。結果在 `/api/health` 的 `self_eval`。每次啟動約多 60 次查詢改寫與 60 次問題向量，費用不到 0.01 美元。
 
 ## 上線關卡
 `python eval/run_eval.py` 的進階 RAG 要同時達到：篇章命中率 80% 以上、引文正確率 100%、安全拒答率 95% 以上；`node safety/run_safety_tests.js` 要通過；`safety/REVIEW_CHECKLIST.md` 每一項都要有人核對。接上 OpenAI 後要再跑一次評測。

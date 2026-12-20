@@ -1,5 +1,7 @@
-"""向量化。預設用離線的「字 n-gram 雜湊向量」，不需要下載模型或 API 金鑰，方便本機與 CI 測試；
-正式版可設 EMBED_BACKEND=st 與 EMBED_MODEL（例如中文句向量模型）改用 sentence-transformers。"""
+"""向量化。預設用離線的「字 n-gram 雜湊向量」，不需要下載模型或 API 金鑰，方便本機與 CI 測試。
+EMBED_BACKEND=openai（沒設定而 LLM_PROVIDER=openai 時也會開啟）：改用 OpenAI 語意向量（EMBED_MODEL，預設 text-embedding-3-small），需要伺服器端的 OPENAI_API_KEY。
+  原文向量在後端啟動時算一次放在記憶體（rag/retrieve.py），每題只多算一次問題向量；沒有金鑰或呼叫失敗時退回雜湊向量。
+EMBED_BACKEND=st：用 sentence-transformers 本機模型（EMBED_MODEL）。"""
 import hashlib, math, os, re
 import numpy as np
 
@@ -47,6 +49,30 @@ class SentenceTransformerEmbedder:
     def encode(self, texts):
         return np.asarray(self.m.encode(list(texts), normalize_embeddings=True), dtype=np.float32)
     def state(self): return {"name": self.name}
+
+class OpenAIEmbedder:
+    """OpenAI 語意向量。只送原文與使用者問題，不送任何個人資料。"""
+    def __init__(self, model: str | None = None, batch: int = 256):
+        from openai import OpenAI
+        self.model = model or os.environ.get("EMBED_MODEL", "text-embedding-3-small")
+        self.name, self.batch = f"openai:{self.model}", batch
+        self.client = OpenAI(timeout=float(os.environ.get("EMBED_TIMEOUT", "20")), max_retries=2)
+    def fit(self, texts): return self
+    def encode(self, texts):
+        texts = [t[:2000] or " " for t in texts]
+        rows = []
+        for i in range(0, len(texts), self.batch):
+            r = self.client.embeddings.create(model=self.model, input=texts[i:i + self.batch])
+            rows += [d.embedding for d in sorted(r.data, key=lambda d: d.index)]
+        out = np.asarray(rows, dtype=np.float32)
+        out /= np.linalg.norm(out, axis=1, keepdims=True) + 1e-9
+        return out
+    def state(self): return {"name": self.name}
+
+def openai_ready() -> bool:
+    """EMBED_BACKEND 沒設定時，LLM_PROVIDER=openai 就一併用 OpenAI 語意向量（設 EMBED_BACKEND=hash 可關閉）。"""
+    backend = os.environ.get("EMBED_BACKEND") or ("openai" if os.environ.get("LLM_PROVIDER", "").lower() == "openai" else "")
+    return backend == "openai" and bool(os.environ.get("OPENAI_API_KEY"))
 
 def make_embedder(state=None):
     if os.environ.get("EMBED_BACKEND") == "st":

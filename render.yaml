@@ -19,5 +19,11 @@ services:
         value: https://easonleedesign.github.io
       - key: DAILY_LIMIT
         value: "20"
+      - key: EMBED_BACKEND
+        value: openai
+      - key: EMBED_MODEL
+        value: text-embedding-3-small
+      - key: QUERY_MODEL
+        value: gpt-6-luna
       - key: OPENAI_API_KEY
         sync: false
