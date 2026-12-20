@@ -7,6 +7,18 @@ from neijing_core.search import Bm25Index, expand_tags, tokens, SEASONS
 from rag.embed import make_embedder
 from rag.ingest import INDEX, doc_text
 
+# 白話詞 → 古文常用字，讓全文段落（沒有白話與標籤）也能被關鍵字找到
+CLASSICAL = {"做夢": "夢", "夢": "夢", "睡不著": "不瞑 不臥 目不瞑", "失眠": "不瞑 不臥", "睡覺": "臥 寐", "睡": "臥 寐",
+             "打哈欠": "欠", "哈欠": "欠", "噴嚏": "嚏", "打嗝": "噦", "嘆氣": "太息", "嘆息": "太息", "生氣": "怒",
+             "發怒": "怒", "害怕": "恐 懼", "憂愁": "憂", "傷心": "悲", "流口水": "涎", "口水": "涎", "眼淚": "泣 淚",
+             "耳鳴": "耳鳴", "頭痛": "頭痛", "老人": "老", "變老": "老 衰", "年紀": "歲 年", "膽": "膽", "胃": "胃",
+             "營衛": "營衛", "針灸": "鍼 灸", "針": "鍼", "扎針": "刺 鍼", "穴位": "穴 腧", "經絡": "經脈 絡",
+             "流汗": "汗", "出汗": "汗", "口渴": "渴", "肚子": "腹", "喝酒": "酒", "吃太飽": "飽 飲食", "體質": "形 人", "臟腑": "藏府 十二藏", "內臟": "藏", "月經": "天癸 月事", "活到": "壽 天年", "長壽": "壽 天年",
+             "壽命": "壽 天年", "哈": "欠"}
+
+def classical_terms(q: str) -> str:
+    return " ".join(v for k, v in CLASSICAL.items() if k in q)
+
 class Retriever:
     def __init__(self, index_dir: Path = INDEX):
         self.chunks = json.loads((index_dir / "chunks.json").read_text(encoding="utf-8"))
@@ -20,9 +32,10 @@ class Retriever:
 
     def _keyword(self, q):
         tags = expand_tags(q)
-        base = self.bm25.scores(q + " " + " ".join(tags))
+        extra = classical_terms(q)
+        base = self.bm25.scores(q + " " + " ".join(tags) + " " + extra)
         qs = [x for x in SEASONS if x in tags]
-        qb = {t for t in tokens(q) if len(t) == 2}
+        qb = {t for t in tokens(q) if len(t) == 2} | {t for t in tokens(extra) if t.strip()}
         out = []
         for i, c in enumerate(self.chunks):
             hit = sum(1 for g in c["tags"] if g in tags)

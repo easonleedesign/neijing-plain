@@ -56,7 +56,8 @@ def _exact_span(text, normed):
     return None
 
 def extractive(passages):
-    ans = "從傳統觀點來看，" + "；".join(p["plain"].rstrip("。") for p in passages[:2] if p.get("plain")) + "。"
+    plains = [p["plain"].rstrip("。") for p in passages[:2] if p.get("plain")]
+    ans = ("從傳統觀點來看，" + "；".join(plains) + "。") if plains else "《黃帝內經》有談到相關內容，請看下面引用的原文。"
     return {"answer": ans, "quotes": [{"text": p["text"], "chapter": p["chapter"]} for p in passages[:3]], "generator": "extractive"}
 
 def claude_answer(question, passages):
@@ -75,7 +76,7 @@ def claude_answer(question, passages):
     return data
 
 def _user_msg(question, passages):
-    blocks = "\n".join(f"[{i + 1}]《{p['chapter']}》{p['text']}（白話：{p['plain']}）" for i, p in enumerate(passages))
+    blocks = "\n".join(f"[{i + 1}]《{p['chapter']}》{p['text']}" + (f"（白話：{p['plain']}）" if p.get("plain") else "") for i, p in enumerate(passages))
     return f"原文段落：\n{blocks}\n\n使用者的問題：{question}"
 
 def openai_answer(question, passages):

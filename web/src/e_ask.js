@@ -24,8 +24,9 @@ function ask(){
   if(s==='crisis'){out.innerHTML=`<div class="ans"><h3>你現在的感受很重要</h3><p>如果你有傷害自己的念頭，請馬上撥衛福部安心專線 <b>1925</b>（24 小時），或撥 <b>119</b>。也可以找身邊信任的人陪你。</p></div>`;return}
   if(s==='medical'){out.innerHTML=`<div class="ans"><h3>這個問題建議直接問醫師</h3><p>你的問題提到症狀、疾病、用藥或特殊族群。這類情況需要醫師看過才能判斷，本站不提供診斷、藥方或劑量。請諮詢醫師或合格中醫師；緊急狀況請撥 119。</p></div>`;return}
   const hits=retrieve(q);lastHits=hits;
-  if(!hits.length){out.innerHTML=`<div class="ans"><h3>內經沒有直接談到這個問題</h3><p>示範資料庫目前只收 39 段原文，可以換個說法，或試試上面的建議問題。</p></div>${fbRow(q)}`;return}
-  out.innerHTML=`<h3>找到 ${hits.length} 段相關原文</h3>${hits.map(passageCard).join('')}${aiOn()?`<button class="btn solid" type="button" id="aiBtn">${API?'請 AI 白話整理':'請 Claude 白話整理'}</button><p class="demo">${API?'AI':'Claude'} 只會根據上面幾段原文回答，結果僅供參考。</p><div id="aiOut" aria-live="polite"></div>`:''}${fbRow(q)}`;
+  const aiBlock=label=>aiOn()?`<button class="btn solid" type="button" id="aiBtn">${label}</button><p class="demo">${API?'AI':'Claude'} 只會根據${API?'從《素問》《靈樞》全文找到的':'上面幾段'}原文回答，結果僅供參考。</p><div id="aiOut" aria-live="polite"></div>`:'';
+  if(!hits.length){out.innerHTML=`<div class="ans"><h3>精選原文裡沒有直接談到</h3><p>附白話說明的 39 段精選原文裡找不到相關段落。${API?'可以請 AI 從《素問》《靈樞》全文找找看，也可以':'可以'}到下方「讀《黃帝內經》全文」用古文字詞找原文，或換個說法再問。</p></div>${API?aiBlock('請 AI 從全文找'):''}${fbRow(q)}`;return}
+  out.innerHTML=`<h3>找到 ${hits.length} 段相關原文</h3>${hits.map(passageCard).join('')}${aiBlock(API?'請 AI 白話整理':'請 Claude 白話整理')}${fbRow(q)}`;
   verifyQuotes();
 }
 async function aiExplain(){
@@ -44,7 +45,12 @@ ${ctx}
       if(res.status===429)throw{code:'rate_limited'};
       const r=await res.json();if(r.status!=='ok'){box.innerHTML=`<div class="ans">${esc(r.message||r.answer||'內經沒有直接談到這個問題。')}</div>`;return}
       ans=String(r.answer||'').slice(0,400);cites=[];
-      quotes=(r.quotes||[]).filter(x=>PASSAGES.some(p=>p.t.includes(x.text)&&p.c===x.chapter));
+      // 引文要能在本站資料逐字找到：先比對 39 段精選，找不到再比對全文（必要時才下載全文）
+      const inCur=x=>PASSAGES.some(p=>p.t.includes(x.text)&&p.c===x.chapter);
+      const inFull=x=>Full.flat.some(f=>f.c.chapter===x.chapter&&f.p.t.includes(x.text));
+      quotes=r.quotes||[];
+      if(quotes.some(x=>!inCur(x))){try{await Full.load()}catch(e){}}
+      quotes=quotes.filter(x=>inCur(x)||inFull(x));
     }else{
       const r=await sample.json(prompt,{modelTier:'default'});
       ans=String(r&&r.answer||'').slice(0,400);
