@@ -283,3 +283,5 @@ main section.on{animation:fx-in .3s ease-out}
 .fx-jump p{margin:0;flex:1 1 12em}
 @media(min-width:861px){.fx-jump .btn{display:none}}
 .fb-msg{color:var(--accent);font-weight:700}
+/* 桌機：「全部穴位」清單在右欄時與上方內容留出間距 */
+.mside>#b3all{margin-top:var(--s5);padding-top:var(--s3);border-top:1px solid var(--line)}

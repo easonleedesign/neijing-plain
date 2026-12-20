@@ -139,9 +139,16 @@ function show3D(n,{from}={}){
   if(!Body3D.ready){FX.toast('3D 人體還在載入，請稍等一下再點');return}
   if(n)Body3D.select(n);else Body3D.overview();
   if(from&&from.classList.contains('btn')&&n)FX.done(from,'3D 示範中',1600);
-  const moved=FX.toTop(cv&&cv.offsetParent?cv:box);setTimeout(()=>FX.flash(box),moved&&!FX.reduce()?380:0);
+  // 桌機上 3D 人體固定在左欄：已完整在畫面上就不捲動，只亮一下
+  const tgt=cv&&cv.offsetParent?cv:box,r=tgt.getBoundingClientRect(),hb=(document.querySelector('header')||{getBoundingClientRect:()=>({bottom:0})}).getBoundingClientRect().bottom;
+  const moved=r.top>=hb-2&&r.bottom<=innerHeight+2?false:FX.toTop(tgt);setTimeout(()=>FX.flash(box),moved&&!FX.reduce()?380:0);
   FX.say(n?`3D 人體正在示範${n}怎麼找`:'回到全身')}
 document.addEventListener('click',e=>{const r=e.target.closest('[data-b3replay]');if(r)show3D(r.dataset.b3replay,{from:r});if(e.target.closest('[data-b3back]'))show3D(null)});
 $('b3chips').innerHTML=AREAS.map(a=>`<div class="b3grp"><span>${esc(a.label)}</span>${a.pts.map(n=>`<button class="chip sm" type="button" data-p="${n}">${n}</button>`).join('')}</div>`).join('');
+// 桌機：「全部穴位」清單放右欄，左欄只留 3D 人體與說明，左欄才夠短、能一直固定在畫面上；手機放回 3D 人體下方
+const b3Wide=matchMedia('(min-width: 861px)');
+function placeB3All(){const d=$('b3all'),side=document.querySelector('#v-meridian .mside');if(!d||!side)return;
+  if(b3Wide.matches){if(d.parentElement!==side)side.append(d)}else if(d.parentElement!==$('meridianBody'))$('meridianBody').append(d)}
+placeB3All();b3Wide.addEventListener?b3Wide.addEventListener('change',placeB3All):b3Wide.addListener(placeB3All);
 $('b3chips').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)show3D(b.dataset.p,{from:b})});
 $('points').addEventListener('click',e=>{const b=e.target.closest('[data-find]');if(b)show3D(b.dataset.find,{from:b})});
