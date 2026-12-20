@@ -20,7 +20,7 @@ class Retriever:
         self.bm25 = Bm25Index([doc_text(c) for c in self.chunks])
         self.sem_emb, self.sem_vecs, self.sem_error, self._qcache = None, None, None, {}
         self.self_eval = None
-        self.sem_min = float(os.environ.get("SEM_MIN", "0.42"))   # 語意向量相似度門檻（只靠向量收進來的段落）
+        self.sem_min = float(os.environ.get("SEM_MIN", "0.48"))   # 語意向量相似度門檻（只靠向量收進來的段落）
         self.reranker = None
         if os.environ.get("RERANK_MODEL"):   # 選用：cross-encoder 重排序
             from sentence_transformers import CrossEncoder
@@ -35,7 +35,7 @@ class Retriever:
             e = embedder or OpenAIEmbedder()
             v = e.encode([doc_text(c) for c in self.chunks])
             self.sem_emb, self.sem_vecs = e, v
-            if os.environ.get("SELF_EVAL", "1") == "1":
+            if os.environ.get("SELF_EVAL", "0") == "1":
                 from rag.selfeval import run
                 self.self_eval = run(self)
         except Exception as err:          # 不把錯誤細節回給使用者，只留類別名稱
