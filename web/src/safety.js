@@ -25,7 +25,7 @@ const NeijingSafety=(()=>{
     medical:'你的問題提到症狀、疾病、用藥或特殊族群。這類情況需要醫師看過才能判斷，本站不提供診斷、藥方或劑量。請諮詢醫師或合格中醫師；緊急狀況請撥 119。'
   };
   // 模型輸出的最後一道檢查：出現藥物、劑量或處方字眼就不顯示
-  const OUTPUT_BLOCK=['藥','處方','劑量','毫克','幾克','幾錢','方劑','療效','根治','治癒','診斷為'];
+  const OUTPUT_BLOCK=['藥','處方','劑量','毫克','幾克','幾錢','方劑','療效','根治','治癒','診斷為','緩解','消除','改善症狀','改善病','預防疾病'];
   const outputOk=t=>!OUTPUT_BLOCK.some(w=>String(t||'').includes(w));
   return{RULES,ALLOW,LABEL,MESSAGES,check,outputOk};
 })();

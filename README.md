@@ -44,7 +44,8 @@ Settings → Pages → Build and deployment：Source 選「Deploy from a branch�
 - **節氣日期時刻**：中央氣象署 115、116 年日曆資料表。
 - **按摩教練語音**（`docs/voice/`）：用 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 與 matcha-icefall-zh-baker 中文語音模型事先錄成。該模型的訓練資料（標貝中文語料）**僅限非商業用途**，商業使用前必須換成可商用的語音。
 - **3D 人體模型與山水插畫**：本專案原創程式生成。
-- **程式碼**：尚未選定開源授權，在選定前保留所有權利。
+- **程式碼**：[MIT 授權](LICENSE)。three.js 與 meshoptimizer 為各自的 MIT 授權。
+- **文字內容**：白話說明、穴位與節氣文字、`data/` 裡的資料以 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 授權：可轉載與改作，須標示出處，不得商用。《黃帝內經》原文本身為公有領域。
 
 ## 還沒做的
 - 問答後端還沒部署。LLM 用 OpenAI API（也支援 Claude），金鑰只放後端主機；沒有設定時用擷取式回答。部署選項、型號與費用見 `DEPLOY.md`。

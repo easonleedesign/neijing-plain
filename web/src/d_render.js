@@ -140,7 +140,7 @@ function renderState(){
   $('stOut').innerHTML=`<h3>${esc(s.label)}</h3>
   <div class="meter" aria-label="寒熱傾向示意"><span>偏寒</span><div class="bar"><i style="left:${s.heat}%"></i></div><span>偏熱</span></div>
   <div class="rows">
-    <div class="row"><b>傳統分類</b><span>${esc(s.type)}</span></div>
+    <div class="row"><b>傳統常見說法</b><span>${esc(s.type)}（不是體質診斷）</span></div>
     <div class="row"><b>相關臟腑</b><span>${esc(s.organs)}・五行屬 ${els}</span></div>
     <div class="row"><b>常見原因</b><span><span class="tag">中醫觀點</span>${esc(s.why)}</span></div>
     <div class="row"><b>可以這樣做</b><ul>${s.tips.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
