@@ -25,7 +25,7 @@ function ask(){
   if(s==='medical'){out.innerHTML=`<div class="ans"><h3>這個問題建議直接問醫師</h3><p>你的問題提到症狀、疾病、用藥或特殊族群。這類情況需要醫師看過才能判斷，本站不提供診斷、藥方或劑量。請諮詢醫師或合格中醫師；緊急狀況請撥 119。</p></div>`;return}
   const hits=retrieve(q);lastHits=hits;
   const aiBlock=label=>aiOn()?`<button class="btn solid" type="button" id="aiBtn">${label}</button><p class="demo">${API?'AI':'Claude'} 只會根據${API?'從《素問》《靈樞》全文找到的':'上面幾段'}原文回答，結果僅供參考。</p><div id="aiOut" aria-live="polite"></div>`:'';
-  if(!hits.length){out.innerHTML=`<div class="ans"><h3>精選原文裡沒有直接談到</h3><p>附白話說明的 39 段精選原文裡找不到相關段落。${API?'可以請 AI 從《素問》《靈樞》全文找找看，也可以':'可以'}到下方「讀《黃帝內經》全文」用古文字詞找原文，或換個說法再問。</p></div>${API?aiBlock('請 AI 從全文找'):''}${fbRow(q)}`;return}
+  if(!hits.length){out.innerHTML=`<div class="ans"><h3>精選原文裡沒有直接談到</h3><p>附白話說明的 39 段精選原文裡找不到相關段落。${API?'可以請 AI 從《素問》《靈樞》全文找找看，或':'可以'}換個說法再問，也可以試試上面的建議問題。</p></div>${API?aiBlock('請 AI 從全文找'):''}${fbRow(q)}`;return}
   out.innerHTML=`<h3>找到 ${hits.length} 段相關原文</h3>${hits.map(passageCard).join('')}${aiBlock(API?'請 AI 白話整理':'請 Claude 白話整理')}${fbRow(q)}`;
   verifyQuotes();
 }

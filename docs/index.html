@@ -391,20 +391,6 @@ body.cardstage .herocard>*{position:relative;z-index:1}
 .pagehead .mist{width:fit-content;max-width:100%}
 .pagehead h1>span{display:inline-block;white-space:nowrap}
 
-/* 讀全文 */
-#tool-full{margin-top:var(--s6)}
-.fpick{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s2);align-items:center;margin-top:var(--s2)}
-.fpick label{display:flex;align-items:center;gap:var(--s1);font-size:15px;color:var(--soft)}
-.fpick select{min-height:44px;font-size:16px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.05));color:var(--ink);max-width:62vw}
-#fullOut{margin-top:var(--s3)}
-#fullOut h3{margin-top:var(--s3)}
-.fch .fp{padding:var(--s1) 0;border-bottom:1px solid var(--line);scroll-margin-top:96px}
-.fch .fp:last-of-type{border-bottom:0}
-.fch .fp.hl{background:light-dark(rgba(255,240,200,.45),rgba(255,240,200,.08))}
-.fch .quote{font-size:18px}
-.fdiff{font-size:13px;line-height:1.7;color:var(--soft);margin:0 0 var(--s1)}
-#fullOut mark{background:light-dark(rgba(255,220,120,.6),rgba(255,220,120,.25));color:inherit;padding:0 1px;border-radius:2px}
-.lnk{background:none;border:0;padding:0;font:inherit;color:var(--accent);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:24px}
 
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -600,21 +586,6 @@ body.cardstage .herocard>*{position:relative;z-index:1}
   <div class="chips" style="margin-top:12px" id="sugg"></div>
   <p class="demo" id="modeNote">先比對 39 段附白話說明的精選原文；按「請 AI 白話整理」時，後端會從《素問》《靈樞》全部 162 篇裡找相關段落，只根據找到的原文回答，引用的原文會逐字核對。</p>
   <div class="answer" id="answer" aria-live="polite"></div>
-  <div id="tool-full">
-    <h2 id="full">讀《黃帝內經》全文</h2>
-    <p class="lead">《素問》《靈樞》各 81 篇原文都在這裡。可以找字句，也可以一篇一篇讀。</p>
-    <form class="ask" id="fullForm">
-      <input id="fq" name="fq" type="text" placeholder="找原文字句，例如：恬惔虛無" aria-label="要找的原文字句" autocomplete="off">
-      <button class="btn solid" type="submit">找</button>
-    </form>
-    <div class="fpick">
-      <label>書<select id="fBook" aria-label="選書"><option value="素問">素問</option><option value="靈樞">靈樞</option></select></label>
-      <label>篇<select id="fCh" aria-label="選篇" disabled><option>載入後可選</option></select></label>
-      <button class="btn" type="button" id="fOpen">讀這篇</button>
-    </div>
-    <div id="fullOut" aria-live="polite"></div>
-    <p class="demo">全文轉錄來自<a href="https://www.kanripo.org/">漢籍リポジトリ</a>，以 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 授權；本站的分段、標點與比對標註同樣以 CC BY-SA 4.0 授權。《素問》每段都和四部叢刊本對過用字；《靈樞》原本沒有標點，標點由 AI 加上，未經人工校對。兩書都還沒與顧從德本逐字校對。</p>
-  </div>
   <svg class="cloud" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div id="tool-check">
     <h2 id="check">轉傳的養生文，查查看</h2>
@@ -632,7 +603,7 @@ body.cardstage .herocard>*{position:relative;z-index:1}
   <p class="lead">「黃帝內經說人話」是一個 MVP 原型，以《黃帝內經》原文與官方節氣資料為知識底，用白話整理傳統養生觀念。它是「AI 說人話」系列的一部分。</p>
   <div class="cols">
     <div class="card"><h3>三條規則</h3><p>一、不做診斷、不開處方、不給劑量。<br>二、每句建議都標「傳統觀點」並附原文篇名。<br>三、節氣日期只用官方資料表，不讓程式或模型推算。</p></div>
-    <div class="card"><h3>原文怎麼用</h3><p>《黃帝內經》原文為公有領域。精選的 39 段附本站自撰的白話說明；「讀全文」收《素問》《靈樞》全部 162 篇，轉錄來自漢籍リポジトリ（CC BY-SA 4.0）。各版本用字略有差異（例如「此謂」與「此為」），本站標出與四部叢刊本不同的地方，還沒與顧從德本逐字校對。</p></div>
+    <div class="card"><h3>原文怎麼用</h3><p>《黃帝內經》原文為公有領域。精選的 39 段附本站自撰的白話說明；問答的 AI 整理會從《素問》《靈樞》全部 162 篇找原文，全文轉錄來自漢籍リポジトリ（CC BY-SA 4.0）。各版本用字略有差異（例如「此謂」與「此為」），本站標出與四部叢刊本不同的地方，還沒與顧從德本逐字校對。</p></div>
     <div class="card"><h3>還沒做的</h3><p>全文與顧從德本逐字校對、《靈樞》標點人工校對、真正的中文句向量模型。穴位與白話內容上線前需請中醫師審稿。</p></div>
   </div>
   <h3 style="margin-top:28px">資料來源</h3>
@@ -648,7 +619,7 @@ body.cardstage .herocard>*{position:relative;z-index:1}
     <li><a href="https://github.com/k2-fsa/sherpa-onnx">sherpa-onnx</a> 與 matcha-icefall-zh-baker 中文語音模型：辦公室按摩教練的語音事先用它錄成音檔。模型的訓練資料（標貝中文語料）限非商業用途，正式上線前需換成可商用的語音。</li>
   </ul>
   <p class="demo">節氣資料涵蓋 2026 年 1 月 5 日至 2027 年 12 月 31 日，其他日期顯示「尚未匯入」。節氣插畫與頁首 3D 水墨山水（亭、塔、小舟、雲霧）皆為本站原創，3D 以開源的 three.js r128（MIT 授權）繪製；當令食材依台灣產季概略整理；身體狀態對應、穴位位置與按法為本站自撰白話，上線前需請中醫師審稿。</p>
-  <p class="demo">授權：程式碼採 MIT 授權；白話說明、穴位與節氣文字採 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>，轉載請標示出處，不得商用。「讀全文」的《黃帝內經》全文資料（轉錄、分段、標點與比對標註）來自漢籍リポジトリ並經本站改作，採 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>，轉載須標示出處並以相同授權分享。《黃帝內經》古文本身為公有領域。</p>
+  <p class="demo">授權：程式碼採 MIT 授權；白話說明、穴位與節氣文字採 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>，轉載請標示出處，不得商用。問答檢索用的《黃帝內經》全文資料（轉錄、分段、標點與比對標註）來自漢籍リポジトリ並經本站改作，採 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>，轉載須標示出處並以相同授權分享。《黃帝內經》古文本身為公有領域。</p>
 </div></section>
 </main>
 
@@ -2371,7 +2342,7 @@ function ask(){
   if(s==='medical'){out.innerHTML=`<div class="ans"><h3>這個問題建議直接問醫師</h3><p>你的問題提到症狀、疾病、用藥或特殊族群。這類情況需要醫師看過才能判斷，本站不提供診斷、藥方或劑量。請諮詢醫師或合格中醫師；緊急狀況請撥 119。</p></div>`;return}
   const hits=retrieve(q);lastHits=hits;
   const aiBlock=label=>aiOn()?`<button class="btn solid" type="button" id="aiBtn">${label}</button><p class="demo">${API?'AI':'Claude'} 只會根據${API?'從《素問》《靈樞》全文找到的':'上面幾段'}原文回答，結果僅供參考。</p><div id="aiOut" aria-live="polite"></div>`:'';
-  if(!hits.length){out.innerHTML=`<div class="ans"><h3>精選原文裡沒有直接談到</h3><p>附白話說明的 39 段精選原文裡找不到相關段落。${API?'可以請 AI 從《素問》《靈樞》全文找找看，也可以':'可以'}到下方「讀《黃帝內經》全文」用古文字詞找原文，或換個說法再問。</p></div>${API?aiBlock('請 AI 從全文找'):''}${fbRow(q)}`;return}
+  if(!hits.length){out.innerHTML=`<div class="ans"><h3>精選原文裡沒有直接談到</h3><p>附白話說明的 39 段精選原文裡找不到相關段落。${API?'可以請 AI 從《素問》《靈樞》全文找找看，或':'可以'}換個說法再問，也可以試試上面的建議問題。</p></div>${API?aiBlock('請 AI 從全文找'):''}${fbRow(q)}`;return}
   out.innerHTML=`<h3>找到 ${hits.length} 段相關原文</h3>${hits.map(passageCard).join('')}${aiBlock(API?'請 AI 白話整理':'請 Claude 白話整理')}${fbRow(q)}`;
   verifyQuotes();
 }
@@ -2440,94 +2411,17 @@ window.__neijing.verifyQuotes=verifyQuotes;
 new MutationObserver(()=>{clearTimeout(verifyQuotes.t);verifyQuotes.t=setTimeout(()=>verifyQuotes(),300)}).observe(document.querySelector('main')||document.body,{childList:true,subtree:true});
 setTimeout(()=>verifyQuotes(),800);
 
-/* ===== 《黃帝內經》全文：找字句與逐篇閱讀 =====
-   資料：docs/data/neijing-full.json（漢籍リポジトリ轉錄，CC BY-SA 4.0）。約 600 KB，只在使用者打開全文或搜尋時才下載。 */
+/* ===== 《黃帝內經》全文資料：只用來核對問答後端引用的原文，網站上沒有閱讀介面 =====
+   資料：docs/data/neijing-full.json（漢籍リポジトリ轉錄，CC BY-SA 4.0）。只有後端引用到 39 段精選以外的原文時才下載。 */
 const Full=(()=>{
   let data=null,loading=null,flat=[];
-  const P=/[，。、；：？！\s「」『』《》〈〉・,.;:!?]/g;
-  const strip=s=>String(s||'').replace(P,'');
   function load(){
     if(data)return Promise.resolve(data);
     if(!loading)loading=fetch('data/neijing-full.json').then(r=>{if(!r.ok)throw new Error('load');return r.json()}).then(d=>{
-      data=d;flat=[];
-      d.books.forEach(b=>b.chapters.forEach(c=>c.paras.forEach((p,i)=>flat.push({b:b.book,c,p,i,s:strip(p.t)}))));
-      return d}).catch(e=>{loading=null;throw e});
+      data=d;flat=[];d.books.forEach(b=>b.chapters.forEach(c=>c.paras.forEach(p=>flat.push({c,p}))));return d}).catch(e=>{loading=null;throw e});
     return loading;
   }
-  const VAR={'隂':'陰','脉':'脈','爲':'為','内':'內','虚':'虛','黄':'黃','温':'溫','絶':'絕','眞':'真','徳':'德','嵗':'歲','歳':'歲','鍼':'鍼','针':'鍼','針':'鍼'};
-  const normQ=q=>strip(q).split('').map(ch=>VAR[ch]||ch).join('');
-  // 找字句：忽略標點；回傳最多 n 筆
-  function find(q,n=40){
-    const k=normQ(q);if(k.length<2)return{k,hits:[],total:0};
-    const hits=[];let total=0;
-    for(const x of flat){let at=x.s.indexOf(k);if(at<0)continue;total++;if(hits.length<n)hits.push({...x,at})}
-    return{k,hits,total};
-  }
-  // 在含標點的原文上標出命中位置（以去標點後的位置換算）
-  function mark(t,k){
-    let si=0,start=-1,end=-1;const s=strip(t),at=s.indexOf(k);if(at<0)return esc(t);
-    for(let i=0;i<t.length;i++){if(String(t[i]).replace(P,'')==='')continue;if(si===at)start=i;si++;if(si===at+k.length){end=i+1;break}}
-    if(start<0||end<0)return esc(t);
-    return esc(t.slice(0,start))+'<mark>'+esc(t.slice(start,end))+'</mark>'+esc(t.slice(end));
-  }
-  function snippet(t,k){
-    const s=strip(t),at=s.indexOf(k);if(t.length<=90)return mark(t,k);
-    // 粗略換算：取命中附近約 80 字
-    let si=0,pos=0;for(let i=0;i<t.length;i++){if(String(t[i]).replace(P,'')!==''){if(si===at){pos=i;break}si++}}
-    const a=Math.max(0,pos-30),b=Math.min(t.length,pos+k.length+50);
-    return(a>0?'…':'')+mark(t.slice(a,b),k)+(b<t.length?'…':'');
-  }
-  const statusTag=p=>p.x==='diff'?`<p class="fdiff">與四部叢刊本用字不同：${(p.d||[]).map(d=>`「${esc(d[0]||'（無）')}」作「${esc(d[1]||'（無）')}」`).join('、')}</p>`:
-    p.x==='none'?'<p class="fdiff">四部叢刊轉錄本找不到這段，無法比對。</p>':'';
-  function chapterHTML(book,c){
-    const meta=data.meta.books[book];
-    const top=book==='靈樞'?'<p class="demo"><span class="tag">AI 標點</span>這篇的標點與分段由 AI 加上，程式檢查過沒有改動任何字，但還沒經過人工校對。</p>':
-      '<p class="demo"><span class="tag">比對</span>每段都和四部叢刊本對過用字（異體字不算差異），還沒與顧從德本逐字校對。</p>';
-    return`<div class="fch"><h3>《${esc(book)}・${esc(c.title)}》</h3>${top}${c.note?`<p class="warn">${esc(c.note)}</p>`:''}
-      ${c.paras.map(p=>`<div class="fp" id="fp-${p.id}"><p class="quote" data-src="full" data-fid="${p.id}">${esc(p.t)}</p>${book==='素問'?statusTag(p):''}</div>`).join('')}
-      <p class="cite">出處：<a class="ctx" href="${meta.source}" target="_blank" rel="noopener">漢籍リポジトリ（${esc(book)}）</a>・<a class="ctx" href="${data.meta.license_url}" target="_blank" rel="noopener">CC BY-SA 4.0</a></p></div>`;
-  }
-  return{load,find,mark,snippet,chapterHTML,strip,get data(){return data},get flat(){return flat}};
-})();
-window.__neijing.Full=Full;
-
-(()=>{
-  const out=$('fullOut'),bookSel=$('fBook'),chSel=$('fCh');
-  const fail=()=>{out.innerHTML='<div class="ans">全文載入失敗，請檢查網路後再試一次。</div>'};
-  function fillChapters(){
-    const b=Full.data.books.find(x=>x.book===bookSel.value);
-    chSel.innerHTML=b.chapters.map(c=>`<option value="${c.n}">${c.n}・${esc(c.name)}</option>`).join('');
-  }
-  let ready=false;
-  async function ensure(){if(ready)return true;out.innerHTML='<p class="demo">正在載入全文（約 600 KB）…</p>';
-    try{await Full.load();fillChapters();chSel.disabled=false;ready=true;out.innerHTML='';return true}catch(e){fail();return false}}
-  async function openCh(book,n,fid){
-    if(!await ensure())return;
-    bookSel.value=book;fillChapters();chSel.value=String(n);
-    const c=Full.data.books.find(x=>x.book===book).chapters.find(x=>x.n===+n);if(!c)return;
-    out.innerHTML=Full.chapterHTML(book,c)+'<div class="daynav"><button class="btn" type="button" data-step="-1">上一篇</button><button class="btn" type="button" data-step="1">下一篇</button></div>';
-    const el=fid&&document.getElementById('fp-'+fid);(el||out).scrollIntoView({behavior:'smooth',block:'start'});
-    if(el)el.classList.add('hl');
-  }
-  async function search(){
-    const q=$('fq').value.trim();if(!q)return;if(!await ensure())return;
-    const r=Full.find(q);
-    if(r.k.length<2){out.innerHTML='<div class="ans">請至少輸入兩個字。</div>';return}
-    if(!r.total){out.innerHTML=`<div class="ans"><h3>全文裡找不到「${esc(q)}」</h3><p>原文是古文，可以改用古文常見的字詞，例如「臥」代替「睡」、「怒」代替「生氣」。也可以到上面用白話提問。</p></div>`;return}
-    out.innerHTML=`<h3>在全文找到 ${r.total} 段${r.total>r.hits.length?`，先列出前 ${r.hits.length} 段`:''}</h3>`+
-      r.hits.map(h=>`<div class="ans"><p class="quote" data-src="full">${Full.snippet(h.p.t,r.k)}</p><p class="cite">《${esc(h.b)}・${esc(h.c.name)}》・<button class="lnk" type="button" data-open="${esc(h.b)}|${h.c.n}|${h.p.id}">讀這一篇</button></p></div>`).join('');
-  }
-  $('fullForm').addEventListener('submit',e=>{e.preventDefault();search()});
-  bookSel.addEventListener('change',async()=>{if(await ensure())fillChapters()});
-  bookSel.addEventListener('focus',ensure,{once:true});chSel.addEventListener('focus',ensure,{once:true});
-  $('fOpen').addEventListener('click',()=>openCh(bookSel.value,chSel.value||1));
-  out.addEventListener('click',e=>{
-    const o=e.target.closest('[data-open]');if(o){const[b,n,id]=o.dataset.open.split('|');openCh(b,n,id);return}
-    const s=e.target.closest('[data-step]');if(s){const b=Full.data.books.find(x=>x.book===bookSel.value);let n=+chSel.value+ +s.dataset.step;
-      if(n<1||n>b.chapters.length){const ob=Full.data.books.find(x=>x.book!==bookSel.value);if(!ob)return;openCh(ob.book,n<1?ob.chapters.length:1);return}
-      openCh(bookSel.value,n)}
-  });
-  window.__neijing.openFull=openCh;
+  return{load,get flat(){return flat}};
 })();
 
 window.__body=Body3D;window.__hero=Hero;window.__paint=Paint;window.__themes=THEMES;

@@ -231,17 +231,3 @@ body.cardstage .herocard>*{position:relative;z-index:1}
 .pagehead .mist{width:fit-content;max-width:100%}
 .pagehead h1>span{display:inline-block;white-space:nowrap}
 
-/* 讀全文 */
-#tool-full{margin-top:var(--s6)}
-.fpick{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s2);align-items:center;margin-top:var(--s2)}
-.fpick label{display:flex;align-items:center;gap:var(--s1);font-size:15px;color:var(--soft)}
-.fpick select{min-height:44px;font-size:16px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:light-dark(rgba(255,255,255,.7),rgba(255,255,255,.05));color:var(--ink);max-width:62vw}
-#fullOut{margin-top:var(--s3)}
-#fullOut h3{margin-top:var(--s3)}
-.fch .fp{padding:var(--s1) 0;border-bottom:1px solid var(--line);scroll-margin-top:96px}
-.fch .fp:last-of-type{border-bottom:0}
-.fch .fp.hl{background:light-dark(rgba(255,240,200,.45),rgba(255,240,200,.08))}
-.fch .quote{font-size:18px}
-.fdiff{font-size:13px;line-height:1.7;color:var(--soft);margin:0 0 var(--s1)}
-#fullOut mark{background:light-dark(rgba(255,220,120,.6),rgba(255,220,120,.25));color:inherit;padding:0 1px;border-radius:2px}
-.lnk{background:none;border:0;padding:0;font:inherit;color:var(--accent);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:24px}
