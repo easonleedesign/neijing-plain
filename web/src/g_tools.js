@@ -101,11 +101,8 @@ function hp3dShow(pts){const ok=!!(pts&&pts.length);$('hpPtsBox').hidden=!ok;$('
   if(typeof Body3D==='undefined'||!Body3D.ready)return;Body3D.emphasize(ok?pts:null,'meridian');Body3D.overview()}
 // 點穴位：3D 人體帶過去並亮一下；按鈕本身也短暫顯示「示範中」
 document.getElementById('v-meridian').addEventListener('click',e=>{
-  if(e.target.closest('[data-b3see]')){FX.toTop($('meridianBody'));FX.flash($('meridianBody'));return}
-  const b=e.target.closest('[data-find3]');if(!b||typeof Body3D==='undefined'||!Body3D.ready)return;Body3D.select(b.dataset.find3);
-  $('meridianBody').querySelectorAll('[data-find3]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.find3===b.dataset.find3));
-  if(b.classList.contains('btn'))FX.done(b,`3D 示範中`,1600);
-  const moved=FX.toTop($('meridianBody'));setTimeout(()=>FX.flash($('meridianBody')),moved&&!FX.reduce()?350:0);FX.say(`3D 人體正在示範${b.dataset.find3}怎麼找`)});
+  if(e.target.closest('[data-b3see]')){const cv=$('body3d');FX.toTop(cv&&cv.offsetParent?cv:$('meridianBody'));FX.flash($('meridianBody'));return}
+  const b=e.target.closest('[data-find3]');if(b&&typeof show3D==='function')show3D(b.dataset.find3,{from:b})});
 $('hpGo').addEventListener('click',hpRender);
 $('hpAI').addEventListener('click',async()=>{
   if(!sampleFn||!hpLast)return;const b=$('hpAI');FX.busy(b,true,'整理中…');const stop=FX.wait($('hpAIOut'),'Claude 正在整理');FX.peek($('hpAIOut'));

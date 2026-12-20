@@ -132,7 +132,16 @@ function showPanel(n,el){const p=PT[n],a=Body3D.steps(n);
    <details class="more tight"><summary>為什麼按這裡、怎麼量指寬</summary><div><dl class="b3dl"><dt>為什麼</dt><dd>${esc(p.why)}</dd></dl>
    <p class="b3hint">一指寬約是自己大拇指的寬度；三指寬是食指、中指、無名指併攏；四指寬再加上小指。</p></div></details>
    <div class="row-btn"><button class="btn" type="button" data-b3replay="${n}">重播示範</button><button class="btn ghost" type="button" data-b3back>回到全身</button></div>`}
-document.addEventListener('click',e=>{const r=e.target.closest('[data-b3replay]');if(r)Body3D.select(r.dataset.b3replay);if(e.target.closest('[data-b3back]'))Body3D.overview()});
+// 所有「在 3D 人體上看」的入口共用：示範該穴位、標出選到的按鈕、把 3D 人體捲進畫面（手機上 3D 常在上方看不到）
+function show3D(n,{from}={}){
+  document.querySelectorAll('#v-meridian [data-p],#v-meridian [data-find3],#v-meridian [data-find]').forEach(x=>{const k=x.dataset.p||x.dataset.find3||x.dataset.find;if(x.classList.contains('chip'))x.setAttribute('aria-pressed',k===n)});
+  const cv=$('body3d'),box=$('meridianBody');
+  if(!Body3D.ready){FX.toast('3D 人體還在載入，請稍等一下再點');return}
+  if(n)Body3D.select(n);else Body3D.overview();
+  if(from&&from.classList.contains('btn')&&n)FX.done(from,'3D 示範中',1600);
+  const moved=FX.toTop(cv&&cv.offsetParent?cv:box);setTimeout(()=>FX.flash(box),moved&&!FX.reduce()?380:0);
+  FX.say(n?`3D 人體正在示範${n}怎麼找`:'回到全身')}
+document.addEventListener('click',e=>{const r=e.target.closest('[data-b3replay]');if(r)show3D(r.dataset.b3replay,{from:r});if(e.target.closest('[data-b3back]'))show3D(null)});
 $('b3chips').innerHTML=AREAS.map(a=>`<div class="b3grp"><span>${esc(a.label)}</span>${a.pts.map(n=>`<button class="chip sm" type="button" data-p="${n}">${n}</button>`).join('')}</div>`).join('');
-$('b3chips').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b&&Body3D.ready){Body3D.select(b.dataset.p);$('meridianBody').scrollIntoView({block:'nearest'})}});
-$('points').addEventListener('click',e=>{const b=e.target.closest('[data-find]');if(b&&Body3D.ready){Body3D.select(b.dataset.find);$('meridianBody').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});
+$('b3chips').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)show3D(b.dataset.p,{from:b})});
+$('points').addEventListener('click',e=>{const b=e.target.closest('[data-find]');if(b)show3D(b.dataset.find,{from:b})});
